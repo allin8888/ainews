@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<p class="eyebrow">DAILY AI NEWS</p>
+<h1>每日AI新闻推送</h1>
+<p><strong>时效窗口：</strong>2026-11-30 08:51 ~ 2026-11-30 20:28（北京时间）· <strong>精选条数：</strong>4 条</p>
+</header>
+
+<div class="filterbar" aria-label="标签筛选"></div>
+
+<!-- ========== ENTRY 1 ========== -->
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="网络基础设施">网络基础设施</button>
+<button class="filter-chip" data-tag="PhysicalAI">PhysicalAI</button>
+<button class="filter-chip" data-tag="生成式3D">生成式3D</button>
+<button class="filter-chip" data-tag="内容生产管线">内容生产管线</button>
+<button class="filter-chip" data-tag="仿真资产">仿真资产</button>
+<button class="filter-chip" data-tag="机器人导航">机器人导航</button>
+<button class="filter-chip" data-tag="开源模型">开源模型</button>
+<button class="filter-chip" data-tag="AI Coding">AI Coding</button>
+<button class="filter-chip" data-tag="模型定价">模型定价</button>
+<button class="filter-chip" data-tag="Agent 经济">Agent 经济</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. Ericsson 11 月 Mobility Report：单一运营商 GenAI 流量份额 18 个月增 5 倍，首次给出 6G 预测</a><a class="toc-item" href="#entry-2">2. 腾讯发布 Hy3D 3.6：面向专业 3D 资产生成的高模 + PBR 模型，集成 Miora / LAP / WorkRally</a><a class="toc-item" href="#entry-3">3. Robbyant（蚂蚁）开源 LingBot-Map 2.0 与 LingBot-Navi：机器人 3D 建图漂移降 85%，但许可证禁商用</a><a class="toc-item" href="#entry-4">4. OpenAI 承认 GPT-6.2 计费错误：修正后 ChatGPT/Codex 合并限额，Astra 触及限额速度 +40%、Sol +25%</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="具身智能 网络基础设施 PhysicalAI" style="border-left:3px solid #3fb950">
+<h2><a href="https://pr.newsaegis.com/article/Ericsson-Mobility-Report-November-2026-the-green-shoots-of-GenAI-traffic-are-growing/6b0d234dbde2404dafe22e36" target="_blank" rel="noopener">Ericsson 11 月 Mobility Report：单一运营商 GenAI 流量份额 18 个月增 5 倍，首次给出 6G 预测</a></h2>
+<p><span class="badge third">Ericsson PRNewswire · 2026-11-30</span></p>
+<h3>事件概述</h3>
+<p>Ericsson 发布 2026 年 11 月 Mobility Report，基于单一电信运营商数据，消费级 GenAI 流量占整体移动数据份额 18 个月内从 0.06% 升至 0.31%（约 5 倍），且上行占比异常（70:30 vs 常规 90:10）；报告首次覆盖 2026-2032 预测区间，给出 6G 全球 5.9 亿订阅、覆盖 20% 人口的远期预测。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：对单一 CSP 网络做流量画像归因，分离 GenAI 上行密集特征，指出个性化 AI agent / Physical AI 尚未规模化即已改变流量结构；报告明确该 5 倍增速不应外推至所有运营商。</li>
+<li><strong>实际影响</strong>：对具身智能与边缘 AI 部署有直接网络规划意义——上行带宽与确定性响应时延将成为 Physical AI 组网约束，网络侧需为 agent 流量预留资源（Intelligent Fabric 叙事）。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>GenAI 流量份额 18 个月增长</td><td>5倍</td><td><div class="bar"><span style="width:50%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>5G 全球订阅</td><td>3.4亿+</td><td><div class="bar"><span style="width:34%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>6G 2032 订阅预测</td><td>5.9亿</td><td><div class="bar"><span style="width:59%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>关键指标：GenAI 流量份额 0.06%→0.31%（18 个月，单一运营商）；GenAI 上下载比 70:30（常规 90:10）；6G 预测 5.9 亿订阅 / 20% 人口覆盖（2032 年底）；5G 全球订阅 34 亿+、2026 年新增 4.8 亿。 补充来源：<a href="https://pr.newsaegis.com/article/Ericsson-Mobility-Report-November-2026-the-green-shoots-of-GenAI-traffic-are-growing/6b0d234dbde2404dafe22e36</p>" target="_blank" rel="noopener">https://pr.newsaegis.com/article/Ericsson-Mobility-Report-November-2026-the-green-shoots-of-GenAI-traffic-are-growing/6b0d234dbde2404dafe22e36</p></a>
+<p class="tags"><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#网络基础设施</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#PhysicalAI</span></p>
+</div>
+
+<!-- ========== ENTRY 2 ========== -->
+<div class="card priority-2" id="entry-2" data-tags="生成式3D 内容生产管线 仿真资产" style="border-left:3px solid #8b949e">
+<h2><a href="https://pr.newsaegis.com/article/Tencent-Launches-Hy3D-36-to-Advance-Professional-3D-Asset-Generation/6b0d33b5bde2404dafe22e4b" target="_blank" rel="noopener">腾讯发布 Hy3D 3.6：面向专业 3D 资产生成的高模 + PBR 模型，集成 Miora / LAP / WorkRally</a></h2>
+<p><span class="badge self">Tencent PRNewswire · 2026-11-30</span></p>
+<h3>事件概述</h3>
+<p>腾讯 11 月 30 日官宣 Hy3D 3.6，原生 3D 生成模型，改进高模面（high-poly）几何与 PBR 纹理质量；API 已上线腾讯云 TokenHub，并集成进腾讯设计 Miora（agentic 创意工作室）、腾讯游戏资产平台 LAP 与影视制作平台 WorkRally。数百位专业 3D 艺术家/建模师盲测中，整体几何、纹理与可用性显著优于同级模型（厂商自述，无数值）。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：直接从 3D 资产学习几何-纹理-材质联合分布，强化参考图→可交付资产链路；表面去噪、部件边界/图层清晰化等针对性改进，目标从「原型化生成」推进到「生产级可交付资产」。</li>
+<li><strong>实际影响</strong>：3D 内容生产管线工具链化，游戏/影视/手办与 3D 打印生产成本下降；与具身仿真资产生成（环境、道具、角色）同源，对仿真数据管线有外溢价值。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>目标资产规格（媒体转述）</td><td>2M面/8K</td><td><div class="bar"><span style="width:80%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>盲测结论</td><td>显著优于同级</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>关键指标：厂商盲测「显著优于同级模型」（无数值，待核实）；媒体转述 2M 面 / 8K 纹理规格（第三方口径，待核实）；API：Tencent Cloud TokenHub；集成：Miora / LAP / WorkRally。 补充来源：<a href="https://pr.newsaegis.com/article/Tencent-Launches-Hy3D-36-to-Advance-Professional-3D-Asset-Generation/6b0d33b5bde2404dafe22e4b</p>" target="_blank" rel="noopener">https://pr.newsaegis.com/article/Tencent-Launches-Hy3D-36-to-Advance-Professional-3D-Asset-Generation/6b0d33b5bde2404dafe22e4b</p></a>
+<p class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#生成式3D</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#内容生产管线</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#仿真资产</span></p>
+</div>
+
+<!-- ========== ENTRY 3 ========== -->
+<div class="card priority-3" id="entry-3" data-tags="具身智能 机器人导航 开源模型" style="border-left:3px solid #3fb950">
+<h2><a href="https://finance.yahoo.com/technology/ai/articles/robbyant-open-sources-lingbot-map-081000995.html" target="_blank" rel="noopener">Robbyant（蚂蚁）开源 LingBot-Map 2.0 与 LingBot-Navi：机器人 3D 建图漂移降 85%，但许可证禁商用</a></h2>
+<p><span class="badge self">Robbyant / Yahoo Finance · 2026-11-27 发布，48h 观察项</span></p>
+<h3>事件概述</h3>
+<p>蚂蚁旗下具身智能公司 Robbyant 开源两个模型：LingBot-Map 2.0（流式 3D 建图，引入 GCR 几何上下文重整机制，官方内部测试建图漂移较 2026 年 4 月 v1 降低 85%）与 LingBot-Navi（支持跨任务保留空间记忆的自主导航）；权重开放但许可证禁止商用。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：GCR 机制受「记忆再巩固」启发，复用已提取几何信息校正内部空间记忆，无需重处理图像，直接降低长时程建图误差累积；LingBot-Navi 解决导航系统跨任务丢失环境记忆的问题。</li>
+<li><strong>实际影响</strong>：仓库物流、工业自动化、末端配送、家用机器人四大场景的建图/导航基础件开源，是具身智能「感知-记忆-导航」栈的又一公共组件；商用限制是落地主要约束。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>建图漂移降幅（自测）</td><td>-85%</td><td><div class="bar"><span style="width:85%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>关键指标：建图漂移 -85%（厂商自测，第三方待核实）；开源权重（GitHub），许可证禁商用；LingBot-Navi 支持跨任务空间记忆。 补充来源：<a href="https://finance.yahoo.com/technology/ai/articles/robbyant-open-sources-lingbot-map-081000995.html</p>" target="_blank" rel="noopener">https://finance.yahoo.com/technology/ai/articles/robbyant-open-sources-lingbot-map-081000995.html</p></a>
+<p class="tags"><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#机器人导航</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#开源模型</span></p>
+</div>
+
+<!-- ========== ENTRY 4 ========== -->
+<div class="card priority-4" id="entry-4" data-tags="AI Coding 模型定价 Agent 经济" style="border-left:3px solid #8b949e">
+<h2><a href="https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/" target="_blank" rel="noopener">OpenAI 承认 GPT-6.2 计费错误：修正后 ChatGPT/Codex 合并限额，Astra 触及限额速度 +40%、Sol +25%</a></h2>
+<p><span class="badge third">OpenAI / BleepingComputer · 2026-11-27 报道，48h 观察项</span></p>
+<h3>事件概述</h3>
+<p>OpenAI 承认 GPT-6.2 Astra / Sol 发布时计费折扣计算错误（undercounting 用量成本），已修复并将 ChatGPT 与 Codex 用量池合并：修复后 Astra 用量约 40% 更快触及限额、Sol 约 25%，受影响付费用户获得一次性用量重置。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：旗舰模型计费口径变更直接决定 agent 长跑任务的成本模型；Codex 与 ChatGPT 合并限额意味着无人值守 agent 任务的 token 预算约束收紧。</li>
+<li><strong>实际影响</strong>：依赖 GPT-6.2 做大规模 agent 编程/运维流水线的团队需重估任务并发与限额策略；也是头部实验室「旗舰定价纪律」少见的公开修正案例。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>Astra 限额触达速度</td><td>+40%</td><td><div class="bar"><span style="width:40%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>Sol 限额触达速度</td><td>+25%</td><td><div class="bar"><span style="width:25%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>关键指标：Astra 限额触达速度 +40%、Sol +25%（OpenAI 自述口径）；一次性用量重置补偿；OpenAI 官方说明，BleepingComputer / TechRadar / ghacks 11-26~28 集中报道。 补充来源：<a href="https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/</p>" target="_blank" rel="noopener">https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/</p></a>
+<p class="tags"><span class="tag" style="color:#58a6ff;border-color:#58a6ff">#AI-Coding</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#模型定价</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent经济</span></p>
+</div>
+
+<!-- ========== DEDUP ========== -->
+<div class="panel" id="dedup">
+<h2 class="section-title">去重说明</h2>
+<ul>
+<li><strong>观察项</strong>：严格窗内（11-30 08:51~20:28）新增 2 条（Ericsson EMR、腾讯 Hy3D 3.6，均 11-30 官宣）；48h 观察项 2 条（Robbyant LingBot 开源 11-27、OpenAI GPT-6.2 计费修正 11-27 报道），窗口未扩展。判重剔除：Volvo Ghent 人形 Hexagon Aeon（conf 1.0，11-27 期已报道）、YYForce 酒店人形 concierge（conf 0.811 与 11-23 期 NVIDIA Isaac Lab 重叠）、GPT-6.2 Sol GDPx 主体新闻（11-21 期 conf 0.915，本期仅保留计费修正新角度）。Tavily 432 配额耗尽，本期走 ddgs 兜底 + PRNewswire / Yahoo Finance 第一信源交叉核实，时间戳以第一信源为准。</li>
+</ul>
+</div>
+
+<footer>
+<p>数据来源：PRNewswire（Ericsson Mobility Report / Tencent Hy3D 3.6）/ Yahoo Finance &amp; Robbyant（LingBot 开源）/ OpenAI &amp; BleepingComputer（GPT-6.2 计费修正）等公开信源</p>
+<p>数据窗口：2026-11-30 08:51 ~ 2026-11-30 20:28（北京时间）· 口径说明：增量窗口 12h，严格窗内 2 条新事件 + 2 条 48h 观察项已标注原始日期；厂商自述指标以「自述/待核实」标注</p>
+<p>待核实：Ericsson GenAI 流量 5 倍增速（单一运营商口径，不可外推）；Hy3D 3.6 盲测数值与 2M 面/8K 规格（厂商/媒体转述）；LingBot-Map 2.0 漂移 -85%（厂商自测）；GPT-6.2 计费修正具体补偿范围（OpenAI 口径）</p>
+<p>本报告仅供参考，不构成投资建议</p>
+</footer>
+</div>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
