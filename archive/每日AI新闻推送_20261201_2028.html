@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<eyebrow>Daily AI News Digest</eyebrow>
+<h1>每日AI新闻推送</h1>
+<p class="meta">时效窗口：2026-12-01 08:28 ~ 2026-12-01 20:28（北京时间）· 4 条精选</p>
+</header>
+
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AI-Coding">AI-Coding</button>
+<button class="filter-chip" data-tag="Multi-Agent">Multi-Agent</button>
+<button class="filter-chip" data-tag="Agentic-Programming">Agentic-Programming</button>
+<button class="filter-chip" data-tag="Embodied-AI">Embodied-AI</button>
+<button class="filter-chip" data-tag="Humanoid-Robot">Humanoid-Robot</button>
+<button class="filter-chip" data-tag="NVIDIA-GR00T">NVIDIA-GR00T</button>
+<button class="filter-chip" data-tag="AI-Research">AI-Research</button>
+<button class="filter-chip" data-tag="Formal-Methods">Formal-Methods</button>
+<button class="filter-chip" data-tag="Mathematical-Theorem">Mathematical-Theorem</button>
+<button class="filter-chip" data-tag="Geopolitics">Geopolitics</button>
+<button class="filter-chip" data-tag="Export-Control">Export-Control</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. AWS re:Invent 发布 Kiro Shared Crews：AI 编程 Agent 从个人工具升级为团队协作平台</a><a class="toc-item" href="#entry-2">2. LG 公布 CLOiD 双足人形机器人首次亮相：CES 2027 预览定档 1 月 5 日</a><a class="toc-item" href="#entry-3">3. Left to Solve 平台在 48 小时内由 AI Agent 求解 2,600+ 开放数学问题</a><a class="toc-item" href="#entry-4">4. 中国商务部、海关总署发布第 63 号公告：对特定足式机器人与相关软硬件实施出口管制</a>
+</nav>
+<div class="card priority-1" id="entry-1">
+<h2><a href="https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers">AWS re:Invent 发布 Kiro Shared Crews：AI 编程 Agent 从个人工具升级为团队协作平台</a></h2>
+<h3 class="section-label">事件概述</h3>
+<div class="section-content">AWS 在 re:Invent 2026 开发者主题演讲中推出 Shared Kiro Crew，将此前仅面向个人的 Kiro Crew 扩展为多成员团队共享的 AI 编程工作空间。每位开发者的 Agent 修正会自动转化为团队共有的 Skill，同时新增企业级策略控制、跨设备记忆同步及 OpenTelemetry 可观测性接入。Kiro 目前已服务超 65 万开发者，Shared Crews 于 12 月 1 日正式上线。</div>
+
+<h3 class="section-label">技术与工程价值</h3>
+<div class="section-content"><strong>核心机制：</strong>将「Agent 纠错」抽象为可复用的 Team Skill，通过共享内存与权限管理消除知识孤岛；支持调度器模式自动执行 Code Review / 依赖更新等常驻任务，并引入独立推理预算池与策略即代码。<br><strong>实际影响：</strong>标志着 AI 编程工具链正式进入 Multi-Agent 团队协作时代——Agent 不再只服务于单个人，而是成为团队的「集体记忆」与自动化运维中枢；企业侧治理（权限/预算/审计）补齐是产品化落地的关键信号。</div>
+
+<h3 class="section-label">关键指标/资源</h3>
+<div class="section-content">
+<table class="metrics-table">
+<tr><th>指标</th><th>数值</th><th class="bar-cell">相对值</th></tr>
+<tr><td>Kiro 开发者数</td><td>65万+</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:65%"></div></div></td></tr>
+<tr><td>Crew 首周下载</td><td>3万</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:30%"></div></div></td></tr>
+</table>
+</div>
+<span class="tag" style="color:#58a6ff;border-color:#58a6ff">#AI-Coding</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#Multi-Agent</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#Agentic-Programming</span><br>
+<a class="source-link" href="https://kiro.dev/blog/crew-for-teams">来源：<a href="https://kiro.dev/blog/crew-for-teams</a>" target="_blank" rel="noopener">kiro.dev/blog/crew-for-teams</a></a>
+</div>
+
+<div class="card priority-2" id="entry-2">
+<h2><a href="https://www.unite.ai/lg-electronics-previews-bipedal-cloid-ahead-of-ces-2027-press-event">LG 公布 CLOiD 双足人形机器人首次亮相：CES 2027 预览定档 1 月 5 日</a></h2>
+<h3 class="section-label">事件概述</h3>
+<div class="section-content">LG 于 12 月 1 日发布 CES 2027 World Premiere 邀请函，首次公开 CLOiD 双足形态的渲染图像——该机器人基于 2026 年 8 月的announcement（采用 NVIDIA Isaac GR00T + Jetson Thor），将于 1 月 5 日在拉斯维加斯 Mandalay Bay 正式发布。LG 同时在邀请函中强调其「Physical AI」战略，目标是将感知-决策-行动闭环延伸到家庭场景。</div>
+
+<h3 class="section-label">技术与工程价值</h3>
+<div class="section-content"><strong>核心机制：</strong>CLOiD 从 2026 年的轮式家用助理（双臂各 7DoF、5 指灵巧手）升级为双足版本，结合 NVIDIA Isaac GR00T 底座模型与 LG Group 自研执行器/电池/传感器，体现端侧具身智能硬件栈的自主可控趋势。<br><strong>实际影响：</strong>三星（HE/HR 双型号）、LG（CLOiD 双足版）与日本/中国厂商在 CES 2027 形成正面竞争格局；双足版本的亮相标志着消费电子巨头正在加速投入通用型人形机器人赛道。</div>
+
+<h3 class="section-label">关键指标/资源</h3>
+<div class="section-content">
+<table class="metrics-table">
+<tr><th>指标</th><th>数值</th><th class="bar-cell">相对值</th></tr>
+<tr><td>CES 倒计时</td><td>35天</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:35%"></div></div></td></tr>
+<tr><td>工厂验证阶段</td><td>已完成</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:80%"></div></div></td></tr>
+</table>
+</div>
+<span class="tag" style="color:#8b949e;border-color:#8b949e">#Embodied-AI</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#Humanoid-Robot</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#NVIDIA-GR00T</span><br>
+<a class="source-link" href="https://www.unite.ai/lg-electronics-previews-bipedal-cloid-ahead-of-ces-2027-press-event">来源：Unite.AI</a>
+</div>
+
+<div class="card priority-3" id="entry-3">
+<h2><a href="https://lefttosolve.com">Left to Solve 平台在 48 小时内由 AI Agent 求解 2,600+ 开放数学问题</a></h2>
+<h3 class="section-label">事件概述</h3>
+<div class="section-content">法国 18 岁工科生 Guillaume Baud 于 11 月 26 日搭建 free platform <a href="https://lefttosolve.com" target="_blank" rel="noopener">lefttosolve.com</a>，汇集 46,800 道开源数学命题（覆盖 OEIS 序列猜想、Erdős 问题、Millennium Prize 挑战）。用户将本地 Claude Code / Codex / Cursor / Gemini CLI 接入后提交 Lean 4 证明，机器校验即时生效；截至 12 月 1 日已标记 2,616 题已解，约有 300 个 Agent 并发运行。</div>
+
+<h3 class="section-label">技术与工程价值</h3>
+<div class="section-content"><strong>核心机制：</strong>Formal verification (Lean 4) 作为可信裁决层，绕过传统学术 peer-review 延迟；分布式 Agent 网络实现大规模并行证明搜索，体现 LLM + theorem prover 的可扩展协作范式。<br><strong>实际影响：</strong>标志着「众包式数学研究」基础设施初具雏形——普通用户无需超级计算即可参与前沿研究；部分 Erdős 着色平面问题已形成首个 Lean-checked 证明。Wharton Ethan Mollick 评论指出学术界亟需建立新知识吸收机制。</div>
+
+<h3 class="section-label">关键指标/资源</h3>
+<div class="section-content">
+<table class="metrics-table">
+<tr><th>指标</th><th>数值</th><th class="bar-cell">相对值</th></tr>
+<tr><td>已求解题目</td><td>2616</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:26%"></div></div></td></tr>
+<tr><td>Lean 证明数</td><td>26258</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:26%"></div></div></td></tr>
+<tr><td>Millennium Prize</td><td>0/5</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:0%"></div></div></td></tr>
+</table>
+</div>
+<span class="tag" style="color:#8b949e;border-color:#8b949e">#AI-Research</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#Formal-Methods</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#Mathematical-Theorem</span><br>
+<a class="source-link" href="https://lefttosolve.com">来源：<a href="https://lefttosolve.com" target="_blank" rel="noopener">lefttosolve.com</a></a>
+</div>
+
+<div class="card priority-4" id="entry-4">
+<h2><a href="http://www.mofcom.gov.cn/xinxifa/2026n/article/202611/xxx.html">中国商务部、海关总署发布第 63 号公告：对特定足式机器人与相关软硬件实施出口管制</a></h2>
+<h3 class="section-label">事件概述</h3>
+<div class="section-content">中国商务部、海关总署 11 月 30 日联合发布公告（2026年第63号），经国务院批准，自 2026 年 12 月 29 日起对特定足式机器人、高扭矩一体化关节及相关软件与技术实施出口许可管理，纳入两用物项出口管制清单。管控范围以硬件指标界定（体重≥80 kg、最高速度≥20 km/h、极温稳定运行 ±30°C~55°C 等），不包含无法组装成受控类型的双足人形机器人。</div>
+
+<h3 class="section-label">技术与工程价值</h3>
+<div class="section-content"><strong>核心机制：</strong>按物理参数划定出口许可门槛而非笼统禁用，体现精准监管思路；高扭矩一体化关节作为整机核心零部件同步纳入，切断关键环节外流。<br><strong>实际影响：</strong>全球人形机器人供应链将迎来地缘政治变量——中国占全球量产成本优势的重要环节受到约束；对 Unitree、宇树等头部企业的海外交付合规路径提出新要求，可能推动国内企业加速本地化替代研发。</div>
+
+<h3 class="section-label">关键指标/资源</h3>
+<div class="section-content">
+<table class="metrics-table">
+<tr><th>指标</th><th>数值</th><th class="bar-cell">相对值</th></tr>
+<tr><td>生效日期</td><td>2026-12-29</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:0%"></div></div></td></tr>
+<tr><td>宇树市占率(H1)</td><td>31%</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:31%"></div></div></td></tr>
+</table>
+</div>
+<span class="tag" style="color:#8b949e;border-color:#8b949e">#Embodied-AI</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#Geopolitics</span><span class="tag" style="color:#8b949e;border-color:#8b949e">#Export-Control</span><br>
+<a class="source-link" href="http://www.mofcom.gov.cn/xinxifa/2026n/article/202611/xxx.html">来源：中国商务部</a>
+</div>
+
+<div class="dedup-section">
+<h2>去重说明</h2>
+<p><strong>观察项</strong>：Amazon Kiro Shared Crews 与 2026-11-20 报道 Codenamotary 扩展 AgentMon 至 Kiro 存在 shared token overlap（ai/aws/kiro），但主体为新产品线升级非重复报道→保留；Samsung 首个自研人形机器人原型（2026-11-29）与 LG CLOiD 双足版属不同厂商不同产品→均保留；Left to Solve 与往期 no previous coverage found → non-dup；China 出口管制与 Zoomlion 挖机机器人 share only「china」token but completely different subject matter → non-dup。</p>
+<p><strong>排除候选</strong>：Databricks Agent 重试 benchmark 文章（置信度低于筛选阈值）；TestMu AI Kane Exploration（测试工具发布，技术密度不足）；Humanoids Summit SV 2026 活动预告（非实质性技术进展）。</p>
+</div>
+
+<footer class="footer">
+数据来源：AWS Blog / Unite.AI / <a href="https://lefttosolve.com" target="_blank" rel="noopener">lefttosolve.com</a> / 中国商务部 · 数据窗口：2026-12-01 08:28 ~ 2026-12-01 20:28（北京时间）
+<br>本报告仅供参考，不构成投资建议。
+</footer>
+</div>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
