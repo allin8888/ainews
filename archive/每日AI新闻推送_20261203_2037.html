@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<header class="header">
+<p class="eyebrow">Daily AI News Digest</p>
+<h1 class="h1">每日AI新闻推送</h1>
+<p class="meta">时效窗口：2026-12-02 20:28 ~ 2026-12-03 08:27（北京时间）· 5 条精选</p>
+</header>
+
+<nav class="nav">
+<p class="nav-title">快速导航</p>
+<ul class="nav-list">
+<li class="nav-item"><a href="#item1">OpenAI/SpaceX 和解</a></li>
+<li class="nav-item"><a href="#item2">AWS Ergo 发布</a></li>
+<li class="nav-item"><a href="#item3">Anthropic 推迟训练</a></li>
+<li class="nav-item"><a href="#item4">GPT-6.2 Cyber</a></li>
+<li class="nav-item"><a href="#item5">中国出口管制</a></li>
+</ul>
+</nav>
+
+<div class="filterbar">
+<span class="chip">AI-Coding</span>
+<span class="chip">Coding-Agent</span>
+<span class="chip">OpenWeights</span>
+<span class="chip">DeepSeek-V3</span>
+<span class="chip">AWS</span>
+<span class="chip">reInvent</span>
+<span class="chip">AI-Safety</span>
+<span class="chip">Policy</span>
+<span class="chip">RSI</span>
+<span class="chip">Governance</span>
+<span class="chip">Cybersecurity</span>
+<span class="chip">GPT-6</span>
+<span class="chip">Codex</span>
+<span class="chip">Daybreak</span>
+<span class="chip">具身智能</span>
+<span class="chip">出口管制</span>
+<span class="chip">机器人</span>
+<span class="chip">供应链</span>
+<span class="chip">中国</span>
+</div>
+
+<article class="card" id="item1">
+<h2><a href="https://www.bloomberg.com/news/articles/2026-12-02/openai-space-x-settle-model-supply-dispute" target="_blank">OpenAI 与 SpaceX 就 Grok Build 模型供应达成和解（OpenAI / Bloomberg | 2026-12-02）</a></h2>
+<h3>事件概述</h3>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AI-Coding">AI-Coding</button>
+<button class="filter-chip" data-tag="Cursor">Cursor</button>
+<button class="filter-chip" data-tag="Grok-Build">Grok-Build</button>
+<button class="filter-chip" data-tag="OpenAI">OpenAI</button>
+<button class="filter-chip" data-tag="SpaceX">SpaceX</button>
+<button class="filter-chip" data-tag="OpenWeights">OpenWeights</button>
+<button class="filter-chip" data-tag="DeepSeek-V3">DeepSeek-V3</button>
+<button class="filter-chip" data-tag="AWS">AWS</button>
+<button class="filter-chip" data-tag="reInvent">reInvent</button>
+<button class="filter-chip" data-tag="Coding-Agent">Coding-Agent</button>
+<button class="filter-chip" data-tag="AI-Safety">AI-Safety</button>
+<button class="filter-chip" data-tag="Anthropic">Anthropic</button>
+<button class="filter-chip" data-tag="Claude">Claude</button>
+<button class="filter-chip" data-tag="Policy">Policy</button>
+<button class="filter-chip" data-tag="RSI">RSI</button>
+<button class="filter-chip" data-tag="Governance">Governance</button>
+<button class="filter-chip" data-tag="AI-Security">AI-Security</button>
+<button class="filter-chip" data-tag="Cybersecurity">Cybersecurity</button>
+<button class="filter-chip" data-tag="GPT-6">GPT-6</button>
+<button class="filter-chip" data-tag="Codex">Codex</button>
+<button class="filter-chip" data-tag="Daybreak">Daybreak</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="出口管制">出口管制</button>
+<button class="filter-chip" data-tag="机器人">机器人</button>
+<button class="filter-chip" data-tag="政策">政策</button>
+<button class="filter-chip" data-tag="供应链">供应链</button>
+<button class="filter-chip" data-tag="中国">中国</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. OpenAI 与 SpaceX 就 Grok Build 模型供应达成和解</a><a class="toc-item" href="#entry-2">2. AWS re:Invent 发布 Amazon Ergo：1.1T 参数开源编码推理模型</a><a class="toc-item" href="#entry-3">3. Anthropic 推迟下一代 Claude 预训练至 2027 年 1 月，提出 60–90 天行业级 AI 发展暂停建议</a><a class="toc-item" href="#entry-4">4. OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，集成 AWS Continuum + Daybreak</a><a class="toc-item" href="#entry-5">5. 中国商务部公告第 63 号：足式/轮足机器人出口管制 12 月 29 日起生效</a>
+</nav>
+<div class="card-section" id="entry-1" data-tags="AI-Coding Cursor Grok-Build OpenAI SpaceX" style="border-left:3px solid #58a6ff"><button class="copy-btn" data-title="OpenAI 与 SpaceX 就 Grok Build 模型供应达成和解" data-link="https://www.bloomberg.com/news/articles/2026-12-02/openai-space-x-settle-model-supply-dispute">复制</button>OpenAI 今日宣布与 SpaceX 就 GPT 模型在 Grok Build（原 Cursor Desktop/终端产品）中的使用达成协议。此前双方因模型供应问题陷入约三个月的法律纠纷，SpaceX 上周已将 Cursor 折叠进 Grok Build 品牌。OpenAI 称此次和解使 GPT 模型继续可用，但开发者指出新定价结构可能削弱 Grok Build 相对于同类工具的吸引力。</div>
+
+<h3>技术与工程价值</h3>
+<div class="card-section" id="entry-2" data-tags="AI-Coding OpenWeights DeepSeek-V3 AWS reInvent Coding-Agent" style="border-left:3px solid #58a6ff"><button class="copy-btn" data-title="AWS re:Invent 发布 Amazon Ergo：1.1T 参数开源编码推理模型" data-link="https://eigent.ai/blog/what-is-amazon-ergo，HuggingFace">复制</button>
+<strong>核心机制：</strong>和解涵盖 GPT 模型在 Grok Build 中的分发与计费重新协商；SpaceX 已将 Cursor 整合进 Grok Build，统一桌面与终端 AI 编程产品线。<br>
+<strong>实际影响：</strong>行业首次出现顶级 LLM 供应商与 IDE 发行方之间的商业化博弈通过法律路径解决，后续对其他 Coding Agent 产品的授权谈判或有示范效应。<br>
+<strong>关键指标：</strong>诉讼已撤诉（状态待核实），Grok Build 加速比 3–10×（厂商自述）
+</div>
+
+<h3>关键指标/资源</h3>
+<div class="card-section" id="entry-3" data-tags="AI-Safety Anthropic Claude Policy RSI Governance" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="Anthropic 推迟下一代 Claude 预训练至 2027 年 1 月，提出 60–90 天行业级 AI 发展暂停建议" data-link="https://arstechnica.com/information-technology/2026/11/anthropic-delayed-training-its-next-model-and-called-for-federal-ai-rules/，官方博文见">复制</button>
+<table class="metrics-table">
+<tr><td><span class="bar bar-self" style="width:75px"></span>Grok Build 加速比</td><td>3–10×</td></tr>
+<tr><td>诉讼状态</td><td>已撤诉</td></tr>
+</table>
+</div>
+
+<div class="tags"><span class="tag">AI-Coding</span><span class="tag">Cursor</span><span class="tag">Grok-Build</span><span class="tag">OpenAI</span><span class="tag">SpaceX</span></div>
+<a class="source-link" href="https://www.bloomberg.com/news/articles/2026-12-02/openai-space-x-settle-model-supply-dispute" target="_blank">🔗 Bloomberg / OpenAI 官方声明</a>
+</article>
+
+<article class="card" id="item2">
+<h2><a href="https://eigent.ai/blog/what-is-amazon-ergo" target="_blank">AWS re:Invent 发布 Amazon Ergo：1.1T 参数开源编码推理模型（AWS / Amazon Frontier Model Research | 2026-12-01）</a></h2>
+<h3>事件概述</h3>
+<div class="card-section" id="entry-4" data-tags="AI-Security Cybersecurity GPT-6 OpenAI AWS Codex Daybreak" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，集成 AWS Continuum + Daybreak" data-link="https://www.zawya.com/en/press-release/companies-news/aws-and-openai-partner-to-help-enterprises-secure-build-and-scale-ai-2733232，https://neuraltrust.ai/blog/gpt-6-2-cyber">复制</button>亚马逊在 re:Invent 2026 首日主题演讲中发布首个开源权重前沿模型 Amazon Ergo。该 MoE 架构模型拥有 1.1 万亿总参数、单次 token 激活 550 亿参数，支持 100 万 token 上下文窗口与 128K token 输出。可在 Bedrock 以 $1/M input、$3/M output 调用，或下载权重自行部署。</div>
+
+<h3>技术与工程价值</h3>
+<div class="card-section" id="entry-5" data-tags="具身智能 出口管制 机器人 政策 供应链 中国" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="中国商务部公告第 63 号：足式/轮足机器人出口管制 12 月 29 日起生效" data-link="https://www.mofcom.gov.cn/（中华人民共和国商务部公告">复制</button>
+<strong>核心机制：</strong>Amazon Ergo 面向软件开发与多步 agent 工作流设计，默认持续推理模式（no reasoning effort），对长上下文代码库理解有优化。是亚马逊继 Nova API 系列后首个开放权重的旗舰模型。<br>
+<strong>实际影响：</strong>为自建 coding agent 基础设施提供可本地部署的替代方案，降低对闭源模型的依赖；与 Kiro IDE 及 Codex 工具链可直接集成。<br>
+<strong>关键指标：</strong>DeepSWE 基准 74.2%（美国开源权重模型第一）；Bedrock 上 400+ tokens/sec（Trainium3）
+</div>
+
+<h3>关键指标/资源</h3>
+<div class="card-section" id="entry-6">
+<table class="metrics-table">
+<tr><td><span class="bar bar-self" style="width:74px"></span>DeepSWE</td><td>74.2%</td></tr>
+<tr><td>参数规模</td><td>1.1T / 55B active</td></tr>
+<tr><td>推理速度</td><td>400+ tok/s</td></tr>
+<tr><td>上下文窗口</td><td>1M tokens</td></tr>
+<tr><td>输出上限</td><td>128K tokens</td></tr>
+</table>
+</div>
+
+<div class="tags"><span class="tag">AI-Coding</span><span class="tag">OpenWeights</span><span class="tag">DeepSeek-V3</span><span class="tag">AWS</span><span class="tag">reInvent</span><span class="tag">Coding-Agent</span></div>
+<a class="source-link" href="https://eigent.ai/blog/what-is-amazon-ergo" target="_blank">🔗 <a href="https://Eigent.ai" target="_blank" rel="noopener">Eigent.ai</a> 技术解析 / HuggingFace 权重</a>
+</article>
+
+<article class="card" id="item3">
+<h2><a href="https://arstechnica.com/information-technology/2026/11/anthropic-delayed-training-its-next-model-and-called-for-federal-ai-rules/" target="_blank">Anthropic 推迟下一代 Claude 预训练至 2027 年 1 月，提出 60–90 天行业级 AI 发展暂停建议（Anthropic Blog | 2026-11-30）</a></h2>
+<h3>事件概述</h3>
+<div class="card-section" id="entry-7">Anthropic CEO Dario Amodei 发布"We Must Pace the Frontier, Part 2"博文，确认将下一代顶级 Claude 模型的预训练从 2026 年 11 月推迟至 2027 年 1 月，理由是安全、对齐与安全加固需额外六周。Amodei 同时建议全行业实施 60–90 天等待期，禁止新模型用于协助开发更强模型（防止递归自我改进 RSI）。</div>
+
+<h3>技术与工程价值</h3>
+<div class="card-section" id="entry-8">
+<strong>核心机制：</strong>Anthropic 将 100+ 技术员工调岗至安全工作岗位，修复了 18,000+ 内部安全漏洞；提出建立政府层面的 AI 限速监管框架。<br>
+<strong>实际影响：</strong>若被采纳，将对美国所有前沿 AI Lab 的开发节奏产生实质性约束；短期内为竞品（OpenAI 等）争取领先窗口。<br>
+<strong>关键指标：</strong>Anthropic 股价消息公布后上涨近 16%
+</div>
+
+<h3>关键指标/资源</h3>
+<div class="card-section" id="entry-9">
+<table class="metrics-table">
+<tr><td><span class="bar bar-self" style="width:40px"></span>训练推迟时长</td><td>6 周（11月→1月）</td></tr>
+<tr><td>内部漏洞修复</td><td>18,000+ 项</td></tr>
+<tr><td>调岗安全人员</td><td>100+ 人</td></tr>
+<tr><td><span class="bar bar-third" style="width:45px"></span>建议行业等待期</td><td>60–90 天</td></tr>
+</table>
+</div>
+
+<div class="tags"><span class="tag">AI-Safety</span><span class="tag">Anthropic</span><span class="tag">Claude</span><span class="tag">Policy</span><span class="tag">RSI</span><span class="tag">Governance</span></div>
+<a class="source-link" href="https://arstechnica.com/information-technology/2026/11/anthropic-delayed-training-its-next-model-and-called-for-federal-ai-rules/" target="_blank">🔗 Ars Technica / Anthropic 官方博客</a>
+</article>
+
+<article class="card" id="item4">
+<h2><a href="https://neuraltrust.ai/blog/gpt-6-2-cyber" target="_blank">OpenAI 发布 GPT-6.2 Cyber 网络安全专用模型，集成 AWS Continuum + Daybreak（OpenAI / AWS re:Invent | 2026-12-01）</a></h2>
+<h3>事件概述</h3>
+<div class="card-section" id="entry-10">OpenAI 在 re:Invent 与 AWS 联合发布 GPT-6.2 Cyber，专注渗透测试与漏洞分析任务。该产品与 AWS Continuum 深度集成——Continuum 利用客户 AWS 环境证据（网络路径、访问权限）验证漏洞可利用性，再经 Codex 生成补丁并测试后再合并。eligible AWS 客户可通过 Daybreak Red（红队）和 Daybreak Blue（蓝队）获得早期访问权限。</div>
+
+<h3>技术与工程价值</h3>
+<div class="card-section" id="entry-11">
+<strong>核心机制：</strong>OpenAI 承诺资助最高 2500 万美元 AWS 积分（每家合格客户最多 5 万美元，有效期至 2027 年 3 月 31 日），推动关键行业安全团队规模化采用。<br>
+<strong>实际影响：</strong>将 LLM 从通用安全问答推进到"漏洞发现—验证—补丁生成—测试"完整流水线，代表 Agentic Security 的里程碑进展。JPMorgan Chase 已在使用 GPT-6 Cyber 进行红队演练。<br>
+<strong>关键指标：</strong>2500 万美元 AWS 信用额度池；尚未发布价格或系统卡
+</div>
+
+<h3>关键指标/资源</h3>
+<div class="card-section" id="entry-12">
+<table class="metrics-table">
+<tr><td><span class="bar bar-self" style="width:90px"></span>AWS 信用额度池</td><td>最高 $25M</td></tr>
+<tr><td>单客户限额</td><td>$50,000</td></tr>
+<tr><td>JPMorgan Chase</td><td>已在用 GPT-6 Cyber</td></tr>
+<tr><td>商用状态</td><td>即将上线（未发布价格）</td></tr>
+</table>
+</div>
+
+<div class="tags"><span class="tag">AI-Security</span><span class="tag">Cybersecurity</span><span class="tag">GPT-6</span><span class="tag">OpenAI</span><span class="tag">AWS</span><span class="tag">Codex</span><span class="tag">Daybreak</span></div>
+<a class="source-link" href="https://neuraltrust.ai/blog/gpt-6-2-cyber" target="_blank">🔗 NeuralTrust / ZAWYA 官方新闻稿</a>
+</article>
+
+<article class="card" id="item5">
+<h2><a href="https://www.sohu.com/a/1108688350_122036205" target="_blank">中国商务部公告第 63 号：足式/轮足机器人出口管制 12 月 29 日起生效（中华人民共和国商务部 | 2026-11-30）</a></h2>
+<h3>事件概述</h3>
+<div class="card-section" id="entry-13">商务部与海关总署联合发布 2026 年第 63 号公告，对特定指标的足式、轮足机器人及配套硬件软件实施出口管制，于 12 月 29 日正式落地。管制门槛包括：最大速度 &gt;20km/h、续航 ≥15km、跳跃高度 ≥60cm、攀越高度 ≥30cm（满足任一即入管）。配套的高扭矩一体化关节、机器人操作系统、运动控制软件、导航定位技术同样纳入清单。过渡期 28 天。</div>
+
+<h3>技术与工程价值</h3>
+<div class="card-section" id="entry-14">
+<strong>核心机制：</strong>针对性能达标的整机与上游核心零部件双轨管控，与美国对整机的市场壁垒形成对冲——美国无法向中国出口整机，中国则限制关键零部件流向美国研发端。<br>
+<strong>实际影响：</strong>直接影响宇树科技、逐际动力等头部企业海外出货节奏；短期利好国产零部件供应链自主化进程。据报道公告发布当日宇树科技股价下跌约 8%。<br>
+<strong>关键指标：</strong>过渡期 28 天；人形机器人占国内出货量约 97%（待核实）
+</div>
+
+<h3>关键指标/资源</h3>
+<div class="card-section" id="entry-15">
+<table class="metrics-table">
+<tr><td><span class="bar bar-self" style="width:28px"></span>过渡期</td><td>28 天</td></tr>
+<tr><td>宇树科技公告日跌幅</td><td>-8.04%</td></tr>
+<tr><td><span class="bar bar-third" style="width:25px"></span>人形机器人占比</td><td>~97%</td></tr>
+<tr><td><span class="bar bar-self" style="width:28px"></span>落地生效日</td><td>2026-12-29</td></tr>
+</table>
+</div>
+
+<div class="tags"><span class="tag">具身智能</span><span class="tag">出口管制</span><span class="tag">机器人</span><span class="tag">政策</span><span class="tag">供应链</span><span class="tag">中国</span></div>
+<a class="source-link" href="https://www.mofcom.gov.cn/" target="_blank">🔗 中华人民共和国商务部 / 澎湃新闻</a>
+</article>
+
+<section class="dedup">
+<h2>去重说明</h2>
+<ul>
+<li><strong>观察项</strong>：OpenAI/SpaceX 和解案（今日）与 12-01 报道的「Cursor 更名 Grok Build」属同一产品线不同阶段事件，本次聚焦法律和商业层面而非品牌更名；AWS Ergo 与 12-01 同场发布的 Kiro Shared Crews 属不同产品线（模型层 vs 协作平台层），分别报道；中国出口管制公告虽发布于 11-30，但正式生效日为 12-29 且市场影响在 12-02 集中释放（宇树科技股价异动），纳入本期；Anthropic 推迟训练与 12-01 报道的「格密码抗量子论文延迟」同属 Anthropic 安全升级举措的不同侧面，本次聚焦前者（推迟决定本身）；GPT-6.2 Cyber 与 11-21 报道的 GPT-6.2 Astra & Sol 分属不同产品线（Cyber 安全专用 vs 通用旗舰），非重复。</li>
+</ul>
+</section>
+
+<footer class="footer">
+<p>本报告仅供参考，不构成投资建议。数据来源：官方公告、权威媒体报道、公司博客。</p>
+<p>数据窗口：2026-12-02 20:28 ~ 2026-12-03 08:27（北京时间）</p>
+</footer>
+</div>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
