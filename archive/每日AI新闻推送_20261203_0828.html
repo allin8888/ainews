@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+  <div class="eyebrow">Daily AI News Digest</div>
+  <h1>每日AI新闻推送</h1>
+  <div class="meta">时效窗口：2026-12-02 08:28 ~ 2026-12-03 08:27（北京时间）· 5 条精选</div>
+</header>
+
+<toc>
+  <h2>目录</h2>
+  <ol>
+    <li><a href="#n1">FileMaker Pro Agentic Development Kit</a></li>
+    <li><a href="#n2">Cloudflare 收购 Varlock 增强 AI Agent 密钥管理</a></li>
+    <li><a href="#n3">VLAI 交付千台双Arm机器人，推出 Dexmo API</a></li>
+    <li><a href="#n4">Embo 发布 Cortex 人形机器人大脑</a></li>
+    <li><a href="#n5">Google DeepMind Gemini Robotics 2.5 性能跃升</a></li>
+  </ol>
+</toc>
+
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AI-Coding">AI-Coding</button>
+<button class="filter-chip" data-tag="低代码">低代码</button>
+<button class="filter-chip" data-tag="FileMaker">FileMaker</button>
+<button class="filter-chip" data-tag="Claude-Code">Claude-Code</button>
+<button class="filter-chip" data-tag="Grok-Build">Grok-Build</button>
+<button class="filter-chip" data-tag="AI-Security">AI-Security</button>
+<button class="filter-chip" data-tag="Cloudflare">Cloudflare</button>
+<button class="filter-chip" data-tag="Secrets-Management">Secrets-Management</button>
+<button class="filter-chip" data-tag="AI-Agent">AI-Agent</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="机器人">机器人</button>
+<button class="filter-chip" data-tag="API经济">API经济</button>
+<button class="filter-chip" data-tag="VLAI">VLAI</button>
+<button class="filter-chip" data-tag="人形机器人">人形机器人</button>
+<button class="filter-chip" data-tag="Embo">Embo</button>
+<button class="filter-chip" data-tag="Cortex">Cortex</button>
+<button class="filter-chip" data-tag="世界模型">世界模型</button>
+<button class="filter-chip" data-tag="Gemini">Gemini</button>
+<button class="filter-chip" data-tag="Google-DeepMind">Google-DeepMind</button>
+<button class="filter-chip" data-tag="Physical-AI">Physical-AI</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. FileMaker Pro Agentic Development Kit</a><a class="toc-item" href="#entry-2">2. Cloudflare 收购 Varlock 增强 AI Agent 密钥管理</a><a class="toc-item" href="#entry-3">3. VLAI 交付千台双臂机器人，推出 Dexmo API</a><a class="toc-item" href="#entry-4">4. Embo 发布 Cortex 人形机器人大脑</a><a class="toc-item" href="#entry-5">5. Google DeepMind Gemini Robotics 2.5 性能跃升</a>
+</nav>
+<div class="card priority-1" id="n1" id="entry-1" data-tags="AI-Coding 低代码 FileMaker Claude-Code Grok-Build" style="border-left:3px solid #58a6ff">
+  <h2><a href="https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro">1. FileMaker Pro Agentic Development Kit（Claris | 2026-12-02）</a></h2>
+  <section>
+    <h3>事件概述</h3>
+    <div class="section-content">
+      苹果子公司 Claris 今日发布 FileMaker Pro Agentic Development Kit Developer Preview，支持连接 Anthropic Claude Code、OpenAI Codex、Cursor（现 Grok Build）等 AI 编程代理，可直接在 FileMaker 项目中用自然语言创建和修改数据库结构、脚本与界面布局。正式版预计 2027 年初上线。
+    </div>
+  </section>
+  <section>
+    <h3>技术与工程价值</h3>
+    <div class="section-content">
+      <ul>
+        <li><strong>核心机制</strong>：将主流 AI 编码代理集成到传统低代码平台，使企业级应用开发从"拖拽配置"迈向"自然语言驱动"。</li>
+        <li><strong>实际影响</strong>：降低 FileMaker 生态的 AI Agent 接入门槛；对已有数千 FileMaker 部署的企业，Agent 可增量改造而非推倒重来。</li>
+      </ul>
+    </div>
+  </section>
+  <section>
+    <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>支持代理数</td><td>3+</td><td><div class="bar"><span style="width:30%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>预览有效期</td><td>2027-02</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+    <div class="section-content">
+      <ul>
+        <li>Developer Preview 有效期至 2027 年 2 月</li>
+        <li>已验证场景：用 Agent 重建业务 App 的两个屏幕界面（Soliant Consulting CTO Wim Decorte 案例）</li>
+      </ul>
+    </div>
+  </section>
+  <table class="metrics-table">
+    <tr><th>指标</th><th>值</th><th class="bar-cell">参考</th></tr>
+    <tr><td>支持代理数</td><td>3+</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:30%"></div></div></div></td></tr>
+    <tr><td>预览有效期</td><td>2027-02</td><td></td></tr>
+  </table>
+  <div class="tag-list">
+    <span class="tag" style="color:#58a6ff;border-color:#58a6ff">#AI-Coding</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#低代码</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#FileMaker</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#Claude-Code</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#Grok-Build</span>
+  </div>
+</div>
+
+<div class="card priority-2" id="n2" id="entry-2" data-tags="AI-Security Cloudflare Secrets-Management AI-Agent" style="border-left:3px solid #8b949e">
+  <h2><a href="https://finance.yahoo.com/technology/ai/articles/cloudflare-net-acquires-secret-management-211754204.html">2. Cloudflare 收购 Varlock 增强 AI Agent 密钥管理（Cloudflare Blog | 2026-12-02）</a></h2>
+  <section>
+    <h3>事件概述</h3>
+    <div class="section-content">
+      Cloudflare（NYSE: NET）宣布收购开源密钥管理器 Varlock，将其纳入开发者安全产品栈。Varlock 专注于保护 AI 编程代理在自主部署代码时使用的 API 密钥、Token 等敏感凭证。
+    </div>
+  </section>
+  <section>
+    <h3>技术与工程价值</h3>
+    <div class="section-content">
+      <ul>
+        <li><strong>核心机制</strong>：Schema-driven 密钥管理 + 从 1Password 等工具加载凭证，直接在自动化工作流中注入安全边界。</li>
+        <li><strong>实际影响</strong>：填补 AI Agent 快速写码部署时的弱口令/泄露风险；Cloudflare 开发者平台的 AI 安全闭环进一步完善。</li>
+      </ul>
+    </div>
+  </section>
+  <section>
+    <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>收购标的</td><td>Varlock</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>开源状态</td><td>是</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+    <div class="section-content">
+      <ul>
+        <li>Varlock 为开源项目，重点解决 Agent 场景下的 credential 管理</li>
+        <li>Cloudflare AI 开发者栈另一拼图</li>
+      </ul>
+    </div>
+  </section>
+  <table class="metrics-table">
+    <tr><th>指标</th><th>值</th><th class="bar-cell">参考</th></tr>
+    <tr><td>收购标的</td><td>Varlock</td><td></td></tr>
+    <tr><td>开源状态</td><td>是</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:100%"></div></div></div></td></tr>
+  </table>
+  <div class="tag-list">
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#AI-Security</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#Cloudflare</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#Secrets-Management</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#AI-Agent</span>
+  </div>
+</div>
+
+<div class="card priority-3" id="n3" id="entry-3" data-tags="具身智能 机器人 API经济 VLAI" style="border-left:3px solid #3fb950">
+  <h2><a href="https://dealroom.co/news/177723-china-s-vlai-stacks-three-angel-rounds-ships-1-000-dual-arm-robots">3. VLAI 交付千台双Arm机器人，推出 Dexmo API（Dealroom / VLAI PR | 2026-12-02）</a></h2>
+  <section>
+    <h3>事件概述</h3>
+    <div class="section-content">
+      中国具身智能创业公司 VLAI Robotics Future Power 宣布完成三轮融资，累计出货量达约 1,000 台 X1 双臂机器人（起售价 19,800 元）。公司同时预告下一代 X2 双臂机器人及 Dexmo API——按 Token 计费的操作能力调用接口。VLAI 声称覆盖 70–80% 具身智能行业客户，60%+ 已进入长期合作。
+    </div>
+  </section>
+  <section>
+    <h3>技术与工程价值</h3>
+    <div class="section-content">
+      <ul>
+        <li><strong>核心机制</strong>：将机械臂操作能力封装为 API 服务，从卖硬件转向"硬件+API 订阅"混合模式。</li>
+        <li><strong>实际影响</strong>：降低中小企业使用双臂机器人的初始成本；行业竞争焦点从模型训练转向真实场景数据质量与验证。</li>
+      </ul>
+    </div>
+  </section>
+  <section>
+    <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>X1 售价</td><td>¥19,800起</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>累计出货</td><td>~1,000台</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>行业覆盖率</td><td>70-80%</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+    <div class="section-content">
+      <ul>
+        <li>X1 售价：¥19,800 起</li>
+        <li>出货量：~1,000 台（一年内）</li>
+        <li>市场覆盖率宣称：70–80% 行业客户</li>
+      </ul>
+    </div>
+  </section>
+  <table class="metrics-table">
+    <tr><th>指标</th><th>值</th><th class="bar-cell">参考</th></tr>
+    <tr><td>X1 售价</td><td>¥19,800起</td><td></td></tr>
+    <tr><td>累计出货</td><td>~1,000台</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:50%"></div></div></div></td></tr>
+    <tr><td>行业覆盖率</td><td>70-80%</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:75%"></div></div></div></td></tr>
+  </table>
+  <div class="tag-list">
+    <span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#机器人</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#API经济</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#VLAI</span>
+  </div>
+</div>
+
+<div class="card priority-4" id="n4" id="entry-4" data-tags="具身智能 人形机器人 Embo Cortex 世界模型" style="border-left:3px solid #3fb950">
+  <h2><a href="https://www.techtarget.com/news/startup-emerges-from-stealth-to-build-robot-brains/876101">4. Embo 发布 Cortex 人形机器人大脑（TechTarget | 2026-12-02）</a></h2>
+  <section>
+    <h3>事件概述</h3>
+    <div class="section-content">
+      具身智能创业公司 Embo 从隐形模式现身，发布首款人形机器人大模型 Cortex——350 亿参数，可执行长序列物理任务并实现底层运动控制。技术路线：在互联网视频上预训练多模态模型，用人形传感器和行动数据接地，再用强化学习微调行为。
+    </div>
+  </section>
+  <section>
+    <h3>技术与工程价值</h3>
+    <div class="section-content">
+      <ul>
+        <li><strong>核心机制</strong>：模仿学习 + 强化学习 + 预测世界模型三者结合，以前所未有的前沿模型规模运行于具身场景。</li>
+        <li><strong>实际影响</strong>：减少为每个任务单独训练/编程机器人的需求；但商业化最大障碍仍是经济性可靠性，非单次任务能力。</li>
+      </ul>
+    </div>
+  </section>
+  <section>
+    <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>参数量</td><td>35B</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>任务成功率</td><td>待核实</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>训练模式</td><td>多模态+RL</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+    <div class="section-content">
+      <ul>
+        <li>参数量：35B</li>
+        <li>数据来源：互联网视频 + 遥操作/动捕实体数据</li>
+        <li>公开来源：TechTarget 报道</li>
+      </ul>
+    </div>
+  </section>
+  <table class="metrics-table">
+    <tr><th>指标</th><th>值</th><th class="bar-cell">参考</th></tr>
+    <tr><td>参数量</td><td>35B</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:70%"></div></div></div></td></tr>
+    <tr><td>任务成功率</td><td>待核实</td><td></td></tr>
+    <tr><td>训练模式</td><td>多模态+RL</td><td></td></tr>
+  </table>
+  <div class="tag-list">
+    <span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#人形机器人</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#Embo</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#Cortex</span>
+    <span class="tag" style="color:#bc8cff;border-color:#bc8cff">#世界模型</span>
+  </div>
+</div>
+
+<div class="card priority-5" id="n5" id="entry-5" data-tags="具身智能 Gemini Google-DeepMind Physical-AI" style="border-left:3px solid #3fb950">
+  <h2><a href="https://www.cnet.com/tech/services-and-software/physical-ai-how-it-works-whats-coming">5. Google DeepMind Gemini Robotics 2.5 性能跃升（CNET 引用 DeepMind 研究 | 2026-12-02）</a></h2>
+  <section>
+    <h3>事件概述</h3>
+    <div class="section-content">
+      Google DeepMind 于 11 月发布的 Gemini Robotics 2.5 模型在室内家务任务测试中表现显著优于前代——挂毛衣成功率 62%（前代为 0）、扫垃圾入尘兜成功率 52%。CNET 于今日引用该研究展开 Physical AI 专题解读。
+    </div>
+  </section>
+  <section>
+    <h3>技术与工程价值</h3>
+    <div class="section-content">
+      <ul>
+        <li><strong>核心机制</strong>：端到端视觉-动作策略，利用大规模仿真+真实数据联合训练。</li>
+        <li><strong>实际影响</strong>：填补具身智能基础模型在连续家务任务上的空白；但仍处于实验室阶段，离家庭可靠部署尚有距离。</li>
+      </ul>
+    </div>
+  </section>
+  <section>
+    <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>挂毛衣成功率</td><td>62%</td><td><div class="bar"><span style="width:62%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>扫垃圾成功率</td><td>52%</td><td><div class="bar"><span style="width:52%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>前代同项</td><td>0%</td><td></td><td><span class="badge compare">对比</span></td></tr></table></div>
+    <div class="section-content">
+      <ul>
+        <li>挂毛衣：62%（前代 0%）</li>
+        <li>扫垃圾：52%（前代 0%）</li>
+        <li>发布方：Google DeepMind（2026年11月）</li>
+      </ul>
+    </div>
+  </section>
+  <table class="metrics-table">
+    <tr><th>指标</th><th>值</th><th class="bar-cell">参考</th></tr>
+    <tr><td>挂毛衣成功率</td><td>62%</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:62%"></div></div></div></td></tr>
+    <tr><td>扫垃圾成功率</td><td>52%</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:52%"></div></div></div></td></tr>
+    <tr><td>前代同项</td><td>0%</td><td><div class="bar-cell"><div class="bar-bg"><div class="bar-fill" style="width:0%"></div></div></div></td></tr>
+  </table>
+  <div class="tag-list">
+    <span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#Gemini</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#Google-DeepMind</span>
+    <span class="tag" style="color:#8b949e;border-color:#8b949e">#Physical-AI</span>
+  </div>
+</div>
+
+<div class="dedup">
+  <h2>去重说明</h2>
+  <ul>
+    <li><strong>观察项</strong>：Embo Cortex 与前次（11-24 报道 a16z 领投 Embo）属同一公司不同阶段披露，本次侧重产品发布，不视为重复；Claris FileMaker Kit 为首次报道；VLAI 融资与 API 化转型为新增信息维度；Cloudflare 收购 Varlock 属独立事件；Gemini Robotics 2.5 虽为 11 月发布但今日引发主流科技媒体广泛解读，符合窗口内热度标准。</li>
+  </ul>
+</div>
+
+<footer>
+  数据来源：Claris / Cloudflare / Dealroom / TechTarget / CNET<br>
+  本报告仅供参考，不构成投资建议。
+</footer>
+</div>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
