@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1. Cognition 推出 Devin Red Teaming：AI 帮企业「先于攻击者自我渗透」</a><a class="toc-item" href="#entry-2">2. 2. OpenAI/Microsoft/NVIDIA/Notion 联合「Interoperable Context」信：跨 Agent 数据互通</a><a class="toc-item" href="#entry-3">3. 3. Zeroth 发布 4000 美元 Bridge 人形机器人 + OpenBridge 开源技能生态</a><a class="toc-item" href="#entry-4">4. 4. Humanoid World：Unitree G1/H2 双本体 sim-to-real 人形 loco-manipulation 基准</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AI-Coding">AI-Coding</button>
+<button class="filter-chip" data-tag="Agent安全">Agent安全</button>
+<button class="filter-chip" data-tag="红队服务">红队服务</button>
+<button class="filter-chip" data-tag="Agent互操作">Agent互操作</button>
+<button class="filter-chip" data-tag="开放标准">开放标准</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="人形机器人">人形机器人</button>
+<button class="filter-chip" data-tag="开源生态">开源生态</button>
+<button class="filter-chip" data-tag="基准评测">基准评测</button>
+<button class="filter-chip" data-tag="Loco-Manipulation">Loco-Manipulation</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. Cognition 推出 Devin Red Teaming：AI 帮企业「先于攻击者自我渗透」</a><a class="toc-item" href="#entry-2">2. OpenAI/Microsoft/NVIDIA/Notion 联合「Interoperable Context」信：跨 Agent 数据互通</a><a class="toc-item" href="#entry-3">3. Zeroth 发布 4000 美元 Bridge 人形机器人 + OpenBridge 开源技能生态</a><a class="toc-item" href="#entry-4">4. Humanoid World：Unitree G1/H2 双本体 sim-to-real 人形 loco-manipulation 基准</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="AI-Coding Agent安全 红队服务" style="border-left:3px solid #58a6ff"><button class="copy-btn" data-title="Cognition 推出 Devin Red Teaming：AI 帮企业「先于攻击者自我渗透」" data-link="https://www.axios.com/2026/12/07/cognition-ai-hacking-business">复制</button><h2><a href="https://www.axios.com/2026/12/07/cognition-ai-hacking-business">1. Cognition 推出 Devin Red Teaming：AI 帮企业「先于攻击者自我渗透」</a></h2><h3>事件概述</h3>
+<p>AI coding 公司 Cognition 发布新服务 Devin Red Teaming，用 Anthropic Mythos、Cognition 自研网络安全模型与其他前沿模型联合安全研究员团队，对客户内部系统做红队渗透；两周测试中通过 bug bounty 与 VDP 报告了数百个漏洞。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li>核心机制：把 coding agent 能力延伸到「AI 自我红队」，短期靠模型+安全研究员混合渗透，长期方向是用 AI 重写老代码消除整类漏洞；服务名「Devin Red Teaming」表明 Devin 产品线正在向安全运营外溢。</li>
+<li>实际影响：coding agent 厂商开始以「AI 自我渗透」为商业模式，与 CISO 预算直接挂钩；「数百个漏洞 / 两周」来自 Cognition 自述，独立复现与「Mythos」型号是否公开待核实。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>Cognition 估值</td><td>$48B</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>两周测试报告漏洞</td><td>数百个</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>参与模型</td><td>Mythos + 自研 + 前沿</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<ul>
+<li>评测/性能：两周测试期通过 bug bounty / VDP 报告数百个漏洞（Cognition 自述）；Cognition 当前估值 480 亿美元（Axios）。</li>
+<li>代码/论文：<a href="https://www.axios.com/2026/12/07/cognition-ai-hacking-business">Axios 报道</a>。</li>
+</ul>
+<p><span class="tag" style="color:#58a6ff;border-color:#58a6ff">#AI-Coding</span> <span class="tag" style="color:#f85149;border-color:#f85149">#Agent安全</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#红队服务</span></p></div>
+<div class="card priority-2" id="entry-2" data-tags="Agent互操作 开放标准 AI-Coding" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="OpenAI/Microsoft/NVIDIA/Notion 联合「Interoperable Context」信：跨 Agent 数据互通" data-link="https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private">复制</button><h2><a href="https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private">2. OpenAI/Microsoft/NVIDIA/Notion 联合「Interoperable Context」信：跨 Agent 数据互通</a></h2><h3>事件概述</h3>
+<p>OpenAI、Microsoft、NVIDIA 与 Notion 在 initiative 网站发布联合公开信，承诺扩展让不同厂商 AI Agent 交换数据与上下文的标准；信内点名 MCP、AGENTS.md、Agent Skills 与 Agent Plugins，同时明确「对话历史、记忆、个性化等 internal states」保持在单个 Agent 内私有。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li>核心机制：把「用户可迁移资产」限定为文档、知识库与技能，将「Agent 对你的了解」明确排除，为跨工具切换划定隐私边界；四家共同背书 + 邀请更多厂商加入工作组。</li>
+<li>实际影响：对 coding agent / 开发者工具生态，跨 IDE、跨工具链上下文迁移可能标准化；「memories 不互通」口径对隐私、竞争策略与产品定价影响大，最终标准落地形式待核实。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>发起方数量</td><td>4 家</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>点名标准</td><td>4 项</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>Memories 互通</td><td>不纳入</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<ul>
+<li>评测/性能：4 家发起方；信内点名 4 项标准；memories 被排除（口径自述）。</li>
+<li>代码/论文：<a href="https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private">TheNextWeb 报道</a>；<a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful">Bloomberg 报道</a>。</li>
+</ul>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent互操作</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#开放标准</span> <span class="tag" style="color:#58a6ff;border-color:#58a6ff">#AI-Coding</span></p></div>
+<div class="card priority-3" id="entry-3" data-tags="具身智能 人形机器人 开源生态" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="Zeroth 发布 4000 美元 Bridge 人形机器人 + OpenBridge 开源技能生态" data-link="https://www.thomasnet.com/insights/zeroth-bridge-humanoid-robot">复制</button><h2><a href="https://www.thomasnet.com/insights/zeroth-bridge-humanoid-robot">3. Zeroth 发布 4000 美元 Bridge 人形机器人 + OpenBridge 开源技能生态</a></h2><h3>事件概述</h3>
+<p>Zeroth 推出定价 4,000 美元、高 34.65 英寸、重约 28 磅的 Bridge 双足人形机器人（两指夹爪 + 自研高扭矩执行器，AI-native 架构支持双足行走、避障、动态运动与全身体遥操作）；同时开放 OpenBridge 开源生态：SDK、开放运动控制接口、动捕/VR 集成与共享 Skill Hub；Bridge Builder Program 从 500 名开发者中选 200 名免费 Bridge、300 名 Geek Edition 优先购买。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li>核心机制：把「人形机器人 + 开源技能生态」打包到 4000 美元价位，用 SDK + Skill Hub 允许第三方贡献与复用行为，让 Physical AI 开发者可以低成本做双足 + 遥操作研究。</li>
+<li>实际影响：若开放接口与 Skill Hub 真可用，具身社区可能向「共享技能 + 众包评测」演进；硬件规格、500/200/300 名额执行情况均来自 Zeroth 自述，第三方评测待核实。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>价格</td><td>$4,000</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>身高</td><td>34.65 in</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>重量</td><td>~28 lb</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>入选开发者</td><td>500</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<ul>
+<li>评测/性能：$4,000 价位；34.65 in 高 / ~28 lb 重；两指夹爪；500 名入选开发者（200 免费 + 300 优先）。</li>
+<li>代码/论文：<a href="https://www.thomasnet.com/insights/zeroth-bridge-humanoid-robot">ThomasNet 报道</a>；OpenBridge 仓库/SDK 地址未在本次材料中给出（待核实）。</li>
+</ul>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#人形机器人</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#开源生态</span></p></div>
+<div class="card priority-4" id="entry-4" data-tags="具身智能 基准评测 Loco-Manipulation" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="Humanoid World：Unitree G1/H2 双本体 sim-to-real 人形 loco-manipulation 基准" data-link="https://arxiv.org/abs/2612.11498">复制</button><h2><a href="https://arxiv.org/abs/2612.11498">4. Humanoid World：Unitree G1/H2 双本体 sim-to-real 人形 loco-manipulation 基准</a></h2><h3>事件概述</h3>
+<p>新基准 Humanoid World（arXiv 2612.11498 v1）覆盖 Unitree G1（紧凑本体，Inspire 手 6 DoF）与 Unitree H2（全尺寸本体，Sharpa Wave 手 22 DoF）；演示数据由 SONIC 在 G1 上处理运动与平衡、H2 用混合控制生成，面向 sim-to-real 跨本体 loco-manipulation 评测。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li>核心机制：显式把「同任务在不同本体/手型下需要不同姿态、触及范围与抓握」纳入评测协议，把 SONIC 类运动策略与 manipulation 头整合到统一 sim-to-real 流程；为 GR00T、π、DreamZero 等 VLA/WAM 类模型给出可对比基线。</li>
+<li>实际影响：为具身社区提供双本体 + sim-to-real 的可复现基线；论文 v1 刚上线，任务清单、成功率与独立复现待核实，作者机构归属待核实。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>覆盖本体</td><td>2 种</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>G1 手 DoF</td><td>6</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>H2 手 DoF</td><td>22</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<ul>
+<li>评测/性能：2 本体（G1/H2）；SONIC 提供 G1 运动基线；H2 混合控制；sim-to-real 协议。</li>
+<li>代码/论文：<a href="https://arxiv.org/abs/2612.11498">arXiv 2612.11498</a>（HTML v1，作者机构待核实）。</li>
+</ul>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#基准评测</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Loco-Manipulation</span></p></div>
+</div>
+<footer>数据来源：公开来源；数据窗口：北京时间 2026-12-08 08:27 ~ 2026-12-08 20:28；指标口径见各条目标注（自述/第三方）。本报告仅供参考，不构成投资建议。</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
