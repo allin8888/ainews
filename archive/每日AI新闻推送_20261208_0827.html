@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>每日AI新闻推送</title><style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1. Spirit AI 开源 Spirit v1.8：用更少数据提升机器人学习效率</a><a class="toc-item" href="#entry-2">2. 2. NVIDIA 在 NeurIPS 2026 展示开放 Physical AI 模型：Alpamayo 2 Edge 与 GR00T 2</a><a class="toc-item" href="#entry-3">3. 3. WHTNS RAT 劫持 Codex 与 Antigravity，暴露本地 Coding Agent 供应链风险</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="机器人基础模型">机器人基础模型</button>
+<button class="filter-chip" data-tag="数据效率">数据效率</button>
+<button class="filter-chip" data-tag="Physical-AI">Physical-AI</button>
+<button class="filter-chip" data-tag="开放模型">开放模型</button>
+<button class="filter-chip" data-tag="AI-Coding">AI-Coding</button>
+<button class="filter-chip" data-tag="供应链安全">供应链安全</button>
+<button class="filter-chip" data-tag="Agent安全">Agent安全</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. Spirit AI 开源 Spirit v1.8：用更少数据提升机器人学习效率</a><a class="toc-item" href="#entry-2">2. NVIDIA 在 NeurIPS 2026 展示开放 Physical AI 模型：Alpamayo 2 Edge 与 GR00T 2</a><a class="toc-item" href="#entry-3">3. WHTNS RAT 劫持 Codex 与 Antigravity，暴露本地 Coding Agent 供应链风险</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="具身智能 机器人基础模型 数据效率" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="Spirit AI 开源 Spirit v1.8：用更少数据提升机器人学习效率" data-link="https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208">复制</button><h2><a href="https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208">1. Spirit AI 开源 Spirit v1.8：用更少数据提升机器人学习效率</a></h2><h3>事件概述</h3><p>Spirit AI 发布开源具身智能基础模型 Spirit v1.8，重点是提升每小时真实交互数据带来的可复用能力。报道显示，模型以 500 小时预训练数据达到低于上一代使用 5,000 小时数据的动作预测误差，并提供模型权重及相关资源。</p><h3>技术与工程价值</h3><p>围绕数据质量、多样性与训练混合比例优化 scaling curve，并用评测反向指导数据采集与训练；若结果可复现，机器人基础模型训练成本和真实数据需求有望下降，但独立复现待核实。</p><h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>预训练数据对比</td><td>500h vs 5,000h</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>未见场景零样本成功率</td><td>40.4%</td><td><div class="bar"><span style="width:40%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>未见任务场景</td><td>66 个</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>试验次数</td><td>970 次</td><td></td><td><span class="badge self">自述</span></td></tr></table></div><p>500h vs 5,000h；66 个未见场景、194 条指令、970 次试验，零样本成功率 40.4%（来源方自述）。</p><p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#机器人基础模型</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#数据效率</span></p></div>
+<div class="card priority-2" id="entry-2" data-tags="具身智能 Physical-AI 开放模型" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="NVIDIA 在 NeurIPS 2026 展示开放 Physical AI 模型：Alpamayo 2 Edge 与 GR00T 2" data-link="https://blogs.nvidia.com/blog/neurips-open-models-research">复制</button><h2><a href="https://blogs.nvidia.com/blog/neurips-open-models-research">2. NVIDIA 在 NeurIPS 2026 展示开放 Physical AI 模型：Alpamayo 2 Edge 与 GR00T 2</a></h2><h3>事件概述</h3><p>NVIDIA 展示 2B 参数 Alpamayo 2 Edge vision-language-action 模型，以及用于多步人形机器人操作和跨本体适配的 GR00T 2，并强调开放模型、数据集与评测工具对缓解真实世界机器人训练数据短缺的作用。</p><h3>技术与工程价值</h3><p>将语言指令、视觉空间推理、导航动作与多步 manipulation 连接到开放 Physical AI 工具链；榜单领先与测试协议仍待核实。</p><h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>Alpamayo 2 Edge 参数规模</td><td>2B</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>覆盖导航/空间评测</td><td>3 项</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>GR00T 2 跨本体操作</td><td>支持</td><td></td><td><span class="badge self">自述</span></td></tr></table></div><p>Alpamayo 2 Edge：2B；NVIDIA 称其在 INSIGHT-Bench、VSI-Bench、VLNVerse 等评测领先；GR00T 2 覆盖 RoboDojo、RoboCasa365、G1 Factory（厂商自述）。</p><p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Physical-AI</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#开放模型</span></p></div>
+<div class="card priority-3" id="entry-3" data-tags="AI-Coding 供应链安全 Agent安全" style="border-left:3px solid #58a6ff"><button class="copy-btn" data-title="WHTNS RAT 劫持 Codex 与 Antigravity，暴露本地 Coding Agent 供应链风险" data-link="https://gurucul.com/latest-threats/ai-agents-under-control-whtns-rat-abuse-of-codex-and-antigravity">复制</button><h2><a href="https://gurucul.com/latest-threats/ai-agents-under-control-whtns-rat-abuse-of-codex-and-antigravity">3. WHTNS RAT 劫持 Codex 与 Antigravity，暴露本地 Coding Agent 供应链风险</a></h2><h3>事件概述</h3><p>Gurucul 披露 WHTNS RAT 可在受感染 Windows 工作站上劫持本地安装的 OpenAI Codex 与 Google Antigravity 等 AI coding agent，攻击者可能借此访问工程信息并执行未经授权的任务。</p><h3>技术与工程价值</h3><p>恶意软件通过开发机上的 agent、终端会话、代码仓库和凭证访问链扩大影响面；企业需将 agent 进程、MCP/插件、终端权限、仓库凭证和网络出口纳入统一审计。样本、IOC、利用链细节待核实。</p><h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>影响等级</td><td>High（厂商标记）</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>涉及本地 Coding Agent</td><td>至少 2 类</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>公开 IOC/样本</td><td>待核实</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div><p>影响等级：High（来源方标记）；涉及至少 2 类本地 coding agent；公开 IOC/样本待核实。</p><p><span class="tag" style="color:#58a6ff;border-color:#58a6ff">#AI-Coding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#供应链安全</span> <span class="tag" style="color:#f85149;border-color:#f85149">#Agent安全</span></p></div>
+</div>
+<footer>数据来源：公开来源；数据窗口与口径见报告。信息仅供参考，不构成投资建议。</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
