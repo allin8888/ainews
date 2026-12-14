@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1. DeepSeek 发布 V4.1-Flash-1214：并行工具调用与 Agent 能力对齐最新栈</a><a class="toc-item" href="#entry-2">2. 2. HumanoidDojo 基准发布：56 项全身任务，最强模型成功率仅 30.8%</a><a class="toc-item" href="#entry-3">3. 3. 地平线机器人发布首个具身世界模型 HWM-0：10.7 万小时多源数据统一理解-预测-行动</a><a class="toc-item" href="#entry-4">4. 4. CoreStory V3 Cloud 发布：为 Coding Agent 注入企业业务规则知识图谱</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AICoding">AICoding</button>
+<button class="filter-chip" data-tag="开源模型">开源模型</button>
+<button class="filter-chip" data-tag="Agent">Agent</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="机器人">机器人</button>
+<button class="filter-chip" data-tag="基准评测">基准评测</button>
+<button class="filter-chip" data-tag="世界模型">世界模型</button>
+<button class="filter-chip" data-tag="开发工具">开发工具</button>
+<button class="filter-chip" data-tag="企业级">企业级</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. DeepSeek 发布 V4.1-Flash-1214：并行工具调用与 Agent 能力对齐最新栈</a><a class="toc-item" href="#entry-2">2. HumanoidDojo 基准发布：56 项全身任务，最强模型成功率仅 30.8%</a><a class="toc-item" href="#entry-3">3. 地平线机器人发布首个具身世界模型 HWM-0：10.7 万小时多源数据统一理解-预测-行动</a><a class="toc-item" href="#entry-4">4. CoreStory V3 Cloud 发布：为 Coding Agent 注入企业业务规则知识图谱</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="AICoding 开源模型 Agent" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="DeepSeek 发布 V4.1-Flash-1214：并行工具调用与 Agent 能力对齐最新栈" data-link="https://x.com/deepseek_ai/status/1996149376578772948">复制</button><h2><a href="https://x.com/deepseek_ai/status/1996149376578772948">1. DeepSeek 发布 V4.1-Flash-1214：并行工具调用与 Agent 能力对齐最新栈</a></h2><h3>事件概述</h3>
+<p>DeepSeek 于 12-14 在官方 X 发布 DeepSeek-V4.1-Flash-1214，称其与「最新版」V4.1 栈对齐（newest stack），重点优化并行工具调用与 Agent 能力，同步上架 Hugging Face 与 ModelScope；官方披露 Terminal-Bench 4.1 为 61.1、OSWorld 为 83.3。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：把「Flash 级快速模型」一天内跟进旗舰栈是关键信号——并行工具调用直接决定 Coding Agent 的 loop 吞吐（多文件改动、多工具并发的等待时间），OSWorld 分数则指向 GUI/computer-use Agent 的可用性门槛。<br>
+- 实际影响：对 AI Coding 生态是「低成本高速模型 + 强 Agent 能力」组合的补强，开源权重可供本地 Agent 框架直接接入复测；61.1 / 83.3 为官方自评口径，第三方复测与 SWE 系列分数仍待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>Terminal-Bench 4.1</td><td>61.1</td><td><div class="bar"><span style="width:61%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>OSWorld</td><td>83.3</td><td><div class="bar"><span style="width:83%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>SWE-sweep</td><td>13.1（二手转引，待核实）</td><td><div class="bar"><span style="width:13%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：Terminal-Bench 4.1 61.1（官方自述）、OSWorld 83.3（官方自述）；SWE-sweep 13.1 为二手转引，待核实。<br>
+- 代码/论文：权重已上架 Hugging Face 与 ModelScope（deepseek-ai/DeepSeek-V4.1-Flash-1214）。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AICoding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#开源模型</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent</span></p><a class="source-link" href="https://x.com/deepseek_ai/status/1996149376578772948">DeepSeek 官方 X 发布 · ModelScope 仓库 · KuCoin 二手转引</a></div>
+<div class="card priority-2" id="entry-2" data-tags="具身智能 机器人 基准评测" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="HumanoidDojo 基准发布：56 项全身任务，最强模型成功率仅 30.8%" data-link="https://pandaily.com/hit-shenzhen-humanoiddojo-humanoid-whole-body-loco-manipulation-benchmark">复制</button><h2><a href="https://pandaily.com/hit-shenzhen-humanoiddojo-humanoid-whole-body-loco-manipulation-benchmark">2. HumanoidDojo 基准发布：56 项全身任务，最强模型成功率仅 30.8%</a></h2><h3>事件概述</h3>
+<p>哈工大深圳杨硕团队联合鹏城实验室等 14 家机构发布 HumanoidDojo 人形机器人全身 loco-manipulation 基准：技术报告 12-09 上 arXiv、代码与数据集 12-11 公开，Pandaily 于 12-14 报道；含 56 项任务、2800 条 VR 遥操作演示，覆盖公寓/办公室/零售/工厂四场景。需标注：第一信源为 12-09，此处按 12-14 报道窗口纳入并标明首发时间。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：任务从真实工作流构建而非单技能拼接，52 项仿真任务拆为 164 个可独立判定阶段（固定容差与稳定条件），失败也保留阶段进度分；另设 Dex（20 自由度五指手）、Tac（触觉）、Real（Unitree G1 实机）三套子基准。<br>
+- 实际影响：结果揭示 VLA/世界动作模型在长程强耦合任务上的陡峭衰减（平均成功率 28.9% → 18.4% → 3.6%），触觉输入效果还因手型反转（+1.5pt vs -6.0pt），是具身智能评测从「单技能打分」转向「长程全身协调」的硬基准。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>任务数</td><td>56</td><td><div class="bar"><span style="width:56%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>演示 episodes</td><td>2800</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>Main 最佳成功率</td><td>30.8%</td><td><div class="bar"><span style="width:31%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>强耦合长程平均成功率</td><td>3.6%</td><td><div class="bar"><span style="width:4%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：HumanoidDojo-Main 最佳 Xiaomi-Robotics-1 平均成功率 30.8%，Ψ0 为 12.0%，GPT-6-Astra 为 4.8%（基准团队自评）；实机四任务最高平均成功率 20.0%。<br>
+- 代码/论文：arXiv 技术报告（12-09）与基准代码/数据集（12-11）已公开，仓库直链待核实。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#机器人</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#基准评测</span></p><a class="source-link" href="https://pandaily.com/hit-shenzhen-humanoiddojo-humanoid-whole-body-loco-manipulation-benchmark">Pandaily 报道（含四子基准与全部分数）</a></div>
+<div class="card priority-3" id="entry-3" data-tags="具身智能 世界模型 机器人" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="地平线机器人发布首个具身世界模型 HWM-0：10.7 万小时多源数据统一理解-预测-行动" data-link="https://autonews.gasgoo.com/articles/news/horizon-robotics-releases-its-first-embodied-world-model-2132469688931909633">复制</button><h2><a href="https://autonews.gasgoo.com/articles/news/horizon-robotics-releases-its-first-embodied-world-model-2132469688931909633">3. 地平线机器人发布首个具身世界模型 HWM-0：10.7 万小时多源数据统一理解-预测-行动</a></h2><h3>事件概述</h3>
+<p>地平线机器人实验室 12-09 夜发布首代具身基础世界模型 HWM-0（Horizon World Model），把具身理解、世界预测与行动预测统一进一个框架，从人类视频、真实机器人与仿真交互三源联合学习；Gasgoo 于 12-14 21:36（北京时间）报道。需标注：发布日为 12-09，此处按 12-14 报道窗口纳入并标明发布时间。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：数据配比是核心卖点——约 9.8 万小时第一人称人类视频 + 7000 小时真实机器人数据 + 2200 小时仿真数据，另有约 1.2 亿条视觉-语言 QA 监督；固定机器人数据、把人类视频从约 2000 小时扩到 10 万小时，动作预测误差降低 18.6%。<br>
+- 实际影响：为「人类视频能否替代昂贵的机器人示教数据」提供了缩放证据，直接影响具身基础模型的 data engine 成本结构；8 项仿真基准任务成功率全面领先对比模型、DROID 8 项真实任务平均进度 75.75%，但均为厂商自评口径，模型卡与基准清单待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>多源交互数据</td><td>107,000 小时</td><td><div class="bar"><span style="width:90%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>DROID 平均进度分</td><td>75.75%</td><td><div class="bar"><span style="width:76%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>DROID 整任务成功率</td><td>35%</td><td><div class="bar"><span style="width:35%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>人类视频缩放误差降幅</td><td>18.6%</td><td><div class="bar"><span style="width:19%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：DROID 真实任务平均进度分 75.75%、整任务成功率 35%（厂商自评）；人类视频 2,000→100,000 小时使动作预测误差降 18.6%。<br>
+- 代码/论文：官方技术报告/模型卡未见公开直链，待核实（12-01 同实验室已发布全身控制基础模型 HoloMotion-2）。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#bc8cff;border-color:#bc8cff">#世界模型</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#机器人</span></p><a class="source-link" href="https://autonews.gasgoo.com/articles/news/horizon-robotics-releases-its-first-embodied-world-model-2132469688931909633">Gasgoo 报道（含数据构成与评测口径）</a></div>
+<div class="card priority-4" id="entry-4" data-tags="AICoding 开发工具 企业级" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="CoreStory V3 Cloud 发布：为 Coding Agent 注入企业业务规则知识图谱" data-link="https://ai-techpark.com/corestory-v3-cloud-gives-ai-coding-agents-enterprise-business-rules">复制</button><h2><a href="https://ai-techpark.com/corestory-v3-cloud-gives-ai-coding-agents-enterprise-business-rules">4. CoreStory V3 Cloud 发布：为 Coding Agent 注入企业业务规则知识图谱</a></h2><h3>事件概述</h3>
+<p>CoreStory 于 12-14 发布 V3 Cloud，把大型/遗留企业代码库转成结构化、本体驱动的知识图谱，呈现每段代码背后的业务规则与系统关系，同一 V3 引擎可在桌面、CLI 与云端运行，面向直接消费上下文的 Coding Agent；已在 <a href="https://app.corestory.ai" target="_blank" rel="noopener">app.corestory.ai</a> 开放，开发者可免费起步。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：与「让 Agent 自己读仓库」路线相反，走预处理层——先把业务规则、依赖关系与开发者意图结构化成可查询图谱，再喂给 Agent，试图解决 Agent 在遗留大仓里「改对语法、改错业务」的语义缺口。<br>
+- 实际影响：对 AI Coding 工具链是「上下文层产品化」信号：竞争焦点从模型本身转向谁掌握企业代码的语义索引；厂商称可增强 Copilot 类工具（+51% 口径见第三方公司页），具体评测方法与定价待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>运行形态</td><td>desktop / CLI / Cloud 同一 V3 引擎</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>Copilot 增强宣称</td><td>+51%（厂商口径，待核实）</td><td><div class="bar"><span style="width:51%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>定价</td><td>待核实</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：Copilot 增强 +51% 为厂商/第三方公司页口径，评测方法待核实。<br>
+- 代码/论文：产品入口 <a href="https://app.corestory.ai" target="_blank" rel="noopener">app.corestory.ai</a> / <a href="https://get.corestory.ai" target="_blank" rel="noopener">get.corestory.ai</a>，免费开发者档位；企业版定价待核实。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AICoding</span> <span class="tag" style="color:#f0883e;border-color:#f0883e">#开发工具</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#企业级</span></p><a class="source-link" href="https://ai-techpark.com/corestory-v3-cloud-gives-ai-coding-agents-enterprise-business-rules">AI-TechPark 发布稿 · AiThority 转载</a></div>
+<details class="card priority-5" id="entry-5">
+<summary class="section-title">去重说明</summary>
+<p>- 观察项：DeepSeek-V4.1-Flash-1214 经 dedup_check 判定 is_dup=false（jaccard 0.0），12-14 官方首发新事实，保留；HumanoidDojo 与 12-08 期 Humanoid World 基准仅同属人形评测，主体不同（全身 loco-manipulation 四子基准 vs G1/H2 双本体 sim-to-real），判非重、保留，并标注 arXiv 12-09 首发、12-14 报道；Horizon HWM-0 与 12-08 期 Spirit v1.8、12-10 期 Kairos 3.2 同属具身世界模型赛道但厂商与数据路线不同（10.7 万小时三源联合 vs 单一路线），判非重、保留，标注 12-09 发布、12-14 报道。<br>
+- 观察项：CoreStory V3 Cloud 经 dedup_check 判定 is_dup=false，与 12-12 期「GitHub Copilot 接入 GPT-6.3 Astra」仅共享 copilot 词干，主体为代码语义知识图谱新产品，判非重、保留；GitHub Copilot 六模型 12-14 退役（仅短视频信源、无官方公告）与 12-12 期 Copilot 条目同题材、证据等级不足，未纳入、列待核实跟踪；FPT × GitHub Copilot CoE（12-14 Business Wire 稿）为渠道合作 PR、技术密度低，未纳入；Google Gemini 4 开放外部 Coding Agent（12-13 23:43 GMT）略早于本期窗口起点 08:27 北京时间，未纳入。</p>
+</details>
+</div>
+<footer>
+<p>数据来源：DeepSeek 官方 X / Hugging Face / ModelScope、Pandaily（HumanoidDojo）、Gasgoo（Horizon HWM-0）、AI-TechPark（CoreStory）。数据窗口 2026-12-14 08:27 – 2026-12-14 21:57（北京时间），口径说明：条目时间戳以第一信源为准，HumanoidDojo 与 HWM-0 第一信源为 12-09，按 12-14 报道窗口纳入并标注首发时间。待核实：DeepSeek 官方评测卡与 SWE-sweep 分数、HumanoidDojo 仓库直链、HWM-0 模型卡与基准清单、CoreStory 定价与 +51% 口径、Copilot 六模型退役官方公告。本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
