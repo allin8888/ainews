@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1. MiniMax Code 开源：MIT 协议的「token 效率优先」Coding Agent</a><a class="toc-item" href="#entry-2">2. 2. AGIBOT 智元：2026 年底在长隆部署 1000 台人形机器人</a><a class="toc-item" href="#entry-3">3. 3. 30+ 密码学家联署公开信：要求解除 AI 密码学研究管制</a><a class="toc-item" href="#entry-4">4. 4. 美国空军与 Asylon Digit 合作：Digit 人形机器人进入机检与训练</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AICoding">AICoding</button>
+<button class="filter-chip" data-tag="开源">开源</button>
+<button class="filter-chip" data-tag="开发工具">开发工具</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="机器人">机器人</button>
+<button class="filter-chip" data-tag="产业落地">产业落地</button>
+<button class="filter-chip" data-tag="AI安全">AI安全</button>
+<button class="filter-chip" data-tag="密码学">密码学</button>
+<button class="filter-chip" data-tag="RSI治理">RSI治理</button>
+<button class="filter-chip" data-tag="多模态智能体">多模态智能体</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. MiniMax Code 开源：MIT 协议的「token 效率优先」Coding Agent</a><a class="toc-item" href="#entry-2">2. AGIBOT 智元：2026 年底在长隆部署 1000 台人形机器人</a><a class="toc-item" href="#entry-3">3. 30+ 密码学家联署公开信：要求解除 AI 密码学研究管制</a><a class="toc-item" href="#entry-4">4. 美国空军与 Asylon Digit 合作：Digit 人形机器人进入机检与训练</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="AICoding 开源 开发工具" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="MiniMax Code 开源：MIT 协议的「token 效率优先」Coding Agent" data-link="https://www.reddit.com/r/OpenAI/comments/1ty2446/minimax_code_released_open_source_coding_agent_with/">复制</button><h2><a href="https://www.reddit.com/r/OpenAI/comments/1ty2446/minimax_code_released_open_source_coding_agent_with/">1. MiniMax Code 开源：MIT 协议的「token 效率优先」Coding Agent</a></h2><h3>事件概述</h3>
+<p>MiniMax 于 12-13 开源其 Coding Agent「MiniMax Code」，采用 MIT 协议，主打「token 效率优先」的长任务架构，支持 100+ 编程语言，可处理端到端开发工作流，作为 Claude Code / Codex 等闭源 Agent 的开放替代。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：把「省 token」作为一等设计目标（长任务成本敏感），而非单纯功能堆叠；开源后社区可在本地/私有环境复用，降低对闭源 Agent 的依赖。<br>
+- 实际影响：对 AI Coding 工具链是「开放权重 Agent」阵营的信号，评测基准与成本口径将更可比；实际效果与 token 节省幅度仍需第三方复核。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>支持语言</td><td>100+</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>开源协议</td><td>MIT</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>长任务成本</td><td>token-efficient（自述，优于 Claude Code）</td><td></td><td><span class="badge compare">对比</span></td></tr></table></div>
+<p>- 评测/性能：长任务成本「优于 Claude Code」（MiniMax 自述，具体倍数待核实）<br>
+- 代码/论文：MIT 开源，100+ 语言（官方 repo 链接待核实）</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AICoding</span> <span class="tag" style="color:#3fb950;border-color:#3fb950">#开源</span> <span class="tag" style="color:#f0883e;border-color:#f0883e">#开发工具</span></p><a class="source-link" href="https://www.reddit.com/r/OpenAI/comments/1ty2446/minimax_code_released_open_source_coding_agent_with/">Reddit 首发讨论 · MiniMax 官方 repo（待核实）</a></div>
+<div class="card priority-2" id="entry-2" data-tags="具身智能 机器人 产业落地" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="AGIBOT 智元：2026 年底在长隆部署 1000 台人形机器人" data-link="https://www.indexbox.io/blog/gitex-global-2026-highlights-physical-ai-humanoid-robots-and-autonomous-cities">复制</button><h2><a href="https://www.indexbox.io/blog/gitex-global-2026-highlights-physical-ai-humanoid-robots-and-autonomous-cities">2. AGIBOT 智元：2026 年底在长隆部署 1000 台人形机器人</a></h2><h3>事件概述</h3>
+<p>在 GITEX 2026 上，AGIBOT（智元机器人）COO 兼联合创始人 Daniel Jiang 表示，公司计划在 2026 年底前于中国一处专用「机器人园区」（Chimelong 长隆相关场地）部署 1000 台人形机器人，主打「Physical AI / 人形机器人 + 自主城市」生态。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：从单点 demo 转向「规模化真实部署」——1000 台同场运行是具身智能从实验室到运营的关键跨越，考验批量制造、现场运维与多机协同调度，而非单机能力。<br>
+- 实际影响：对具身智能产业是「部署密度」信号：中国厂商正以场地化、规模化落地抢跑欧美，数据与运营经验将反哺基础模型；场地归属与台数口径待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>计划部署台数</td><td>1000 台</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>截止时间</td><td>2026 年底</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>部署形态</td><td>专用机器人园区（Chimelong 场地）</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 部署规模：1000 台人形机器人（AGIBOT 自述）<br>
+- 时间节点：2026 年底前于长隆相关机器人园区落地（IndexBox 二手报道，一手口径待核实）</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#机器人</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#产业落地</span></p><a class="source-link" href="https://www.indexbox.io/blog/gitex-global-2026-highlights-physical-ai-humanoid-robots-and-autonomous-cities">IndexBox / GITEX GLOBAL 2026</a></div>
+<div class="card priority-3" id="entry-3" data-tags="AI安全 密码学 RSI治理" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="30+ 密码学家联署公开信：要求解除 AI 密码学研究管制" data-link="https://cypherpunks.eu/news/2026-12-14-cryptographers-call-for-unrestricted-ai-cryptography-research.html">复制</button><h2><a href="https://cypherpunks.eu/news/2026-12-14-cryptographers-call-for-unrestricted-ai-cryptography-research.html">3. 30+ 密码学家联署公开信：要求解除 AI 密码学研究管制</a></h2><h3>事件概述</h3>
+<p>约 30 余位资深密码学家于 12-13 联署公开信，主张应允许「不受限」的 AI 密码学研究（含用 AI 破译/分析现行公钥体系），反对以「AI 加速攻击」为由对研究本身设限；信中指出，当前 AI 已被用于发现 20+ 既有算法的弱点，限制研究反而降低密码体系的安全透明度。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：这是 RSI 治理在「密码学 × AI」交叉点的体现——AI 既能加速攻击也能加速防御性审计，联署人主张开放而非管制，与 Anthropic/OpenAI 推动的「后量子 + 安全对齐」路线形成张力。<br>
+- 实际影响：对 AI 安全/RSI 治理是高密度信号：学界对「AI 能力越强是否越该限制其研究」给出反直觉答案（开放研究以提升透明度）；所引「20+ 算法弱点」与联署人数口径待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>联署人</td><td>30+ 密码学家</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>主张</td><td>解除 AI 密码学研究管制</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>AI 已发现算法弱点</td><td>20+（信内口径）</td><td><div class="bar"><span style="width:20%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 联署规模：30+ 资深密码学家（公开信口径，逐份名单待核实）<br>
+- 核心主张：解除 AI 密码学研究管制；AI 已发现 20+ 既有算法弱点（信内自述）</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI安全</span> <span class="tag" style="color:#39c5cf;border-color:#39c5cf">#密码学</span> <span class="tag" style="color:#f85149;border-color:#f85149">#RSI治理</span></p><a class="source-link" href="https://cypherpunks.eu/news/2026-12-14-cryptographers-call-for-unrestricted-ai-cryptography-research.html">Cypherpunks 报道 · 联署公开信原始 URL（待核实）</a></div>
+<div class="card priority-4" id="entry-4" data-tags="具身智能 机器人 多模态智能体" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="美国空军与 Asylon Digit 合作：Digit 人形机器人进入机检与训练" data-link="https://www.af.mil/News/Article-Display/Article/3968068/air-force-teams-up-with-asylon-digit-to-advance-humanoid-robotics-and-ai/">复制</button><h2><a href="https://www.af.mil/News/Article-Display/Article/3968068/air-force-teams-up-with-asylon-digit-to-advance-humanoid-robotics-and-ai/">4. 美国空军与 Asylon Digit 合作：Digit 人形机器人进入机检与训练</a></h2><h3>事件概述</h3>
+<p>美国空军 12-11 宣布与 Asylon Digit 建立「首个军方人形机器人合作」，把 Asylon Digit 的 Digit 人形机器人 + RIPC（Robotic Intelligence Platform）接入 Robins 空军基地的飞机维护与训练环节，并计划 2027 年 7 月 4 日前部署 25 台 Digit；同日 Asylon Digit 另宣布与 Vuzicon 合作，将 RIPC 推向更广泛的机器人本体。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：「人形本体 + 可移植智能平台（RIPC）」解耦架构——同一套智能层跑在不同机器人上，军方采购的是可迁移能力而非单一硬件；机检属真实、可量化、高风险场景，是具身智能验证泛化的硬基准。<br>
+- 实际影响：对具身智能是「国防级真实部署」信号：军方订单 + 明确交付节点（2027-07-04、25 台）意味着机器人从 demo 走向带 SLA 的运营；RIPC 的平台化思路也影响机器人通用智能体生态。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>合作载体</td><td>Digit 人形 + RIPC 平台</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>首笔军方订单</td><td>首个军方人形机器人合作</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>交付节点</td><td>2027-07-04 前 25 台</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 合作载体：Digit 人形机器人 + RIPC 智能平台（af.mil 官方通稿）<br>
+- 交付节点：2027-07-04 前部署 25 台（军方一手口径待核实）</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#机器人</span> <span class="tag" style="color:#bc8cff;border-color:#bc8cff">#多模态智能体</span></p><a class="source-link" href="https://www.af.mil/News/Article-Display/Article/3968068/air-force-teams-up-with-asylon-digit-to-advance-humanoid-robotics-and-ai/">Air Force 官方通稿 · RoboReport</a></div>
+<details class="card priority-5" id="entry-5">
+<summary class="section-title">去重说明</summary>
+<p>- 观察项：MiniMax Code 经 dedup_check 因共享词干「mit」被误判 is_dup（匹配 11-18 期 MIT/Wharton 经济学论文），主体为 MiniMax 自研 Coding Agent 新事实，人工核验为真新、保留；AGIBOT 1000 台部署与 12-08 期 Humanoid World 基准仅共享「humanoid」词干，事实主体不同（规模化部署 vs. 评测基准），判非重、保留；USAF/Asylon Digit 12-11 首发、12-13 仍多源扩散，按近 48h 热度规则纳入并标注 12-11。<br>
+- 观察项：密码学家联署信（12-13）为 RSI 治理在密码学交叉点新信号，与 12-01 期「中美后量子联合声明」事实主体不同（研究管制 vs. 后量子迁移），判非重、保留；LG Display 人形机器人「Real-Face」面部显示屏（12-12/13）与 12-01 期 LG CLOiD 同源、CES 2027 未召开，判重剔除；xAI 人形原型（12-08 首秀）超窗且无 12-13/14 新事实，未纳入；FrontierRSI v1.1（Abundant Labs）12-13 独立验证报告仍待，列下一期跟踪。</p>
+</details>
+</div>
+<footer>
+<p>数据来源：Reddit（MiniMax）/ IndexBox-GITEX / Cypherpunks / Air Force 官方。数据窗口 2026-12-13 20:35 – 2026-12-14 08:27（北京时间），口径说明：条目时间戳以第一信源为准，不足 3 条时按近 48h 讨论热度规则纳入并标注时间。待核实：MiniMax Code 官方 repo 与量化口径、密码学联署信原始 URL 与人数、AGIBOT 场地归属与台数、Asylon Digit 军方订单规模。本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
