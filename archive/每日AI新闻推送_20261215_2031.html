@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1. MolinX 开源 Neso 机器人操控模型、数据集与代码：27B/4B VLA + 18K 轨迹</a><a class="toc-item" href="#entry-2">2. 2. EngineAI 发布 BFM 2.0 行为基础模型：力感知遥操作，多机跨本体、数百公里远程操控</a><a class="toc-item" href="#entry-3">3. 3. 赛力斯发布物理 AI 品牌 AIROB：人形机器人已进超级工厂真实任务，12-17 发首款消费级四足</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="VLA">VLA</button>
+<button class="filter-chip" data-tag="开源">开源</button>
+<button class="filter-chip" data-tag="遥操作">遥操作</button>
+<button class="filter-chip" data-tag="机器人">机器人</button>
+<button class="filter-chip" data-tag="产业落地">产业落地</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. MolinX 开源 Neso 机器人操控模型、数据集与代码：27B/4B VLA + 18K 轨迹</a><a class="toc-item" href="#entry-2">2. EngineAI 发布 BFM 2.0 行为基础模型：力感知遥操作，多机跨本体、数百公里远程操控（PR Newswire / CyberHero &amp; EngineAI</a><a class="toc-item" href="#entry-3">3. 赛力斯发布物理 AI 品牌 AIROB：人形机器人已进超级工厂真实任务，12-17 发首款消费级四足</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="具身智能 VLA 开源" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="MolinX 开源 Neso 机器人操控模型、数据集与代码：27B/4B VLA + 18K 轨迹" data-link="https://molinx.com/research/neso/index.html">复制</button><h2><a href="https://molinx.com/research/neso/index.html">1. MolinX 开源 Neso 机器人操控模型、数据集与代码：27B/4B VLA + 18K 轨迹</a></h2><h3>事件概述</h3>
+<p>MolinX 发布 Neso——一个用语言指令、相机图像与机器人状态数据驱动机械臂的 VLA 模型家族（Neso-27B 与 Neso-4B），并同步开源 18,249 条成功轨迹的训练数据集（Neso-18K）与代码；Neso-27B 用单臂 Franka 在纯仿真中做强化学习训练、无人工专家示范，Neso-4B 由 27B 蒸馏出成功 rollout 后再续 RL。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：模型向末端执行器下发指令并用视觉反馈决定下一步，走「仿真训练 → 实机迁移」路线；训练用 32 张 Nvidia H20 GPU，27B→4B 蒸馏是低成本落地小模型的关键路径。<br>
+- 实际影响：对具身智能是「开放权重 + 公开数据集 + 可复现代码」的稀缺组合——LIBERO-Spatial 仿真 70.6%（27B）/71.6%（4B）与实机 OpenArm 40 试仅 12 成（30%）的落差，正好量化了「仿真好看、实机难」这一具身领域普遍痛点，给研究者可复现基线；各指标为厂商自述口径，第三方复测与代码许可证（GitHub 未见明确 LICENSE）待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>LIBERO-Spatial 仿真（27B）</td><td>70.6%</td><td><div class="bar"><span style="width:71%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>LIBERO-Spatial 仿真（4B）</td><td>71.6%</td><td><div class="bar"><span style="width:72%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>实机 OpenArm 成功率</td><td>30%（12/40）</td><td><div class="bar"><span style="width:30%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>训练数据规模</td><td>18,249 条轨迹</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>模型权重协议</td><td>Apache 2.0</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：LIBERO-Spatial 仿真 70.6%（Neso-27B）/71.6%（Neso-4B，厂商自述）；实机 OpenArm 四任务 40 试 12 成（30%，厂商自述）；碗堆叠 5/10、物体抓取 2/10、类别匹配 3/10、容器选择 2/10。<br>
+- 代码/论文：模型权重 Apache 2.0、数据集 Neso-18K 为 MIT（Hugging Face molinx-ai）；代码仓库 <a href="https://github.com/molinx-ai/Neso，训练用" target="_blank" rel="noopener">github.com/molinx-ai/Neso，训练用</a> 32×Nvidia H20；代码许可证未见明确标注（待核实）。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#3fb950;border-color:#3fb950">#VLA</span> <span class="tag" style="color:#3fb950;border-color:#3fb950">#开源</span></p><a class="source-link" href="https://molinx.com/research/neso/index.html">MolinX Research Neso · Robotics &amp; Automation News 报道 · Hugging Face Neso-27B</a></div>
+<div class="card priority-2" id="entry-2" data-tags="具身智能 遥操作 机器人" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="EngineAI 发布 BFM 2.0 行为基础模型：力感知遥操作，多机跨本体、数百公里远程操控（PR Newswire / CyberHero &amp; EngineAI" data-link="https://www.bastillepost.com/global/article/6457582-cyberhero-brings-engineais-new-robotic-sports-technology-to-life">复制</button><h2><a href="https://www.bastillepost.com/global/article/6457582-cyberhero-brings-engineais-new-robotic-sports-technology-to-life">2. EngineAI 发布 BFM 2.0 行为基础模型：力感知遥操作，多机跨本体、数百公里远程操控</a></h2><h3>事件概述</h3>
+<p>Hero Esports 旗下机器人体育项目 CyberHero 宣布把 EngineAI 自研「Parallel Space – Real Dragon Steel」平台引入人形机器人对抗赛；该平台上层由 EngineAI-BFM 2.0 行为基础模型驱动，可让多个人形机器人在低延迟下镜像操作者的高动态动作，并复现动作冲击力。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：BFM 2.0 在既有「Parallel Space」遥操作平台基础上升级，关键能力是「力感知交互」——不止复现位姿与姿态，还复现动作的冲击力度；平台跨多个机器人本体、支持多操作员同时远程操控数台机器人，距离可达数百公里。<br>
+- 实际影响：对具身智能是「力感知 + 远程多机协同操控」的遥操作路线信号——力反馈与远距离多机控制是人形从展示走向实用（体育/服务/制造）的工程门槛；本条来自赛事 PR、未给出延迟/成功率等量化基准（厂商自述口径，数值待核实），落地可靠性与具体延迟指标待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>交互模态</td><td>力感知（复现冲击力）</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>跨本体支持</td><td>多机器人本体（厂商自述）</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>远程操控距离</td><td>数百公里、多操作员多机（厂商自述）</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>量化基准</td><td>延迟/精度未披露（待核实）</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：支持力感知交互（复现动作冲击力）、跨本体、多操作员数百公里远程多机操控（厂商自述，具体延迟/精度未披露，待核实）。<br>
+- 代码/论文：无公开代码/论文；BFM 2.0 为 EngineAI（深圳 EngineAI Robotics，2023-10 成立）自研行为基础模型，产品线 T800/PM01/SE01/SA01/JS01，第一信源为 PR Newswire 通稿与 CyberHero/EngineAI 官方。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#遥操作</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#机器人</span></p><a class="source-link" href="https://www.bastillepost.com/global/article/6457582-cyberhero-brings-engineais-new-robotic-sports-technology-to-life">PR Newswire 通稿（CyberHero / EngineAI）· Hero Esports 官网</a></div>
+<div class="card priority-3" id="entry-3" data-tags="具身智能 产业落地 机器人" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="赛力斯发布物理 AI 品牌 AIROB：人形机器人已进超级工厂真实任务，12-17 发首款消费级四足" data-link="https://www.cls.cn/detail/2562137">复制</button><h2><a href="https://www.cls.cn/detail/2562137">3. 赛力斯发布物理 AI 品牌 AIROB：人形机器人已进超级工厂真实任务，12-17 发首款消费级四足</a></h2><h3>事件概述</h3>
+<p>赛力斯正式发布物理 AI 品牌 AIROB，未来围绕工业、服务、消费三个方向展开；AIROB 人形机器人已进入赛力斯超级工厂、在真实生产任务中持续工作，旗下首款消费级四足机器人定于 12-17 发布。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：AIROB 走「汽车厂商自建物理 AI 品牌 + 工厂内部真实任务落地」路线——人形机器人不是实验室演示，而是在赛力斯自有超级工厂承担实际生产任务，是「自有产线内部消化」的落地路径。<br>
+- 实际影响：对具身产业落地是「车厂跨界 + 真实产线部署 + 消费级四足」的组合信号：OEM 自研人形进自家工厂，验证了具身从外采到自研、从演示到排班的产业方向；「12-17 首款消费级四足发布」与消费级功能、价格/参数来自媒体转述（厂商口径，待核实）。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>落地形态</td><td>人形已进自有超级工厂真实任务（厂商自述）</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>首发产品</td><td>消费级四足机器人（12-17 发布）</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>品牌方向</td><td>工业 / 服务 / 消费 三方向</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>部署规模/参数</td><td>未披露（待核实）</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：AIROB 人形机器人已进赛力斯超级工厂真实生产任务（厂商自述）；首款消费级四足机器人 12-17 发布；品牌分工业/服务/消费三方向（厂商口径，具体任务/参数待核实）。<br>
+- 代码/论文：无公开代码/论文；第一信源为财联社 12-15 电报，亿欧、网易同题转述，具体产品参数与部署规模待核实。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#产业落地</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#机器人</span></p><a class="source-link" href="https://www.cls.cn/detail/2562137">财联社 12-15 电报 · 亿欧快讯 · 网易财经</a></div>
+<details class="card priority-4" id="entry-4">
+<summary class="section-title">去重说明</summary>
+<p>- 观察项：3 条均经 dedup_check 判定 is_dup=false，不在最近 7 天（12-08 ~ 12-15 08:28）报道标题集合内，保留；MolinX Neso 与 12-08 期「Noble Machines Moby」、12-11 期「Anduril × Path Robotics 焊接」同属工业机器人/具身赛道，但主体为开放权重 VLA 控制模型 + 公开数据集（非工业机器人本体/非焊接），判非重、保留。<br>
+- 观察项：EngineAI BFM 2.0 力感知遥操作与 12-08 期「GigaEvo-Robotics 跨本体控制」、12-13 期「xDofAI 机器人基础模型基础设施」同属机器人基础模型/操控方向，但 BFM 2.0 主打「力感知 + 数百公里多机远程遥操作 + 体育对抗场景」（厂商为 EngineAI，非跨本体控制/非基础设施），判非重、保留；赛力斯 AIROB 与 12-13 期「AGIBOT 智元长隆部署 1000 台人形」、12-12 期「Amazon Fauna 家庭机器人」同为具身产业落地，但主体为「车厂自研品牌 + 自有超级工厂真实任务 + 消费级四足」（厂商赛力斯，非 AGIBOT/非 Amazon 家庭场景），判非重、保留。<br>
+- 观察项：窗口纪律——本期为 12-15 08:28 增量运行（至 20:31，约 12h）。MolinX Neso（RAN 12-15 02:00 GMT ≈ 10:00 北京）、EngineAI BFM 2.0（PRNewswire 12-15 04:00 GMT ≈ 12:00 北京）、赛力斯 AIROB（财联社 12-15 03:00–07:00 GMT ≈ 11:00–15:00 北京）三起均严格落在窗口内，无需扩窗、无需近 48h 补入。<br>
+- 观察项：排除项——Google 新版 Gemini Agent 与 Path Robotics 投资 1.5 亿美元，均被 dedup_check 判 is_dup=true（confidence=1.0，分别与 11-12 期「Gemini 4 Hydrogen」、12-10 期「Anduril × Path Robotics 焊接」撞关键词），按纪律排除；OpenCode（Anomaly）持久化 JS REPL 发布时刻为 12-15 06:01 北京，早于窗口起点 08:28，判窗口外、不入正条、记此观察项。</p>
+</details>
+</div>
+<footer>
+<p>数据来源：MolinX Research / GitHub / Hugging Face（Neso）；PR Newswire / CyberHero &amp; EngineAI（BFM 2.0）；财联社 / 亿欧 / 网易（AIROB）。数据窗口 2026-12-15 08:28 – 20:31（北京时间，增量运行），口径说明：条目时间戳以第一信源（官方博客/GitHub/财联社电报）为准，三起均严格落在窗口内；Google Gemini Agent 与 Path Robotics 因去重判重排除、OpenCode REPL 因窗口外记入观察项。待核实：Neso 代码许可证与第三方复测、BFM 2.0 延迟/力反馈精度、AIROB 消费级四足参数与部署规模。本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
