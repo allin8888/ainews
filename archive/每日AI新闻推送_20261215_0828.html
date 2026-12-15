@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1. OpenAI 发布 Skydive：语音驱动的实时 computer-use 界面，比既有能力快 10 倍以上</a><a class="toc-item" href="#entry-2">2. 2. Striding AI / 清华 / ModelBest 开源 Lento 1.0：纯仿真训练的 27B 实时通用机器人操控 Agent</a><a class="toc-item" href="#entry-3">3. 3. Samsung Research 发布 H-VLA：分层 VLA 用关键动作推理 + 统一相机中心动作空间</a><a class="toc-item" href="#entry-4">4. 4. Wandercraft Calvin 人形完成 120 分钟 2000kg 耐力测试，Renault 计划 2027 部署 350 台</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AICoding">AICoding</button>
+<button class="filter-chip" data-tag="多模态智能体">多模态智能体</button>
+<button class="filter-chip" data-tag="开发工具">开发工具</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="VLA">VLA</button>
+<button class="filter-chip" data-tag="开源">开源</button>
+<button class="filter-chip" data-tag="世界模型">世界模型</button>
+<button class="filter-chip" data-tag="机器人">机器人</button>
+<button class="filter-chip" data-tag="产业落地">产业落地</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. OpenAI 发布 Skydive：语音驱动的实时 computer-use 界面，比既有能力快 10 倍以上</a><a class="toc-item" href="#entry-2">2. Striding AI / 清华 / ModelBest 开源 Lento 1.0：纯仿真训练的 27B 实时通用机器人操控 Agent</a><a class="toc-item" href="#entry-3">3. Samsung Research 发布 H-VLA：分层 VLA 用关键动作推理 + 统一相机中心动作空间</a><a class="toc-item" href="#entry-4">4. Wandercraft Calvin 人形完成 120 分钟 2000kg 耐力测试，Renault 计划 2027 部署 350 台</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="AICoding 多模态智能体 开发工具" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="OpenAI 发布 Skydive：语音驱动的实时 computer-use 界面，比既有能力快 10 倍以上" data-link="https://openai.com/index/meet-skydive/">复制</button><h2><a href="https://openai.com/index/meet-skydive/">1. OpenAI 发布 Skydive：语音驱动的实时 computer-use 界面，比既有能力快 10 倍以上</a></h2><h3>事件概述</h3>
+<p>OpenAI 于 12-14 推出 Skydive，一个把桌面电脑操作「变成说话就干活」的新接口，可通过 macOS 版 ChatGPT 桌面应用访问；官方称其速度比 ChatGPT 现有 computer-use 快 10 倍以上，用户可实时看到屏幕、点击、输入、并在应用间导航，支持语音/文字随时切换。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：区别于既有「截图→模型→再截图」的循环式 computer-use，Skydive 直接把整个桌面的实时视频流送进模型（含动作执行期间），语音以音频 token 流形式直连模型，从而支持「边描述任务边开干」；官方称应用内的图像/视频/音频一律不落盘保留。<br>
+- 实际影响：对 AI Coding 与 Agent 生态是「computer-use 从离散回合到连续实时」的信号——低延迟闭环让 GUI Agent 从演示走向可用，也重新划定了桌面 Agent 的交互上限与隐私（不落盘）门槛；具体基准分数与安全性（越权操作、数据外泄）仍待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>相对既有 computer-use 速度</td><td>&gt;10× 更快（厂商自述）</td><td><div class="bar"><span style="width:95%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>接入平台</td><td>macOS ChatGPT 桌面应用</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>感知通道</td><td>桌面实时视频流 + 语音音频 token 流</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>数据留存</td><td>图/视频/音频不落盘（厂商自述）</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：官方称相对既有 computer-use 快 10 倍以上（厂商自述口径，未给基准分数，待核实）。<br>
+- 代码/论文：产品入口为 macOS ChatGPT 桌面应用（Skydive），无独立开源权重；官方博客与 CNBC/TechCrunch 报道为第一信源。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AICoding</span> <span class="tag" style="color:#bc8cff;border-color:#bc8cff">#多模态智能体</span> <span class="tag" style="color:#f0883e;border-color:#f0883e">#开发工具</span></p><a class="source-link" href="https://openai.com/index/meet-skydive/">OpenAI 官方博客 Meet Skydive · CNBC 报道 · TechCrunch 报道</a></div>
+<div class="card priority-2" id="entry-2" data-tags="具身智能 VLA 开源" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="Striding AI / 清华 / ModelBest 开源 Lento 1.0：纯仿真训练的 27B 实时通用机器人操控 Agent" data-link="https://huggingface.co/RLinf/Lento-1.0">复制</button><h2><a href="https://huggingface.co/RLinf/Lento-1.0">2. Striding AI / 清华 / ModelBest 开源 Lento 1.0：纯仿真训练的 27B 实时通用机器人操控 Agent</a></h2><h3>事件概述</h3>
+<p>Striding AI 联合清华、ModelBest 开源 Lento 1.0——一个基于 Qwen3.8-27B 的开放权重、实时通用机器人操控 Agent（Robot-Use Agent, RUA），配 RUAInfer 与 RLark 运行时，仅用约 6.6k 条纯仿真轨迹做闭环 SFT（零 RL、零实机演示），在 8×H100 上实机端到端延迟降至 0.89s（去网络口径），比专有前沿 RUA 快 10 倍以上。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：提出「Minimal-Complete Agent-Robot Interface（Min ARI）」——把操作压缩到五个可跨本体迁移的原语（ground / move_pose / move_delta / set_gripper / finish，另含移动/双臂扩展），用倒 U 型偏差-方差权衡论证「更小接口 + 更强推理」的最优折中；配冻结 Molmo2-8B（MolmoPoint）+ FastSAM-x + SigLIP2 复合栈，CoT-free 短 Python 单元即完成操作。<br>
+- 实际影响：对具身智能是「开源 + 实时 + 仿真到实机」的稀缺信号——0.89s 实机延迟让 27B 级 VLA 首次够到闭环控制频率门槛，直接降低具身 Agent 对云端专有大模型的依赖；LIBERO 84.87%、RoboTwin 64.0% 等仿真成绩与 Franka 实机 82.5% 平均成功率（vs GPT-6 Astra 97.5%）为厂商自述口径，第三方复测待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>实机 E2E 延迟（8×H100）</td><td>0.89 s</td><td><div class="bar"><span style="width:15%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>GPT-6 Astra 实机延迟</td><td>11.10 s</td><td><div class="bar"><span style="width:95%"></span></div></td><td><span class="badge compare">对比</span></td></tr><tr><td>Franka 四任务平均成功率</td><td>82.5%</td><td><div class="bar"><span style="width:83%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>LIBERO-10 模拟中位延迟（B300）</td><td>0.57 s</td><td><div class="bar"><span style="width:10%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>开源协议</td><td>Apache-2.0</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：实机 E2E 延迟 0.89s（8×H100，去网络口径）；GPT-6 Astra 实机延迟 11.10s；Franka FR3 四任务平均成功率 82.5%（Lento）vs 97.5%（GPT-6 Astra）；LIBERO-10 模拟中 RUAInfer 在 1×B300 中位动作间延迟 0.57s。<br>
+- 代码/论文：开放权重 RLinf/Lento-1.0（Apache-2.0）已上架 Hugging Face，论文 arXiv 2612.18627，代码/服务/云边仓库 RLinf/RPent、RLinf/RUAInfer、RLinf/RLark。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#3fb950;border-color:#3fb950">#VLA</span> <span class="tag" style="color:#3fb950;border-color:#3fb950">#开源</span></p><a class="source-link" href="https://huggingface.co/RLinf/Lento-1.0">Hugging Face RLinf/Lento-1.0 · arXiv 2612.18627 · Pandaily 报道</a></div>
+<div class="card priority-3" id="entry-3" data-tags="具身智能 VLA 世界模型" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="Samsung Research 发布 H-VLA：分层 VLA 用关键动作推理 + 统一相机中心动作空间" data-link="https://research.samsung.com/blog/H-VLA-Hierarchical-Vision-Language-Action-Model-with-Key-Action-Reasoning-and-Motion-Planning-in-a-Unified-Action-Space">复制</button><h2><a href="https://research.samsung.com/blog/H-VLA-Hierarchical-Vision-Language-Action-Model-with-Key-Action-Reasoning-and-Motion-Planning-in-a-Unified-Action-Space">3. Samsung Research 发布 H-VLA：分层 VLA 用关键动作推理 + 统一相机中心动作空间</a></h2><h3>事件概述</h3>
+<p>Samsung Research 于 12-14 发布 H-VLA（Hierarchical VLA），一个显式解耦「高层关键动作推理」与「低层运动生成」的分层 VLA 框架：先预测结构化的 key-action（语义关键步的末端执行器位姿与夹爪状态），再由 Motion Planning Model 在统一相机中心动作空间里生成稠密动作块，配合两阶段训练提升跨数据集/本体/视角迁移。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：用预训练 Prismatic-7B VLM 提取多模态特征，把「末端状态 / key-action / 动作」统一进相机中心动作空间以削弱异构数据集与多本体的不一致性；SimplerEnv 与 Agilex 双端验证。<br>
+- 实际影响：对具身 VLA 是「分层语义推理 + 统一动作表征」路线的强证据——OOD Position 下保持 83% 平均成功率、较最强基线提升 47 个百分点，指向鲁棒跨本体迁移；全部为厂商自述口径，第三方复测与模型卡/代码是否开放待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>SimplerEnv Google Robot VM</td><td>91%</td><td><div class="bar"><span style="width:91%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>Agilex ID 平均成功率</td><td>93%</td><td><div class="bar"><span style="width:93%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>Agilex ID 对比 π0</td><td>83%</td><td><div class="bar"><span style="width:83%"></span></div></td><td><span class="badge compare">对比</span></td></tr><tr><td>Agilex OOD Position</td><td>83%</td><td><div class="bar"><span style="width:83%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：SimplerEnv Google Robot VM 91%、VA 84%、WidowX VM 81%（仿真）；Agilex ID 平均成功率 93%（对比最强基线 π0 83%，+10pt），OOD Position 83%（对比 MolmoAct2 36%、π0/π0.5 31%，+47pt）。<br>
+- 代码/论文：官方博客附论文链接（"Link to the paper"）；代码/模型是否开源、具体论文编号待核实。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#3fb950;border-color:#3fb950">#VLA</span> <span class="tag" style="color:#bc8cff;border-color:#bc8cff">#世界模型</span></p><a class="source-link" href="https://research.samsung.com/blog/H-VLA-Hierarchical-Vision-Language-Action-Model-with-Key-Action-Reasoning-and-Motion-Planning-in-a-Unified-Action-Space">Samsung Research 官方博客 H-VLA</a></div>
+<div class="card priority-4" id="entry-4" data-tags="具身智能 机器人 产业落地" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="Wandercraft Calvin 人形完成 120 分钟 2000kg 耐力测试，Renault 计划 2027 部署 350 台" data-link="https://www.wandercraft.eu">复制</button><h2><a href="https://interestingengineering.com/ai-robotics/wandercraft-calvin-humanoid-robot-video">4. Wandercraft Calvin 人形完成 120 分钟 2000kg 耐力测试，Renault 计划 2027 部署 350 台</a></h2><h3>事件概述</h3>
+<p>巴黎工业机器人公司 Wandercraft 发布其 Calvin 工业人形的耐力测试延时视频：120 分钟连续作业、累计搬运约 2000kg（4409 磅）纸箱、宣称 100% 任务成功率与亚厘米放置精度；Renault（2025-06 持有少数股权）正在法国 Douai 工厂测试 Calvin 做轮胎搬运（每次两只、约 30kg）。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：Calvin 面向工厂物料搬运，负载能力约 40–50kg；耐力测试聚焦「连续无失败」而非峰值速度，是工业人形从单技能演示走向「可排班连续作业」可靠性维度的信号。<br>
+- 实际影响：对具身产业落地是「OEM 客户 + 明确部署数量」的实锤——Renault 计划 2026 年底约 10 台、2027 年底法国/西班牙工厂 350 台；但公司未披露搬运箱数、单箱重量与是否全程自主（测试尾声可见两名人员接近机器人），自主性与可靠性口径待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>单次搬运量</td><td>2000 kg</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>连续作业时长</td><td>120 分钟</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>任务成功率（自述）</td><td>100%</td><td><div class="bar"><span style="width:100%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>Renault 2027 部署计划</td><td>350 台</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>是否全自主</td><td>未披露（待核实）</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：120 分钟连续搬运 2000kg、自述 100% 成功率、亚厘米放置精度（厂商自述，是否全自主未披露）。<br>
+- 代码/论文：无公开代码/论文，产品为 Wandercraft Calvin 本体；Renault Douai 工厂测试与部署计划为产业信号，具体合同条款待核实。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#机器人</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#产业落地</span></p><a class="source-link" href="https://interestingengineering.com/ai-robotics/wandercraft-calvin-humanoid-robot-video">Wandercraft 官方视频 · Interesting Engineering 报道 · TechRepublic 报道</a></div>
+<details class="card priority-5" id="entry-5">
+<summary class="section-title">去重说明</summary>
+<p>- 观察项：4 条均经 dedup_check 判定 is_dup=false，不在最近 7 天（12-08 ~ 12-14）报道标题集合内，保留；OpenAI Skydive 为 12-14 新发布、非 12-12/12-13 期「GitHub Copilot 接入 GPT-6.3 Astra」同题材（主体为桌面 computer-use 界面而非 Copilot 模型接入），判非重、保留。<br>
+- 观察项：Samsung H-VLA 与 12-08 期「NVIDIA Alpamayo 2 Edge / GR00T 2」、12-10 期「Kairos 3.2 World-Action Model」同属具身 VLA/世界模型赛道，但厂商（三星 vs NVIDIA/ACE）与方法路线（分层 key-action + 统一相机中心动作空间 vs 端到端世界动作模型）不同，判非重、保留；Lento 1.0 与 12-08 期「Humanoid World 基准」、12-14 期「HumanoidDojo」同属人形/机器人评测但主体为开放权重实时 RUA 模型，判非重、保留；Wandercraft Calvin 与 12-11 期「Anduril × Path Robotics 焊接」「Noble Machines Moby」同为工业机器人但厂商与场景（Renault 汽车轮胎/物料搬运 vs 焊接/通用工业）不同，判非重、保留。<br>
+- 观察项：窗口纪律——本期为 12-14 21:57 增量运行（至 12-15 08:28，约 10.5h）。Skydive（12-14 美东发布 ≈ 12-15 北京）与 Calvin 报道（TechRepublic 12-14 15:00 GMT ≈ 12-14 23:00 北京）落在窗口内；Samsung H-VLA（官方博客 12-14 03:00 GMT ≈ 11:00 北京）与 Lento 1.0（首发 12-11，12-14 白天报道）首发略早于窗口起点，按 skill 规则以「近 48h 仍有讨论热度」补入并在标题标注首发/报道时间，不扩窗、不征询。</p>
+</details>
+</div>
+<footer>
+<p>数据来源：OpenAI 官方博客、CNBC、TechCrunch（Skydive）；Hugging Face RLinf / arXiv 2612.18627 / Pandaily（Lento 1.0）；Samsung Research 官方博客（H-VLA）；Wandercraft / Interesting Engineering / TechRepublic（Calvin）。数据窗口 2026-12-14 21:57 – 2026-12-15 08:28（北京时间，增量运行），口径说明：条目时间戳以第一信源为准，Skydive 与 Calvin 报道落在窗口内，H-VLA 与 Lento 1.0 首发略早于窗口起点、按近 48h 讨论热度补入并标注首发/报道时间。待核实：Skydive 10× 速度基准与安全边界、Lento 1.0 第三方复测与权重可下载状态、H-VLA 论文编号与代码开源情况、Calvin 是否全自主与 Renault 合同条款。本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
