@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. LangChain 发布 raven-1：面向 Agent 轨迹评测的专用模型，年内免费</a><a class="toc-item" href="#entry-2">2. Replit 收购 Cline：AI 编程赛道整合潮的下一张多米诺</a><a class="toc-item" href="#entry-3">3. Cohere 发布 North Code：面向受管企业场景的 AI 编程治理层</a><a class="toc-item" href="#entry-4">4. Cognition 再收购 Geliq：两个月内第二笔安全并购，从 AI 编程转向网络防御</a><a class="toc-item" href="#entry-5">5. InSpatio 开源 Real2Sim2Real 全栈系统 INSPATIO-R2S2R V1.0：仅用仿真数据部署具身 AI</a><a class="toc-item" href="#entry-6">6. 首届 McKnight Agent Trust Index：数据库平台上的 Agent 治理基准，「100% 执行才是治理」</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="Agent评测">Agent评测</button>
+<button class="filter-chip" data-tag="AICoding">AICoding</button>
+<button class="filter-chip" data-tag="Agent基础设施">Agent基础设施</button>
+<button class="filter-chip" data-tag="并购">并购</button>
+<button class="filter-chip" data-tag="开源">开源</button>
+<button class="filter-chip" data-tag="企业落地">企业落地</button>
+<button class="filter-chip" data-tag="Agent治理">Agent治理</button>
+<button class="filter-chip" data-tag="安全">安全</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="仿真">仿真</button>
+<button class="filter-chip" data-tag="评测基准">评测基准</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. LangChain 发布 raven-1：面向 Agent 轨迹评测的专用模型，年内免费</a><a class="toc-item" href="#entry-2">2. Replit 收购 Cline：AI 编程赛道整合潮的下一张多米诺</a><a class="toc-item" href="#entry-3">3. Cohere 发布 North Code：面向受管企业场景的 AI 编程治理层</a><a class="toc-item" href="#entry-4">4. Cognition 再收购 Geliq：两个月内第二笔安全并购，从 AI 编程转向网络防御</a><a class="toc-item" href="#entry-5">5. InSpatio 开源 Real2Sim2Real 全栈系统 INSPATIO-R2S2R V1.0：仅用仿真数据部署具身 AI</a><a class="toc-item" href="#entry-6">6. 首届 McKnight Agent Trust Index：数据库平台上的 Agent 治理基准，「100% 执行才是治理」</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="Agent评测 AICoding Agent基础设施" style="border-left:3px solid #8b949e"><h2><a href="https://www.msn.com/en-us/technology/artificial-intelligence/ai-agent-evaluation-langchain-raven-1-free-through-year-end-trails-anthropic-opus-5-5-by-8-points/ar-AA2jLiME">LangChain 发布 raven-1：面向 Agent 轨迹评测的专用模型，年内免费</a></h2><h3>事件概述</h3>
+  <div class="section-content">LangChain 于 12 月 16 日发布 raven-1，一个面向 LangSmith 的 Agent 轨迹评测模型，可对最长 500 万 token 的 Agent 会话轨迹打分，12 月 31 日前免费开放。其评测理念是从「抽检」转向「全量轨迹审查」——最终答案可能掩盖过程中的反复失败与指令遗漏，而轨迹分析能暴露这些行为。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content"><strong>核心机制</strong>：专用轨迹分析模型替代通用大模型逐条重读全部会话，将评测成本结构从「按 token 全量付费」变为「专用模型批量打分」，并把判断与证据链接（judgment-evidence linking）绑定。<strong>实际影响</strong>：对部署大规模 Agent 的工程团队，全量轨迹审查的经济性首次变得可行；评测基础设施厂商（而非模型厂商）成为竞争主体。</div>
+  <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>LangChain 官方基准</td><td>77</td><td><div class="bar"><span style="width:77%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>与 Opus 5.5 分差</td><td>-8 分</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>支持轨迹长度</td><td>500万 token</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+  <div class="section-content">LangChain 自述基准得分 77，较 Anthropic Opus 5.5 低 8 分（约 85，按分差推算，待核实）；支持单轨迹至 500 万 token；LangSmith 生态内使用，12-31 前免费。</div>
+  <div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent评测</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#AICoding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent基础设施</span></div>
+  <div class="source-link">Tech Times / LangChain · 2026-12-16</div></div>
+<div class="card priority-2" id="entry-2" data-tags="并购 AICoding 开源" style="border-left:3px solid #8b949e"><h2><a href="https://www.theinformation.com/newsletters/ai-agenda/replit-buys-small-coding-rival-paying-6-5-million-per-employee">Replit 收购 Cline：AI 编程赛道整合潮的下一张多米诺</a></h2><h3>事件概述</h3>
+  <div class="section-content">估值 90 亿美元的 Replit 收购开源编程 Agent 项目 Cline，The Information 独家报道（Replit 总裁 Michele Catasta 确认），按员工计收购对价达 650 万美元/人。这是 AI 编程行业整合潮的最新一例。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content"><strong>核心机制</strong>：Cline 是 VS Code 生态中最活跃的开源 coding agent 之一，收购使其代码库与用户群并入 Replit 的商业化平台。<strong>实际影响</strong>：开源 coding agent 独立生存空间被进一步压缩；「收购即整合」模式（高额 per-employee 对价抢人抢代码）正在成为大厂与高估值明星公司之间争夺 AI 编程资产的常规手段。</div>
+  <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>Replit 最新私募估值</td><td>90亿美元</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>per-employee 对价</td><td>650万美元</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+  <div class="section-content">Replit 最新私募估值 90 亿美元；per-employee 对价 650 万美元；Cline 开源仓库（GitHub），收购后是否继续开源「待核实」。</div>
+  <div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#并购</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#AICoding</span> <span class="tag" style="color:#3fb950;border-color:#3fb950">#开源</span></div>
+  <div class="source-link">The Information · 2026-12-16</div></div>
+<div class="card priority-3" id="entry-3" data-tags="AICoding 企业落地 Agent治理" style="border-left:3px solid #8b949e"><h2><a href="https://www.unite.ai/cohere-launches-north-code-for-governed-enterprise-ai-coding/">Cohere 发布 North Code：面向受管企业场景的 AI 编程治理层</a></h2><h3>事件概述</h3>
+  <div class="section-content">Cohere 于 12 月 17 日正式推出 North Code，让工程团队在部署 coding agent 和 PR 审查流程时，可以统一强制执行针对模型、工具与支出的策略。发布前已在内部日常使用。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content"><strong>核心机制</strong>：将「治理」作为 coding agent 的一等公民——策略引擎约束可用模型、可用工具与预算上限，agent 行为在策略边界内运行，面向合规敏感的企业环境。<strong>实际影响</strong>：企业 AI coding 的落地瓶颈正在从能力转向治理与审计；「受管 coding agent」作为独立产品品类出现，与裸模型 API 形成分层。</div>
+  <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>策略治理维度</td><td>模型/工具/支出</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>公开基准</td><td>待核实</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+  <div class="section-content">治理维度：模型 / 工具 / 支出三类策略强制（定性，无公开基准，待核实）；随产品发布，具体 API 形态「待核实」。</div>
+  <div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#AICoding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#企业落地</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent治理</span></div>
+  <div class="source-link">Unite.AI · 2026-12-17</div></div>
+<div class="card priority-4" id="entry-4" data-tags="并购 AICoding 安全" style="border-left:3px solid #8b949e"><h2><a href="https://www.digitaltoday.co.kr/en/view/140326/cognition-expands-from-ai-coding-to-cyber-defense-with-another-security-acquisition">Cognition 再收购 Geliq：两个月内第二笔安全并购，从 AI 编程转向网络防御</a></h2><h3>事件概述</h3>
+  <div class="section-content">Devin 开发商 Cognition 于 12 月 16 日被 TechCrunch 报道收购安全公司 Geliq，这是其不到两个月内的第二笔安全领域收购。Geliq 提供加密货币安全方案，曾服务 Zcash 等项目。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content"><strong>核心机制</strong>：Cognition 以 coding agent 为基座向安全/网络防御场景延伸，收购标的提供攻防数据与客户入口，「AI 写代码 → AI 做安全运营」的能力链闭环。<strong>实际影响</strong>：coding agent 的商业模式正在外溢到高价值垂直行业；Devin 系资产组合的扩张方向（安全）可作为观察 AI 编程公司第二曲线的样本。</div>
+  <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>近 2 个月安全类收购</td><td>2 笔</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>Cognition 最新估值（12-06 背景）</td><td>780亿美元</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+  <div class="section-content">近 2 个月安全类收购 2 笔；Geliq 客户含 Zcash 等加密项目；Cognition 上月融资 30 亿美元、估值 780 亿美元（12-06 已报，背景参考）。</div>
+  <div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#并购</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#AICoding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#安全</span></div>
+  <div class="source-link">TechCrunch / DigitalToday · 2026-12-16</div></div>
+<div class="card priority-5" id="entry-5" data-tags="具身智能 开源 仿真" style="border-left:3px solid #3fb950"><h2><a href="https://www.prnewswire.com/news-releases/inspatio-open-sources-full-stack-real2sim2real-system-enabling-real-world-deployment-of-embodied-ai-models-using-only-simulation-data-302967123.html">InSpatio 开源 Real2Sim2Real 全栈系统 INSPATIO-R2S2R V1.0：仅用仿真数据部署具身 AI</a></h2><h3>事件概述</h3>
+  <div class="section-content">3D 空间智能公司 InSpatio 于 12 月 15 日开源 INSPATIO-R2S2R V1.0 全栈 Real2Sim2Real 系统，主张仅使用仿真数据即可将具身 AI 模型部署到真实世界。⚠️ 该发布早于 24h 窗口约 2 天，作为仍有讨论热度的近 48h+ 开源事件纳入（源时间戳 12-15）。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content"><strong>核心机制</strong>：Real2Sim2Real 管线把真实场景重建为仿真、在仿真中训练/评估、再回迁真实部署；全栈开源意味着场景重建、策略训练与回迁评估的工具链可复用。<strong>实际影响</strong>：降低具身智能的数据瓶颈——机器人真实遥操作数据昂贵稀缺，若纯仿真训练策略可迁移，将显著改变 VLA/具身基础模型的研发成本曲线。</div>
+  <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>发布版本</td><td>INSPATIO-R2S2R V1.0</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>仿真→真机成功率</td><td>待核实</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+  <div class="section-content">发布版本 INSPATIO-R2S2R V1.0 全栈开源（GitHub 仓库随新闻稿发布）；仿真到真机的任务成功率「待核实」（官方未公布量化指标）。</div>
+  <div class="tags"><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#3fb950;border-color:#3fb950">#开源</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#仿真</span></div>
+  <div class="source-link">PR Newswire · 2026-12-15（近 48h+ 事件）</div></div>
+<div class="card priority-6" id="entry-6" data-tags="Agent治理 评测基准 Agent基础设施" style="border-left:3px solid #8b949e"><h2><a href="https://venturebeat.com/security/100-or-it-isnt-governance-inside-the-first-mcknight-agent-trust-index-benchmark">首届 McKnight Agent Trust Index：数据库平台上的 Agent 治理基准，「100% 执行才是治理」</a></h2><h3>事件概述</h3>
+  <div class="section-content">McKnight Foundation 发布首届 Agent Trust Index，对六个数据库平台的 AI Agent 治理做基准测试，维度包括策略强制（policy enforcement）、攻击遏制（attack containment）与审计可见性（audit visibility），提出「非 100% 即非治理」的判定口径。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content"><strong>核心机制</strong>：把「Agent 在数据基础设施层的权限行为」变成可量化基准——策略是否 100% 被强制、越权/注入攻击是否被遏制、操作是否可审计，是 agent 生产化部署的底座问题。<strong>实际影响</strong>：Agent 与数据平台的信任边界正在成为独立评测领域；对 AI coding agent 访问企业数据库的场景（查询、迁移、修复）直接相关，可作为选型数据库/数据网关的参考维度。</div>
+  <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>受评数据库平台</td><td>6 家</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>治理判定口径</td><td>策略强制须 100%</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+  <div class="section-content">受评平台 6 家（具体名单与得分 VentureBeat 原文有载，全文核对「待核实」）；治理判定口径「策略强制须 100%」。</div>
+  <div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent治理</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#评测基准</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent基础设施</span></div>
+  <div class="source-link">VentureBeat · 2026-12-16</div></div>
+</div>
+<footer>
+  <p>数据来源：Tech Times、The Information、Unite.AI、TechCrunch/DigitalToday、PR Newswire、VentureBeat。时效窗口 2026-12-16 20:28 ~ 2026-12-17 20:27（北京时间）；InSpatio R2S2R 为近 48h+ 事件并已在条目中标注源时间戳。内容仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
