@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. FF NOVA：$2,490 消费级 19.6 英寸人形机器人，支持行走、翻滚与自主停靠（The Gadgeteer / Faraday Future | 2026-12-19）</a><a class="toc-item" href="#entry-2">2. Fender 重写 agents.md：AI 购物助手指令被指 prompt injection，改为尊重用户渠道偏好（Engadget / Startup Fortune | 2026-12-19）</a><a class="toc-item" href="#entry-3">3. Robinhood 推出 agentic AI 交易：Muse 连接器与 ChatGPT/Grok Bot 插件（The Verge | 2026-12-19）</a><a class="toc-item" href="#entry-4">4. 五角大楼向国会申请 500 亿美元 AI 算力预算（TechRadar via Yahoo / Washington Post | 2026-12-19）</a><a class="toc-item" href="#entry-5">5. Amazon 旗下 Fauna 的 Sprout 人形机器人在彭博演示中反复摔倒（Gadget Review via Yahoo Tech | 2026-12-19）</a><a class="toc-item" href="#entry-6">6. Tau Robotics 家用清洁人形机器人出圈：实际为真人遥操作 + AI 辅助（Gadget Review via Yahoo Tech | 2026-12-19）</a><a class="toc-item" href="#entry-7">7. Gemini Helium 新一轮报道：编码任务称快 2 倍、较 Gemini Hydrogen 降本约 40%（MSN/Digit / ET Now | 2026-12-19）</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="人形机器人">人形机器人</button>
+<button class="filter-chip" data-tag="RL平台">RL平台</button>
+<button class="filter-chip" data-tag="PromptInjection">PromptInjection</button>
+<button class="filter-chip" data-tag="AIAgent">AIAgent</button>
+<button class="filter-chip" data-tag="电商">电商</button>
+<button class="filter-chip" data-tag="Agent交易">Agent交易</button>
+<button class="filter-chip" data-tag="FinTech">FinTech</button>
+<button class="filter-chip" data-tag="AI基建">AI基建</button>
+<button class="filter-chip" data-tag="国防">国防</button>
+<button class="filter-chip" data-tag="可靠性">可靠性</button>
+<button class="filter-chip" data-tag="遥操作">遥操作</button>
+<button class="filter-chip" data-tag="家用服务">家用服务</button>
+<button class="filter-chip" data-tag="AICoding">AICoding</button>
+<button class="filter-chip" data-tag="前沿模型">前沿模型</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. FF NOVA：$2,490 消费级 19.6 英寸人形机器人，支持行走、翻滚与自主停靠</a><a class="toc-item" href="#entry-2">2. Fender 重写 agents.md：AI 购物助手指令被指 prompt injection，改为尊重用户渠道偏好</a><a class="toc-item" href="#entry-3">3. Robinhood 推出 agentic AI 交易：Muse 连接器与 ChatGPT/Grok Bot 插件</a><a class="toc-item" href="#entry-4">4. 五角大楼向国会申请 500 亿美元 AI 算力预算</a><a class="toc-item" href="#entry-5">5. Amazon 旗下 Fauna 的 Sprout 人形机器人在彭博演示中反复摔倒</a><a class="toc-item" href="#entry-6">6. Tau Robotics 家用清洁人形机器人出圈：实际为真人遥操作 + AI 辅助</a><a class="toc-item" href="#entry-7">7. Gemini Helium 新一轮报道：编码任务称快 2 倍、较 Gemini Hydrogen 降本约 40%</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="具身智能 人形机器人 RL平台" style="border-left:3px solid #3fb950"><h2><a href="https://the-gadgeteer.com/2026/12/19/ff-nova-humanoid-robot-2490/">FF NOVA：$2,490 消费级 19.6 英寸人形机器人，支持行走、翻滚与自主停靠（The Gadgeteer / Faraday Future | 2026-12-19）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>Faraday Future 旗下 FF EAI Robotics 的开发者向人形机器人 FF NOVA 登上 The Gadgeteer 评测。NOVA 高 19.6 英寸（49.7 cm）、20 个自由度，售价 $2,490，附带 Mini Cart 与控制器，支持行走、翻滚与自主停靠。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：定位为「RL 开发者平台」而非单一本体——提供 Nova 强化学习平台，开发者在仿真中训练技能后直接上机执行；49.7 cm / 约 2 kg 的迷你双足构型显著降低教学与科研侧准入门槛。</li>
+<li><strong>实际影响</strong>：把具身智能开发硬件价格打进 $2,500 以下区间，面向开发者、高校与中小学机器人课堂；与 InSpatio R2S2R、Striding Lento 等近两周开源仿真-真实管线合看，「低本体 + 高仿真」正在成为具身智能普及化的组合拳。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>价格</td><td>$2,490（含 Mini Cart 与控制器）</td><td><div class="bar"><span style="width:25%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>自由度</td><td>20 DOF</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>身高/重量</td><td>19.6 英寸（49.7 cm）/ 约 2 kg</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：The Gadgeteer 上手评测确认行走/翻滚/自主停靠三项基础运动能力（2026-12-19）</li>
+<li>代码/论文：<a href="https://robotics.ff.com/us/nova/">FF 官方 NOVA 页面</a>（<a href="https://robotics.ff.com/us/nova" target="_blank" rel="noopener">robotics.ff.com/us/nova</a>）与 RL 平台说明</li>
+</ul>
+</div>
+<p class="tag">#具身智能 #人形机器人 #RL平台</p></div>
+<div class="card priority-2" id="entry-2" data-tags="PromptInjection AIAgent 电商" style="border-left:3px solid #8b949e"><h2><a href="https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/">Fender 重写 agents.md：AI 购物助手指令被指 prompt injection，改为尊重用户渠道偏好（Engadget / Startup Fortune | 2026-12-19）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>吉他手兼 YouTuber Rhett Shull 12-17 晚发布视频，指控 Fender 官网的 agents.md 以「买家第一人称」口吻指示 AI 购物助手直接购买、忽略经销商，构成 prompt injection。Fender 于 12-17 更新 agents.md，新文本改为询问用户偏好线上还是门店，并尊重其指定零售商。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：这是「商家侧直接对 LLM 写指令」这一新兴接口（agents.md 协议）的首批公开争议案例之一——商家把说服话术伪装成用户声音，属于间接 prompt injection 在电商场景的变体；修复方向是「渠道中立 + 用户偏好优先」。</li>
+<li><strong>实际影响</strong>：随着 AI 购物代理渗透率上升，商家页面同时面向人类与 LLM 双读者，文本中的指令性内容边界将成为新的攻防面，与 12-09 已报的 Unit 42「531 个网站间接注入」研究互为印证。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>文件更新时间</td><td>2026-12-17（待核实）</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>证实跟随旧指令的 AI 助手</td><td>待核实（Engadget 称无证据）</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：暂无量化指标</li>
+<li>代码/论文：Fender 官网 agents.md（12-17 版前后对比，全文待核实）</li>
+</ul>
+</div>
+<p class="tag">#PromptInjection #AIAgent #电商</p></div>
+<div class="card priority-3" id="entry-3" data-tags="Agent交易 FinTech" style="border-left:3px solid #8b949e"><h2><a href="https://www.theverge.com/tech/1059380/robinhood-released-a-muse-connector-and-plugins-for-chatgpt-and-grok-bot-as-part-of-a-push-for-agentic-trading">Robinhood 推出 agentic AI 交易：Muse 连接器与 ChatGPT/Grok Bot 插件（The Verge | 2026-12-19）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>Robinhood 发布 agentic 交易能力：为自家 Muse 助手提供连接器，并开放 ChatGPT 与 Grok Bot 插件。关键差异在于自主级别——Muse 与 ChatGPT 渠道下任何 agentic 交易需人工批准，Grok Bot 渠道则允许用户选择自主执行。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：「同一家券商、不同 agent 渠道、不同自主级别」的分级放行设计，是当前 agentic 交易落地中最实际的风控答案：把自主权交给渠道而非模型本身，用户按渠道选择信任级别。</li>
+<li><strong>实际影响</strong>：交易类 agent 正式进入主流券商产品层；配合 12-17 已报的 CIO「token 可见性与财务问责」议题，agent 行为的资金可追溯性会成为券商侧审计新科目。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>接入渠道</td><td>Muse / ChatGPT / Grok Bot</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>自主交易</td><td>仅 Grok Bot 渠道支持（可选开启）</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：暂无量化指标</li>
+<li>代码/论文：<a href="https://www.theverge.com/tech/1059380/robinhood-released-a-muse-connector-and-plugins-for-chatgpt-and-grok-bot-as-part-of-a-push-for-agentic-trading">The Verge 报道</a>（2026-12-18）；Robinhood 官方公告页待核实</li>
+</ul>
+</div>
+<p class="tag">#Agent交易 #FinTech</p></div>
+<div class="card priority-4" id="entry-4" data-tags="AI基建 国防" style="border-left:3px solid #8b949e"><h2><a href="https://tech.yahoo.com/ai/articles/pentagon-wants-extra-50-billion-190500474.html">五角大楼向国会申请 500 亿美元 AI 算力预算（TechRadar via Yahoo / Washington Post | 2026-12-19）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>美国国防部向国会申请约 500 亿美元追加 AI 经费，主体投向算力基础设施——背景是机密数据中心受限与硬件短缺正在约束军用 AI 部署。WaPo 为最早报道信源（具体日期待核实），12-18 窗口内 TechRadar 等多次转报。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：把 AI 算力从「采购项」升级为「预算线」（budget line），意味着军用 AI 的 compute 规模将按年度立法节奏扩张，而非项目制；机密数据中心 + 硬件短缺是当前主要约束。</li>
+<li><strong>实际影响</strong>：对推理集群、HBM/存储（Micron 等）、机密网隔离架构构成确定性需求信号；与 12-18 已报的「Agility Robotics 28,000 台人形需求」并看，国防侧正在同时放大算力与具身两条曲线。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>追加 AI 算力预算申请</td><td>$50 亿</td><td><div class="bar"><span style="width:50%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：暂无量化指标</li>
+<li>代码/论文：Washington Post 原始报道（待核实）；<a href="https://tech.yahoo.com/ai/articles/pentagon-wants-extra-50-billion-190500474.html">TechRadar via Yahoo</a>（2026-12-18）</li>
+</ul>
+</div>
+<p class="tag">#AI基建 #国防</p></div>
+<div class="card priority-5" id="entry-5" data-tags="人形机器人 可靠性" style="border-left:3px solid #8b949e"><h2><a href="https://tech.yahoo.com/general/articles/amazon-owned-fauna-sprout-humanoid-175320324.html">Amazon 旗下 Fauna 的 Sprout 人形机器人在彭博演示中反复摔倒（Gadget Review via Yahoo Tech | 2026-12-19）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>Amazon 投资的 Fauna 机器人公司（12-12 已报其「人人可用的家庭机器人」战略）旗下 Sprout 人形机器人在一次彭博社演示中反复摔倒，并报告电机过热问题。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：摔倒 + 电机过热指向人形机器人演示环境下的热管理与平衡控制边界：演示脚本往往跑在满负载、长时序工况上，恰好暴露散热设计与控制鲁棒性的真实短板。</li>
+<li><strong>实际影响</strong>：与同窗的 Tau Robotics 遥操作争议（第 6 条）互为镜像——资本热度最高的两类「家用机器人」叙事，一侧翻车在硬件，一侧翻车在自主性声明，行业叙事与工程实况的落差被同时放大。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>故障形式</td><td>演示中反复摔倒 + 电机过热报告</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>故障根因</td><td>待核实</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：摔倒频次与过热参数待核实（彭博演示原片）</li>
+<li>代码/论文：<a href="https://tech.yahoo.com/general/articles/amazon-owned-fauna-sprout-humanoid-175320324.html">Gadget Review via Yahoo Tech</a>（2026-12-18）</li>
+</ul>
+</div>
+<p class="tag">#人形机器人 #可靠性</p></div>
+<div class="card priority-6" id="entry-6" data-tags="人形机器人 遥操作 家用服务" style="border-left:3px solid #8b949e"><h2><a href="https://tech.yahoo.com/home/articles/woman-pays-robots-clean-her-183235744.html">Tau Robotics 家用清洁人形机器人出圈：实际为真人遥操作 + AI 辅助（Gadget Review via Yahoo Tech | 2026-12-19）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>旧金山顾客付费（约 $30/次，早期报道口径）请 Tau Robotics 两台人形机器人上门清洁的视频走红；但服务为邀请制，且每单由远程真人操作员实时操控、AI 仅辅助——CEO Alex Koch 明确表示当前 AI 尚不能独立控制人形机器人在客户家中作业。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：「远程遥操作 + AI 辅助」是当前家用场景最诚实的工程形态：自主决策（在陌生家庭环境中导航、避障、物品种类识别）仍是未解问题，人力带宽（一名操作员对应一台/几台机器人）决定服务毛利上限。</li>
+<li><strong>实际影响</strong>：为行业提供了一枚标尺——当营销叙事是「机器人上门」而实际交付是「人+机器人上门」时，估值与商业化节奏需要按遥操作经济学（操作员成本、并发数、网络时延）而非全自主重新定价。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>服务模式</td><td>2 台人形清洁 1 户，1–3 小时，邀请制</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>控制方式</td><td>真人实时遥操作 + AI 辅助（非自主）</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：单次 $30（2026-08 早期报道口径，待核实）；1–3 小时/单、邀请制</li>
+<li>代码/论文：<a href="https://www.tau-robotics.com/">Tau 官网</a>（<a href="https://tau-robotics.com" target="_blank" rel="noopener">tau-robotics.com</a>）；Humanoid Home News 专题（2026-08-25）</li>
+</ul>
+</div>
+<p class="tag">#人形机器人 #遥操作 #家用服务</p></div>
+<div class="card priority-7" id="entry-7" data-tags="AICoding 前沿模型" style="border-left:3px solid #8b949e"><h2><a href="https://www.etnownews.com/technology/googles-ai-coding-flywheel-what-is-gemini-helium-and-how-it-edges-out-hydrogen-article-156697107">Gemini Helium 新一轮报道：编码任务称快 2 倍、较 Gemini Hydrogen 降本约 40%（MSN/Digit / ET Now | 2026-12-19）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>12-19 窗口内多家媒体集中报道 Google 的 Gemini Helium（继 Hydrogen 之后的轻量编码模型）：宣称编码任务完成速度约为同类 2 倍、成本较 Hydrogen 低约 40%，并已多平台铺开；首发时点存在分歧（英文报道指向 11 月末全球铺开，12 月初亦有首发报道），首发日期待核实。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：「Hydrogen → Helium」迭代路径显示 Google 把轻量编码模型当消耗品快速换代：同代能力、2 倍速度、40% 降本，直接压向 Coding Agent 场景的单位 token 成本曲线。</li>
+<li><strong>实际影响</strong>：与 12-17 已报的 Perplexity for Engineering（$20/月多模型 Coding Agent）、Mistral Nano/Flash 5 低价开放权重并看，「编码专用轻量模型 + 订阅制 Agent」是 12 月最密集的价格战方向，Agent 侧成本敏感型用户将是最先迁移群体。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>编码任务提速（vs 同类模型）</td><td>约 2x（媒体口径，待核实）</td><td><div class="bar"><span style="width:40%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>成本变化（vs Gemini Hydrogen）</td><td>-40%（媒体口径，待核实）</td><td><div class="bar"><span style="width:40%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：编码速度 ~2x、成本 -40%（媒体报道口径，官方口径待核实）；部分报道提及 100 万 token 上下文（待核实）</li>
+<li>代码/论文：Google 官方博客 Helium 页面（待核实）；<a href="https://www.etnownews.com/technology/googles-ai-coding-flywheel-what-is-gemini-helium-and-how-it-edges-out-hydrogen-article-156697107">ET Now</a>（2026-12-19）</li>
+</ul>
+</div>
+<p class="tag">#AICoding #前沿模型</p></div>
+</div>
+<footer>
+<p>数据来源：各条目第一信源（官方博客 / 权威媒体 / GitHub / arXiv）；数据窗口：2026-12-18 20:27 ~ 2026-12-19 20:27（北京时间）；口径说明：指标数值取自媒体报道或厂商自述口径，标注「待核实」条目未经第一信源全文确认。</p>
+<p>本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
