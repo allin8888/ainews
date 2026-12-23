@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+<div class="meta">时效窗口：2026-12-22 20:27 ~ 2026-12-23 20:27（北京时间）· 5 条精选</div>
+<nav class="toc"><a class="toc-item" href="#entry-1">1. JFrog 发现约 1 万虚假 AI agent 技能包传播 Windows 凭证窃贼</a><a class="toc-item" href="#entry-2">2. Stably AI 开源并行编码 Agent 开发环境 Orca：Git Worktree 隔离多 Agent 协作，GitHub 破 20 万星</a><a class="toc-item" href="#entry-3">3. Mendix CLI Beta：AI Coding Agent 可在无 Studio Pro 环境下直接编辑与构建应用</a><a class="toc-item" href="#entry-4">4. Trust3 AI 推出 Agent DOS™：统一端云 AI Agent 发现能力，填补企业影子 AI 安全盲区</a><a class="toc-item" href="#entry-5">5. Cisco 产品线负责人预测 AI Agent 渗透率达 25%-30%，网络安全市场空间超越编程领域</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AI安全">AI安全</button>
+<button class="filter-chip" data-tag="供应链攻击">供应链攻击</button>
+<button class="filter-chip" data-tag="Agent治理">Agent治理</button>
+<button class="filter-chip" data-tag="开源">开源</button>
+<button class="filter-chip" data-tag="CodingAgent">CodingAgent</button>
+<button class="filter-chip" data-tag="并行开发">并行开发</button>
+<button class="filter-chip" data-tag="GitWorktree">GitWorktree</button>
+<button class="filter-chip" data-tag="低代码">低代码</button>
+<button class="filter-chip" data-tag="Mendix">Mendix</button>
+<button class="filter-chip" data-tag="Agent工具链">Agent工具链</button>
+<button class="filter-chip" data-tag="CLI">CLI</button>
+<button class="filter-chip" data-tag="EDR集成">EDR集成</button>
+<button class="filter-chip" data-tag="影子AI">影子AI</button>
+<button class="filter-chip" data-tag="AI预测">AI预测</button>
+<button class="filter-chip" data-tag="网络安全">网络安全</button>
+<button class="filter-chip" data-tag="Agent普及">Agent普及</button>
+<button class="filter-chip" data-tag="Cisco">Cisco</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. JFrog 发现约 1 万虚假 AI agent 技能包传播 Windows 凭证窃贼</a><a class="toc-item" href="#entry-2">2. Stably AI 开源并行编码 Agent 开发环境 Orca：Git Worktree 隔离多 Agent 协作，GitHub 突破 20 万星</a><a class="toc-item" href="#entry-3">3. Mendix CLI Beta：AI Coding Agent 可在无 Studio Pro 环境下直接编辑与构建应用</a><a class="toc-item" href="#entry-4">4. Trust3 AI 推出 Agent DOS™：统一端云 AI Agent 发现能力，填补企业影子 AI 安全盲区</a><a class="toc-item" href="#entry-5">5. Cisco 产品线负责人预测 AI Agent 渗透率达 25%-30%，网络安全市场空间超越编程领域</a>
+</nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AI安全">AI安全</button>
+<button class="filter-chip" data-tag="供应链攻击">供应链攻击</button>
+<button class="filter-chip" data-tag="Agent治理">Agent治理</button>
+<button class="filter-chip" data-tag="开源">开源</button>
+<button class="filter-chip" data-tag="CodingAgent">CodingAgent</button>
+<button class="filter-chip" data-tag="并行开发">并行开发</button>
+<button class="filter-chip" data-tag="GitWorktree">GitWorktree</button>
+<button class="filter-chip" data-tag="低代码">低代码</button>
+<button class="filter-chip" data-tag="Mendix">Mendix</button>
+<button class="filter-chip" data-tag="Agent工具链">Agent工具链</button>
+<button class="filter-chip" data-tag="CLI">CLI</button>
+<button class="filter-chip" data-tag="EDR集成">EDR集成</button>
+<button class="filter-chip" data-tag="影子AI">影子AI</button>
+<button class="filter-chip" data-tag="AI预测">AI预测</button>
+<button class="filter-chip" data-tag="网络安全">网络安全</button>
+<button class="filter-chip" data-tag="Agent普及">Agent普及</button>
+<button class="filter-chip" data-tag="Cisco">Cisco</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. JFrog 发现约 1 万虚假 AI agent 技能包传播 Windows 凭证窃贼</a><a class="toc-item" href="#entry-2">2. Stably AI 开源并行编码 Agent 开发环境 Orca：Git Worktree 隔离多 Agent 协作，GitHub 突破 20 万星</a><a class="toc-item" href="#entry-3">3. Mendix CLI Beta：AI Coding Agent 可在无 Studio Pro 环境下直接编辑与构建应用</a><a class="toc-item" href="#entry-4">4. Trust3 AI 推出 Agent DOS™：统一端云 AI Agent 发现能力，填补企业影子 AI 安全盲区</a><a class="toc-item" href="#entry-5">5. Cisco 产品线负责人预测 AI Agent 渗透率达 25%-30%，网络安全市场空间超越编程领域</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="AI安全 供应链攻击 Agent治理" style="border-left:3px solid #8b949e" data-tags="AI安全 供应链攻击 Agent治理" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="JFrog 发现约 1 万虚假 AI agent 技能包传播 Windows 凭证窃贼" data-link="https://www.msn.com/en-us/news/other/jfrog-finds-about-10000-fake-ai-agent-skills-spreading-a-crypto-stealer/ar-AA2ka4z5">复制</button><button class="copy-btn" data-title="JFrog 发现约 1 万虚假 AI agent 技能包传播 Windows 凭证窃贼" data-link="https://www.msn.com/en-us/news/other/jfrog-finds-about-10000-fake-ai-agent-skills-spreading-a-crypto-stealer/ar-AA2ka4z5">复制</button><h2><a href="https://www.msn.com/en-us/news/other/jfrog-finds-about-10000-fake-ai-agent-skills-spreading-a-crypto-stealer/ar-AA2ka4z5">JFrog 发现约 1 万虚假 AI agent 技能包传播 Windows 凭证窃贼</a></h2><h3>事件概述</h3>
+  <div class="section-content">JFrog 安全团队发现约 10,000 个假冒 AI agent 技能包托管在 skills.sh 平台上，安装后会在 Windows 系统中加载凭证窃取器，窃取浏览器密码和加密钱包数据（来源：MSN / Cryptopolitan，2026-12-23）。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content">
+    <div class="section-label">核心机制</div>
+    <div>攻击者利用 AI agent 技能生态的信任链，在 skills.sh 等技能注册中心发布大量伪装成合法 AI agent 扩展的恶意包，通过自动安装流程渗透目标系统。</div>
+    <div class="section-label">实际影响</div>
+    <div>暴露了 AI agent 技能市场的审核与签名验证短板——Agent 在执行外部技能时若无代码审计与沙箱隔离，可直接成为凭证泄露渠道；对企业级 agent 部署构成供应链安全风险。</div>
+  </div>
+  <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>虚假技能包数量</td><td>~10,000</td><td><div class="bar"><span style="width:100%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>受威胁平台</td><td>skills.sh</td><td></td><td><span class="badge self">自述</span></td></tr></table></div><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>虚假技能包数量</td><td>~10,000</td><td><div class="bar"><span style="width:100%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>受威胁平台</td><td>skills.sh</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+  <div class="section-content">
+    <ul>
+      <li>评测/性能：约 10,000 个疑似恶意技能包；受威胁数据类型包括浏览器凭据、加密钱包密钥</li>
+      <li>代码/论文：<span class="source-link"><a href="https://www.msn.com/en-us/news/other/jfrog-finds-about-10000-fake-ai-agent-skills-spreading-a-crypto-stealer/ar-AA2ka4z5</span></li>" target="_blank" rel="noopener">https://<a href="https://www.msn.com/en-us/news/other/jfrog-finds-about-10000-fake-ai-agent-skills-spreading-a-crypto-stealer/ar-AA2ka4z5</span></li></a>" target="_blank" rel="noopener">www.msn.com/en-us/news/other/jfrog-finds-about-10000-fake-ai-agent-skills-spreading-a-crypto-stealer/ar-AA2ka4z5</span></li></a></a>
+    </ul>
+    <div class="metrics-fence">
+      [{"label":"虚假技能包数量","value":"~10,000","kind":"third","bar":100},{"label":"受威胁平台","value":"skills.sh","kind":"self"}]
+    </div>
+  </div>
+  <div><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI安全</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#供应链攻击</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent治理</span></div></div>
+<div class="card priority-2" id="entry-2" data-tags="开源 CodingAgent 并行开发 GitWorktree" style="border-left:3px solid #3fb950" data-tags="开源 CodingAgent 并行开发 GitWorktree" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="Stably AI 开源并行编码 Agent 开发环境 Orca：Git Worktree 隔离多 Agent 协作，GitHub 突破 20 万星" data-link="https://github.com/stablyai/orca（MIT">复制</button><button class="copy-btn" data-title="Stably AI 开源并行编码 Agent 开发环境 Orca：Git Worktree 隔离多 Agent 协作，GitHub 突破 20 万星" data-link="https://github.com/stablyai/orca（MIT">复制</button><h2><a href="https://github.com/stablyai/orca">Stably AI 开源并行编码 Agent 开发环境 Orca：Git Worktree 隔离多 Agent 协作，GitHub 破 20 万星</a></h2><h3>事件概述</h3>
+  <div class="section-content">Stably AI 开源项目 Orca（stablyai/orca，MIT 协议）在 12 月 22 日达到 202,586 颗 GitHub Star，允许同一会话内通过 Git Worktree 同时并行运行多个 AI 编码 Agent，实现独立工作区隔离（来源：Open Source Projects / GitHub Trending，2026-12-22）。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content">
+    <div class="section-label">核心机制</div>
+    <div>利用 Git Worktree 为每个 Agent 创建独立分支与工作目录，避免任务间文件冲突；基于共享后台进程运行并行 Agent，大幅降低资源开销（约每实例 0.67 MiB）。</div>
+    <div class="section-label">实际影响</div>
+    <div>标志着 Coding Agent 从单实例向多实例并行化演进——多个 Agent 可同时在不同功能模块上工作，提升大规模项目的迭代效率；其低内存设计使在消费级硬件上运行多 Agent 成为可能。</div>
+  </div>
+  <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>GitHub Stars</td><td>202,586</td><td><div class="bar"><span style="width:100%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>每实例内存</td><td>0.67 MiB</td><td><div class="bar"><span style="width:10%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>GitHub Stars</td><td>202,586</td><td><div class="bar"><span style="width:100%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>每实例内存</td><td>0.67 MiB</td><td><div class="bar"><span style="width:10%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+  <div class="section-content">
+    <ul>
+      <li>评测/性能：GitHub Stars 达 202,586（截至 12 月 22 日）；每实例内存占用约 0.67 MiB</li>
+      <li>代码/论文：<span class="source-link"><a href="https://github.com/stablyai/orca</span>（MIT" target="_blank" rel="noopener">https://<a href="https://github.com/stablyai/orca</span>（MIT</a>" target="_blank" rel="noopener">github.com/stablyai/orca</span>（MIT</a></a> 协议）</li>
+    </ul>
+    <div class="metrics-fence">
+      [{"label":"GitHub Stars","value":"202,586","kind":"third","bar":100},{"label":"每实例内存","value":"0.67 MiB","kind":"self","bar":10}]
+    </div>
+  </div>
+  <div><span class="tag" style="color:#3fb950;border-color:#3fb950">#开源</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#CodingAgent</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#并行开发</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#GitWorktree</span></div></div>
+<div class="card priority-3" id="entry-3" data-tags="低代码 Mendix Agent工具链 CLI" style="border-left:3px solid #8b949e" data-tags="低代码 Mendix Agent工具链 CLI" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="Mendix CLI Beta：AI Coding Agent 可在无 Studio Pro 环境下直接编辑与构建应用" data-link="https://www.eweek.com/news/mendix-cli-beta-ai-coding-agents/">复制</button><button class="copy-btn" data-title="Mendix CLI Beta：AI Coding Agent 可在无 Studio Pro 环境下直接编辑与构建应用" data-link="https://www.eweek.com/news/mendix-cli-beta-ai-coding-agents/">复制</button><h2><a href="https://www.eweek.com/news/mendix-cli-beta-ai-coding-agents/">Mendix CLI Beta：AI Coding Agent 可在无 Studio Pro 环境下直接编辑与构建应用</a></h2><h3>事件概述</h3>
+  <div class="section-content">Mendix 发布 CLI Beta 版本，允许 AI Coding Agent 在不依赖 Mendix Studio Pro GUI 的情况下直接编辑和构建低代码应用，支持公共测试阶段的 API 调用（来源：eWeek，2026-12-22）。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content">
+    <div class="section-label">核心机制</div>
+    <div>将 Mendix 低代码平台的建模能力暴露为命令行接口，使 AI Agent 可通过程序化指令操作应用逻辑、UI 布局和数据模型，绕过图形界面的交互瓶颈。</div>
+    <div class="section-label">实际影响</div>
+    <div>进一步打通低代码平台与 Coding Agent 的集成链路——AI Agent 可自动化低代码应用的构建与迭代，扩大 Coding Agent 的应用范围到非专业开发者社区；同时也暴露了 CLI 版本可能缺失的部分高级功能（公开测试版存在已知限制）。</div>
+  </div>
+  <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>平台成熟度</td><td>Beta</td><td><div class="bar"><span style="width:40%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>CLI 覆盖范围</td><td>待核实</td><td><div class="bar"><span style="width:50%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>平台成熟度</td><td>Beta</td><td><div class="bar"><span style="width:40%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>CLI 覆盖范围</td><td>待核实</td><td><div class="bar"><span style="width:50%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+  <div class="section-content">
+    <ul>
+      <li>评测/性能：处于公共 Beta 阶段，部分高级功能尚未支持</li>
+      <li>代码/论文：<span class="source-link"><a href="https://www.eweek.com/news/mendix-cli-beta-ai-coding-agents/</span></li>" target="_blank" rel="noopener">https://<a href="https://www.eweek.com/news/mendix-cli-beta-ai-coding-agents/</span></li></a>" target="_blank" rel="noopener">www.eweek.com/news/mendix-cli-beta-ai-coding-agents/</span></li></a></a>
+    </ul>
+    <div class="metrics-fence">
+      [{"label":"平台成熟度","value":"Beta","kind":"self","bar":40},{"label":"CLI 覆盖范围","value":"待核实","kind":"self","bar":50}]
+    </div>
+  </div>
+  <div><span class="tag" style="color:#8b949e;border-color:#8b949e">#低代码</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Mendix</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent工具链</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#CLI</span></div></div>
+<div class="card priority-4" id="entry-4" data-tags="AI安全 Agent治理 EDR集成 影子AI" style="border-left:3px solid #8b949e" data-tags="AI安全 Agent治理 EDR集成 影子AI" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="Trust3 AI 推出 Agent DOS™：统一端云 AI Agent 发现能力，填补企业影子 AI 安全盲区" data-link="https://finance.yahoo.com/technology/ai/articles/trust3-ai-unifies-endpoint-cloud-100000431.html">复制</button><button class="copy-btn" data-title="Trust3 AI 推出 Agent DOS™：统一端云 AI Agent 发现能力，填补企业影子 AI 安全盲区" data-link="https://finance.yahoo.com/technology/ai/articles/trust3-ai-unifies-endpoint-cloud-100000431.html">复制</button><h2><a href="https://finance.yahoo.com/technology/ai/articles/trust3-ai-unifies-endpoint-cloud-100000431.html">Trust3 AI 推出 Agent DOS™：统一端云 AI Agent 发现能力，填补企业影子 AI 安全盲区</a></h2><h3>事件概述</h3>
+  <div class="section-content">Trust3 AI 宣布其 Agent DOS™ 平台新增预览功能，可通过 API 导入 EDR（端点检测与响应）平台发现的 AI Agent 清单，首批支持 Microsoft Defender for Endpoint 与 Sophos AI Defense（来源：Yahoo Finance 财经频道，2026-12-23）。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content">
+    <div class="section-label">核心机制</div>
+    <div>将端点侧 AI Agent 发现数据与云端 Agent 管理视图统一，形成端到端的 AI Agent 资产测绘；通过 API 对接现有安全栈，减少额外部署成本。</div>
+    <div class="section-label">实际影响</div>
+    <div>随着企业内员工自行引入的 AI 工具（影子 AI）快速增长，Agent DOS™ 的端云统一视角有助于安全团队完整掌握 AI Agent 分布与权限；但作为商业解决方案，其与传统 EDR 工具的整合深度及误报率仍需第三方验证。</div>
+  </div>
+  <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>已集成 EDR 厂商数</td><td>2</td><td><div class="bar"><span style="width:20%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>Agent 覆盖范围</td><td>端点+云</td><td><div class="bar"><span style="width:60%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>已集成 EDR 厂商数</td><td>2</td><td><div class="bar"><span style="width:20%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>Agent 覆盖范围</td><td>端点+云</td><td><div class="bar"><span style="width:60%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+  <div class="section-content">
+    <ul>
+      <li>评测/性能：EDR 集成列表（Microsoft Defender for Endpoint、Sophos AI Defense），其余供应商处于待评估状态</li>
+      <li>代码/论文：<span class="source-link"><a href="https://finance.yahoo.com/technology/ai/articles/trust3-ai-unifies-endpoint-cloud-100000431.html</span></li>" target="_blank" rel="noopener">https://<a href="https://finance.yahoo.com/technology/ai/articles/trust3-ai-unifies-endpoint-cloud-100000431.html</span></li></a>" target="_blank" rel="noopener">finance.yahoo.com/technology/ai/articles/trust3-ai-unifies-endpoint-cloud-100000431.html</span></li></a></a>
+    </ul>
+    <div class="metrics-fence">
+      [{"label":"已集成 EDR 厂商数","value":"2","kind":"third","bar":20},{"label":"Agent 覆盖范围","value":"端点+云","kind":"self","bar":60}]
+    </div>
+  </div>
+  <div><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI安全</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent治理</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#EDR集成</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#影子AI</span></div></div>
+<div class="card priority-5" id="entry-5" data-tags="AI预测 网络安全 Agent普及 Cisco" style="border-left:3px solid #8b949e" data-tags="AI预测 网络安全 Agent普及 Cisco" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="Cisco 产品线负责人预测 AI Agent 渗透率达 25%-30%，网络安全市场空间超越编程领域" data-link="https://www.msn.com/en-us/news/other/csco-stock-heads-for-best-year-since-2003-cisco-product-chief-warns-ai-agents-could-push-cybersecurity-into-a-larger-market-than-coding/ar-AA2kb6xd">复制</button><button class="copy-btn" data-title="Cisco 产品线负责人预测 AI Agent 渗透率达 25%-30%，网络安全市场空间超越编程领域" data-link="https://www.msn.com/en-us/news/other/csco-stock-heads-for-best-year-since-2003-cisco-product-chief-warns-ai-agents-could-push-cybersecurity-into-a-larger-market-than-coding/ar-AA2kb6xd">复制</button><h2><a href="https://www.msn.com/en-us/news/other/csco-stock-heads-for-best-year-since-2003-cisco-product-chief-warns-ai-agents-could-push-cybersecurity-into-a-larger-market-than-coding/ar-AA2kb6xd">Cisco 产品线负责人预测 AI Agent 渗透率达 25%-30%，网络安全市场空间超越编程领域</a></h2><h3>事件概述</h3>
+  <div class="section-content">Cisco 产品线负责人 Patel 表示 AI Agent 采用率在 12-18 个月内将达到全球人口的 25%-30%；Cisco 股价正迎来自 2003 年以来最好的一年表现（来源：MSN / Stocktwits，2026-12-23）。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content">
+    <div class="section-label">核心机制</div>
+    <div>AI Agent 从编码工具扩展到通用任务执行者（安全防御、客户服务等），推动市场规模扩张至编程语言工具市场之外；量子计算进展也可能加速传统加密算法失效。</div>
+    <div class="section-label">实际影响</div>
+    <div>Cisco 的战略判断反映行业趋势——AI Agent 的核心价值正在从辅助编程向全面的企业自动化延伸，网络安全将成为继编程之后最大的 Agent 应用场景之一；这对 Agent 安全框架设计提出了更广泛的要求。</div>
+  </div>
+  <h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>AI Agent 渗透率预期</td><td>25%-30%</td><td><div class="bar"><span style="width:30%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>Cisco 年度涨幅排名</td><td>2003年以来最高</td><td><div class="bar"><span style="width:95%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>AI Agent 渗透率预期</td><td>25%-30%</td><td><div class="bar"><span style="width:30%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>Cisco 年度涨幅排名</td><td>2003年以来最高</td><td><div class="bar"><span style="width:95%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+  <div class="section-content">
+    <ul>
+      <li>评测/性能：预计 12-18 个月内 AI Agent 渗透率 25%-30%；Cisco 股价年度涨幅创 2003 年以来最高</li>
+      <li>代码/论文：<span class="source-link"><a href="https://www.msn.com/en-us/news/other/csco-stock-heads-for-best-year-since-2003-cisco-product-chief-warns-ai-agents-could-push-cybersecurity-into-a-larger-market-than-coding/ar-AA2kb6xd</span></li>" target="_blank" rel="noopener">https://<a href="https://www.msn.com/en-us/news/other/csco-stock-heads-for-best-year-since-2003-cisco-product-chief-warns-ai-agents-could-push-cybersecurity-into-a-larger-market-than-coding/ar-AA2kb6xd</span></li></a>" target="_blank" rel="noopener">www.msn.com/en-us/news/other/csco-stock-heads-for-best-year-since-2003-cisco-product-chief-warns-ai-agents-could-push-cybersecurity-into-a-larger-market-than-coding/ar-AA2kb6xd</span></li></a></a>
+    </ul>
+    <div class="metrics-fence">
+      [{"label":"AI Agent 渗透率预期","value":"25%-30%","kind":"third","bar":30},{"label":"Cisco 年度涨幅排名","value":"2003年以来最高","kind":"third","bar":95}]
+    </div>
+  </div>
+  <div><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI预测</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#网络安全</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent普及</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Cisco</span></div></div>
+</div>
+<footer>
+  <div>数据来源：公开媒体报道、官方博客与 GitHub 仓库；时效窗口 2026-12-22 20:27 ~ 2026-12-23 20:27（北京时间）。</div>
+  <div>口径说明：Tavily 检索服务本班次不可用（HTTP 432 限额），降级使用 DuckDuckGo 新闻检索，来源链接均为第一手原始出处。经去重比对已排除与近期批次重复的条目（Cognition Devin 移动端、Microsoft Freehand、Google SpannerCG、Anthropic 许可请求等）。</div>
+  <div>待核实：Trust3 Agent DOS™ EDR 集成深度与误报率待第三方验证；Mendix CLI Beta 高级功能支持范围待核实。</div>
+  <div>本报告仅供参考，不构成投资建议。</div>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
