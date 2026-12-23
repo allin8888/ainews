@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. Cognition Devin 登陆 iPhone / iPad：移动端远程管理 Coding Agent（TechCrunch / Cognition | 2026-12-22）</a><a class="toc-item" href="#entry-2">2. Docker / E2B / Vercel 用 Firecracker microVM 划定 AI Agent 执行边界（StartupHub AI | 2026-12-20）</a><a class="toc-item" href="#entry-3">3. 学习时报：机器人 / 具身智能需要专属法律框架，物理世界没有「撤销键」（学习时报 / SCMP | 2026-12-22）</a><a class="toc-item" href="#entry-4">4. Pudu 全尺寸人形 PUDU D9 与半人形 PUDU D7 宣布 CES 2027 北美首秀（Gasgoo | 2026-12-22，首秀时间待核实）</a><a class="toc-item" href="#entry-5">5. 闻泰 / 英诺赛科与同星智能押注 1380 亿美元人形机器人市场：GaN 电力关节模组（Yahoo Finance / PR Newswire | 2026-12-22）</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AI编码">AI编码</button>
+<button class="filter-chip" data-tag="Agent产品">Agent产品</button>
+<button class="filter-chip" data-tag="移动端">移动端</button>
+<button class="filter-chip" data-tag="基础设施">基础设施</button>
+<button class="filter-chip" data-tag="沙箱隔离">沙箱隔离</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="政策监管">政策监管</button>
+<button class="filter-chip" data-tag="责任框架">责任框架</button>
+<button class="filter-chip" data-tag="人形机器人">人形机器人</button>
+<button class="filter-chip" data-tag="产业落地">产业落地</button>
+<button class="filter-chip" data-tag="硬件供应链">硬件供应链</button>
+<button class="filter-chip" data-tag="GaN">GaN</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. Cognition Devin 登陆 iPhone / iPad：移动端远程管理 Coding Agent</a><a class="toc-item" href="#entry-2">2. Docker / E2B / Vercel 用 Firecracker microVM 划定 AI Agent 执行边界</a><a class="toc-item" href="#entry-3">3. 学习时报：机器人 / 具身智能需要专属法律框架，物理世界没有「撤销键」</a><a class="toc-item" href="#entry-4">4. Pudu 全尺寸人形 PUDU D9 与半人形 PUDU D7 宣布 CES 2027 北美首秀</a><a class="toc-item" href="#entry-5">5. 闻泰 / 英诺赛科与同星智能押注 1380 亿美元人形机器人市场：GaN 电力关节模组</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="AI编码 Agent产品 移动端" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="Cognition Devin 登陆 iPhone / iPad：移动端远程管理 Coding Agent" data-link="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">复制</button><h2><a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">Cognition Devin 登陆 iPhone / iPad：移动端远程管理 Coding Agent（TechCrunch / Cognition | 2026-12-22）</a></h2><h3>事件概述</h3>
+<p>Cognition 将 Devin 推向 iPhone 与 iPad，开发者可手机端发起编码任务、查看进度、审核 PR 并合并代码，无需回到电脑前完成全流程。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：Devin 作为自主 coding agent 在云端持续执行任务，移动端只做「会话启动 + 结果审核 + 合并决策」的控制面，把 agent 的长任务执行与人类的审阅节奏解耦。<br>
+- 实际影响：继 12-21 Google Antigravity 移动端管理 coding agent 之后，Coding Agent 的「移动端入口」成为产品标配；竞争从 IDE 内补全转向「随时随地的任务委托 + 远程 review」。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>支持平台</td><td>iOS/Android 移动端</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：支持移动端发起 session、推送提醒、PR 审核与合并（厂商口径，具体能力边界待核实）。<br>
+- 代码/论文：Devin 产品本体；无新公开技术报告；来源链接 <a href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">TechCrunch</a>。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI编码</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent产品</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#移动端</span></p><a class="source-link" href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/">TechCrunch · Cognition</a></div>
+<div class="card priority-2" id="entry-2" data-tags="AI编码 基础设施 沙箱隔离" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="Docker / E2B / Vercel 用 Firecracker microVM 划定 AI Agent 执行边界" data-link="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/docker-picks-microvms-as-the-agent-boundary">复制</button><h2><a href="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/docker-picks-microvms-as-the-agent-boundary">Docker / E2B / Vercel 用 Firecracker microVM 划定 AI Agent 执行边界（StartupHub AI | 2026-12-20）</a></h2><h3>事件概述</h3>
+<p>Docker、E2B、Vercel 在各自平台为每个 AI agent 提供 Firecracker microVM 级隔离（E2B 沙箱、Vercel agent 运行环境），把「agent 执行单元」的硬件边界标准化；VAST Data 同期梳理了从 Lambda 到 agent 沙箱的硬件追踪链。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：microVM 提供秒级启动、强内核边界的轻量虚拟机，作为不可信 agent 代码的执行沙箱——比容器隔离更强、比完整 VM 更轻，是 agent 平台「每个 agent 一个边界」的工程范式。<br>
+- 实际影响：Coding Agent 生成代码默认不可信，microVM 沙箱正成为 agent 基础设施层共识；对自建 agent 平台的团队是明确的架构参考点（Firecracker + 网络/磁盘边界追踪）。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>采用厂商</td><td>Docker/E2B/Vercel 3家</td><td><div class="bar"><span style="width:30%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：Firecracker microVM 级隔离（各厂商口径，具体启动延迟/资源上限待核实）。<br>
+- 代码/论文：StartupHub AI「Docker picks microVMs as the agent boundary」；涉及 Docker / E2B / Vercel / VAST Data；来源链接 <a href="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/docker-picks-microvms-as-the-agent-boundary">StartupHub AI</a>。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI编码</span> <span class="tag" style="color:#e3b341;border-color:#e3b341">#基础设施</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#沙箱隔离</span></p><a class="source-link" href="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/docker-picks-microvms-as-the-agent-boundary">StartupHub AI</a></div>
+<div class="card priority-3" id="entry-3" data-tags="具身智能 政策监管 责任框架" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="学习时报：机器人 / 具身智能需要专属法律框架，物理世界没有「撤销键」" data-link="https://www.msn.com/en-xl/news/other/china-needs-legal-framework-for-robots-embodied-ai-party-journal-says/ar-AA2k7MTA">复制</button><h2><a href="https://www.msn.com/en-xl/news/other/china-needs-legal-framework-for-robots-embodied-ai-party-journal-says/ar-AA2k7MTA">学习时报：机器人 / 具身智能需要专属法律框架，物理世界没有「撤销键」（学习时报 / SCMP | 2026-12-22）</a></h2><h3>事件概述</h3>
+<p>学习时报评论文章指出机器人与具身智能系统具有独有安全风险，物理世界不存在「undo」按钮，必须明确安全与责任规则；SCMP 报道该观点认为中国需要为机器人与具身智能建立专门法律框架。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：区别于软件可回滚，具身智能动作不可逆（碰撞、误操作造成物理损害），责任归属（厂商/部署方/操作者）需要新法理框架——这是具身智能从演示走向真实场景部署的前置制度条件。<br>
+- 实际影响：监管侧信号——中国具身智能商业化（工厂、酒店、医院等已报道落地场景）将叠加安全标准与责任规则约束；对国内具身厂商是「合规前置」的产业节奏提示。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>核心主张</td><td>安全+责任双规则</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：观点/评论类，无量化指标。<br>
+- 代码/论文：学习时报评论（via SCMP / Study Times）「strict safety standards and liability rules」；来源链接 <a href="https://www.msn.com/en-xl/news/other/china-needs-legal-framework-for-robots-embodied-ai-party-journal-says/ar-AA2k7MTA">MSN / SCMP</a>。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#政策监管</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#责任框架</span></p><a class="source-link" href="https://www.msn.com/en-xl/news/other/china-needs-legal-framework-for-robots-embodied-ai-party-journal-says/ar-AA2k7MTA">学习时报 · SCMP</a></div>
+<div class="card priority-4" id="entry-4" data-tags="具身智能 人形机器人 产业落地" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="Pudu 全尺寸人形 PUDU D9 与半人形 PUDU D7 宣布 CES 2027 北美首秀" data-link="https://autonews.gasgoo.com/articles/news/ces-2027-pudu-d9-d7-robots-to-make-north-american-debut-2135246358013280257">复制</button><h2><a href="https://autonews.gasgoo.com/articles/news/ces-2027-pudu-d9-d7-robots-to-make-north-american-debut-2135246358013280257">Pudu 全尺寸人形 PUDU D9 与半人形 PUDU D7 宣布 CES 2027 北美首秀（Gasgoo | 2026-12-22，首秀时间待核实）</a></h2><h3>事件概述</h3>
+<p>普渡机器人（Pudu Robotics）宣布全尺寸双足人形机器人 PUDU D9 与半人形 PUDU D7 将在 CES 2027（拉斯维加斯，1 月 6-9 日）首次亮相北美市场。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：Pudu 原有商服配送机器人（轮式）产品线，本次以「全尺寸人形 + 半人形」双形态进军 CES，标志商用服务机器人厂商向具身人形赛道的产品延伸——从固定场景配送向开放环境移动作业拓展。<br>
+- 实际影响：CES 2027 人形机器人阵容再添中国厂商（同期 Agility Digit 5、Unitree 等已在 12 月上报），具身赛道「服务机器人存量厂商转人形」路径增多，北美市场准入口径值得关注。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>首秀时间</td><td>CES 2027 (2027-01)</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：CES 2027 亮相（厂商口径；首秀日期为 2027-01-06~09，发布时点 12-22 待核实）。<br>
+- 代码/论文：Gasgoo Automotive News「CES 2027: Pudu D9, D7 Robots to Make North American Debut」；来源链接 <a href="https://autonews.gasgoo.com/articles/news/ces-2027-pudu-d9-d7-robots-to-make-north-american-debut-2135246358013280257">Gasgoo</a>。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#人形机器人</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#产业落地</span></p><a class="source-link" href="https://autonews.gasgoo.com/articles/news/ces-2027-pudu-d9-d7-robots-to-make-north-american-debut-2135246358013280257">Gasgoo</a></div>
+<div class="card priority-5" id="entry-5" data-tags="具身智能 硬件供应链 GaN" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="闻泰 / 英诺赛科与同星智能押注 1380 亿美元人形机器人市场：GaN 电力关节模组" data-link="https://finance.yahoo.com/technology/ai/articles/innoscience-uniontec-intelligent-target-138-075500943.html">复制</button><h2><a href="https://finance.yahoo.com/technology/ai/articles/innoscience-uniontec-intelligent-target-138-075500943.html">闻泰 / 英诺赛科与同星智能押注 1380 亿美元人形机器人市场：GaN 电力关节模组（Yahoo Finance / PR Newswire | 2026-12-22）</a></h2><h3>事件概述</h3>
+<p>Innoscience（英诺赛科，闻泰旗下 GaN 芯片公司）与 Uniontec Intelligent（同星智能）宣布以氮化镓（GaN）电力电子技术切入人形机器人关节模组——硅基功率器件在损耗与体积上受限，GaN 方案面向关节驱动的高功率密度需求，瞄准 1380 亿美元人形机器人市场。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：具身智能的硬件瓶颈之一是关节电机的功率密度与散热——GaN 替代硅 IGBT/MOSFET 是关节模组小型化、能效提升的明确工程路径；「芯片公司 + 机器人本体公司」联合定义关节方案，属供应链上游卡位。<br>
+- 实际影响：人形机器人竞争从本体/算法延伸到功率半导体与关节模组层；中国 GaN 厂商绑定人形整机厂，与 Agility/Unitree 等整机叙事形成上下游对照。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>目标市场</td><td>$138B</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：目标市场规模 $138B（引用口径，待核实原始出处）；GaN 关节模组（厂商口径，指标待核实）。<br>
+- 代码/论文：PR Newswire / Yahoo Finance「Innoscience and Uniontec Intelligent Target the $138B Humanoid Robotics Market with GaN Technology」；来源链接 <a href="https://finance.yahoo.com/technology/ai/articles/innoscience-uniontec-intelligent-target-138-075500943.html">Yahoo Finance</a>。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#硬件供应链</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#GaN</span></p><a class="source-link" href="https://finance.yahoo.com/technology/ai/articles/innoscience-uniontec-intelligent-target-138-075500943.html">Yahoo Finance · PR Newswire</a></div>
+<details class="card priority-6" id="entry-6">
+<summary class="section-title">去重说明</summary>
+<p>- 观察项：Devin 移动端、Docker/E2B/Vercel microVM、学习时报法律框架、Pudu D9/D7、Innoscience GaN 五条逐条 dedup_check 均 is_dup=false；「Boris Cherny 谈软件奇点」命中 12-16 班「Claude Code 创始人专访」判重排除；「Meta Muse Glimmer 1.5」命中 12-20 班同题判重排除；GitLab 新版本 Agent 护栏（Kalkine 转述）dedup_check 误匹配 12-03 Mistral Crashtral（conf 0.694，事件不同），人工核验为独立事件但信源单一、版本细节待核实，未采纳为正式条目。<br>
+- 观察项：窗口内高技术密度候选 5 条（ddgs news 检索 6 组；Tavily 因 432 限流未用），按纪律未扩窗凑数；Pudu 与 Innoscience 两条标注「时间/指标待核实」。<br>
+- 观察项：检索降级说明——Tavily 432（plan limit）后切 ddgs 未重试；ddgs -t d 部分词组命中质量低，改 -t w 或换词组补充，全部候选第一信源经 curl 标题复核。</p>
+</details>
+</div>
+<footer>
+<p>数据来源：TechCrunch（Cognition Devin）；StartupHub AI（Docker/E2B/Vercel microVM）；学习时报 via SCMP / MSN（机器人法律框架）；Gasgoo（Pudu D9/D7）；Yahoo Finance / PR Newswire（Innoscience GaN）。数据窗口 2026-12-22 08:27 – 2026-12-23 08:27（北京时间）；口径说明：条目时间戳以第一信源（官方博客/权威媒体/PR 通稿）为准。待核实：Devin 移动端能力边界、microVM 具体隔离参数、Pudu 发布时点与 CES 首秀日期、Innoscience $138B 市场数据原始出处。本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
