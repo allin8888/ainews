@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+<div class="meta">时效窗口：2026-12-25 20:27 ~ 2026-12-26 20:27（北京时间）· 5 条精选</div>
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1. Ant Group 开源 Ling-3.3-Flash：多模态 Agentic 工作流模型（Ant Group / inclusionAI | 2026-12-26）</a><a class="toc-item" href="#entry-2">2. 2. NVIDIA 发布 nano-code2video：可编辑 3D 场景的 coding-agent 技能（NVIDIA / Softonic | 2026-12-25）</a><a class="toc-item" href="#entry-3">3. 3. JetBrains Datalore 2026.5 引入工作区级 Agentic AI（JetBrains | 2026-12-25）</a><a class="toc-item" href="#entry-4">4. 4. Kuka 拟在密歇根州兴建约 1.1 亿美元机器人园区（Kuka / Automotive News | 2026-12-17，近48h补充）</a><a class="toc-item" href="#entry-5">5. 5. 密歇根工厂或成 AI 机器人真实训练场（Michigan Tech News | 2026-12-25，近48h补充）</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="多模态">多模态</button>
+<button class="filter-chip" data-tag="Agentic">Agentic</button>
+<button class="filter-chip" data-tag="开源">开源</button>
+<button class="filter-chip" data-tag="MoE">MoE</button>
+<button class="filter-chip" data-tag="NVIDIA">NVIDIA</button>
+<button class="filter-chip" data-tag="3D">3D</button>
+<button class="filter-chip" data-tag="代码即场景">代码即场景</button>
+<button class="filter-chip" data-tag="coding-agent">coding-agent</button>
+<button class="filter-chip" data-tag="JetBrains">JetBrains</button>
+<button class="filter-chip" data-tag="数据工程">数据工程</button>
+<button class="filter-chip" data-tag="工具链">工具链</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="机器人">机器人</button>
+<button class="filter-chip" data-tag="产业落地">产业落地</button>
+<button class="filter-chip" data-tag="制造业">制造业</button>
+<button class="filter-chip" data-tag="仿真到真实">仿真到真实</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. Ant Group 开源 Ling-3.3-Flash：多模态 Agentic 工作流模型</a><a class="toc-item" href="#entry-2">2. NVIDIA 发布 nano-code2video：可编辑 3D 场景的 coding-agent 技能</a><a class="toc-item" href="#entry-3">3. JetBrains Datalore 2026.5 引入工作区级 Agentic AI</a><a class="toc-item" href="#entry-4">4. Kuka 拟在密歇根州兴建约 1.1 亿美元机器人园区</a><a class="toc-item" href="#entry-5">5. 密歇根工厂或成 AI 机器人真实训练场</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="多模态 Agentic 开源 MoE" style="border-left:3px solid #8b949e"><h2><a href="https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/">1. Ant Group 开源 Ling-3.3-Flash：多模态 Agentic 工作流模型（Ant Group / inclusionAI | 2026-12-26）</a></h2><h3>事件概述</h3>
+<p>蚂蚁集团 12-26 以 MIT 许可发布 Ling-3.3-flash（inclusionAI 仓库），支持文本+图像+视频输入、文本输出，可自托管；同参数规模下 agentic 表现强于上一代 Ling-3.2-flash，权重经 Hugging Face 与 ModelScope 开放，并附 SGLang / vLLM 快速上手。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：MoE 架构，560B 总参数 / 25B 激活；每层从 512 个路由专家中选出 8 个 + 1 个共享专家；1M token 上下文（输入输出合计）。面向 agentic 编码/多模态管线的自托管开放权重。</li>
+<li><strong>实际影响</strong>：为自建 agentic 多模态管线提供低成本自托管选项；API 标价输入 ¥2.2/百万、输出 ¥8.8/百万、缓存输入 ¥0.22/百万。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>AA 智能指数 v5.1.1</td><td>41</td><td><div class="bar"><span style="width:41%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>AutomationBench-AA</td><td>78.7</td><td><div class="bar"><span style="width:78%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>上下文窗口</td><td>1M</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>激活参数</td><td>25B</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<ul>
+<li>评测/性能：Artificial Analysis 智能指数 v5.1.1 = 41（Ling-3.2-flash 为 30）；AutomationBench-AA 64.4 → 78.7；代码生成吞吐在 128K–256K 输入下最高 2.75×（8× H20-3E，DSpark，同硬件同延迟约束）。</li>
+<li>代码/论文：inclusionAI Hugging Face / ModelScope 仓库，MIT 许可。</li>
+</ul>
+<div class="source-link"><a href="https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/">来源：Unite.AI / Ant Group（2026-12-26）</a></div></div>
+<div class="card priority-2" id="entry-2" data-tags="NVIDIA 3D 代码即场景 coding-agent" style="border-left:3px solid #8b949e"><h2><a href="https://en.softonic.com/articles/nvidia-releases-nano-code2video-its-showcase-wasnt-cheap">2. NVIDIA 发布 nano-code2video：可编辑 3D 场景的 coding-agent 技能（NVIDIA / Softonic | 2026-12-25）</a></h2><h3>事件概述</h3>
+<p>NVIDIA 12-25 发布 nano-code2video，一个 coding-agent 技能：以代码生成可编辑的 3D 场景，而非把视频渲染为静态像素；官方演示的渲染成本较高（原文「its showcase wasn't cheap」）。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：「代码即场景」范式——把 3D 场景生成从一次性像素渲染转为结构化、可迭代编辑的代码表示。</li>
+<li><strong>实际影响</strong>：扩展 coding-agent 工具链到内容/仿真/具身数据生成方向，代码即场景与 3D 仿真、机器人数据管线存在协同；演示算力成本高、性价比待评估。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>范式</td><td>code→3D 场景</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>演示算力成本</td><td>待核实</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>定位</td><td>coding-agent 技能</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<ul>
+<li>评测/性能：演示渲染算力/成本——待核实（原文仅定性「not cheap」，未给量化）。</li>
+<li>代码/论文：NVIDIA 开源仓库（GitHub / 发布渠道）——待核实具体链接。</li>
+</ul>
+<div class="source-link"><a href="https://en.softonic.com/articles/nvidia-releases-nano-code2video-its-showcase-wasnt-cheap">来源：Softonic（2026-12-25）</a></div></div>
+<div class="card priority-3" id="entry-3" data-tags="JetBrains Agentic 数据工程 工具链" style="border-left:3px solid #8b949e"><h2><a href="https://appdevelopermagazine.com/jetbrains-datalore-2026.5-adds-agentic-ai/">3. JetBrains Datalore 2026.5 引入工作区级 Agentic AI（JetBrains | 2026-12-25）</a></h2><h3>事件概述</h3>
+<p>JetBrains 12-25 发布 Datalore 2026.5，将工作区级 agentic AI 对话、托管 Streamlit/Dash Data Apps、SharePoint/OneDrive 连接与统一导航，带入其协作式数据科学平台。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：把「工作区」而非单 notebook 作为 agentic 对话的上下文边界，数据 App 直接托管在平台内运行。</li>
+<li><strong>实际影响</strong>：把 agentic 编程范式下沉到数据团队工作流，是 IDE/数据工具链 agentic 化的又一例；对数据工程与自动化分析管线的集成度提升明显。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>版本</td><td>2026.5</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>agentic 边界</td><td>工作区级</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>Data Apps 运行时</td><td>Streamlit/Dash</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<ul>
+<li>评测/性能：功能项为定性描述，量化指标——待核实。</li>
+<li>代码/论文：JetBrains Datalore 2026.5 官方发布页（含更新日志）。</li>
+</ul>
+<div class="source-link"><a href="https://appdevelopermagazine.com/jetbrains-datalore-2026.5-adds-agentic-ai/">来源：App Developer Magazine / JetBrains（2026-12-25）</a></div></div>
+<div class="card priority-4" id="entry-4" data-tags="具身智能 机器人 产业落地 制造业" style="border-left:3px solid #3fb950"><h2><a href="https://www.autonews.com/manufacturing/an-kuka-big-expansion-1217/">4. Kuka 拟在密歇根州兴建约 1.1 亿美元机器人园区（Kuka / Automotive News | 2026-12-17，近48h补充）</a></h2><h3>事件概述</h3>
+<p>Kuka 考虑在密歇根州 Sterling Heights 投资约 1.1 亿美元、占地 45 英亩，建设约 100 万平方英尺的机器人制造工厂 + R&D 中心，计划创造约 700 个岗位（焊接/制造 + 研发）。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：制造 + 研发中心一体化布局，贴近北美汽车产业链；属工业机器人头部厂商的产能/研发再投入。</li>
+<li><strong>实际影响</strong>：反映机器人制造向北美本土化回迁的产业信号，对具身智能的量产基础设施与焊接/装配自动化需求是正向行业信号。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>投资额</td><td>1.1亿美元</td><td><div class="bar"><span style="width:11%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>园区面积</td><td>45英亩</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>规划岗位</td><td>700</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>厂房规模</td><td>~100万sqft</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<ul>
+<li>评测/性能：投资 1.1 亿美元、园区 45 英亩、规划 700 岗位、约 100 万平方英尺（Automotive News / Crain's 口径）。</li>
+<li>代码/论文：Automotive News（12-17）、Crain's Detroit、Global Auto Insight（12-26）报道。</li>
+</ul>
+<div class="source-link"><a href="https://www.autonews.com/manufacturing/an-kuka-big-expansion-1217/">来源：Automotive News / Kuka（2026-12-17，近48h补充）</a></div></div>
+<div class="card priority-5" id="entry-5" data-tags="具身智能 仿真到真实 产业落地" style="border-left:3px solid #3fb950"><h2><a href="https://www.michigantech.org/news/could-michigans-factories-become-training-grounds-for-ai-robots">5. 密歇根工厂或成 AI 机器人真实训练场（Michigan Tech News | 2026-12-25，近48h补充）</a></h2><h3>事件概述</h3>
+<p>Michigan Tech News 12-25 报道密歇根制造业集群探索把既有工厂作为 AI/机器人真实世界训练场，以真实产线数据补强端到端策略与机器人部署（源页面正文抓取受阻，细节待核实，仅存新闻检索命中）。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：以真实工厂作为 sim2real 的过渡/校验场，用真实产线数据弥补纯仿真数据与真实工况的 gap。</li>
+<li><strong>实际影响</strong>：属具身智能「仿真→真实部署」路线的产业信号；与第 4 条 Kuka 园区同处密歇根制造带，区域形成机器人训练/制造集聚的初步形态。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>路线</td><td>sim2real</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>数据源</td><td>真实产线</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>细节</td><td>待核实</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<ul>
+<li>评测/性能：具体工厂/项目/数据规模——待核实（源页面 <a href="https://michigantech.org" target="_blank" rel="noopener">michigantech.org</a> 抓取受阻，未读到正文）。</li>
+<li>代码/论文：Michigan Tech News 原文（URL 待核实）。</li>
+</ul>
+<div class="source-link"><a href="https://www.michigantech.org/news/could-michigans-factories-become-training-grounds-for-ai-robots">来源：Michigan Tech News（2026-12-25，近48h补充）</a></div></div>
+<details class="card priority-6" open id="entry-6">
+<summary>去重说明</summary>
+<ul>
+<li>已排除重复：XPeng IRON 人形机器人量产事件（GlobeNewswire | 2026-11-19）已于 2026-11-20 期报道，候选「XPeng Jacky Gu robotics unit IRON」经 dedup_check 判定 is_dup=true（shared=xpeng/iron/robotics，confidence 1.0）予以排除；Devin 登陆 iPhone/iPad（12-25）与 2026-12-23 期「Devin 上移动端」重复，亦排除；Sakana NEDO 物理 AI 项目命中项时间戳停留在 2026-12-03，不在本窗口，未纳入。</li>
+<li>检索口径：Tavily 本期 432（plan limit）不可用，全程切换 ddgs 兜底；严格 24h 窗口入选 3 条（#1–#3），按 skill「不足 5 条可补近 48h 热度事件并标注」纪律补入 2 条（#4 Kuka 12-17、#5 密歇根 12-25），均已标注时间。</li>
+<li>观察项：本期候选集中于 12-25/12-26 报道潮，具身智能当日高信噪比新事件不足；ddgs news 对 humanoid/world model 等窄查询多返空结果。</li>
+</ul>
+</details>
+</div>
+<footer>
+数据来源：Unite.AI / Softonic / App Developer Magazine / Automotive News / Michigan Tech News；数据窗口：2026-12-25 20:27 ~ 2026-12-26 20:27（北京时间）。口径说明：厂商/媒体自述数据均按第一信源口径标注，未独立复现；标注「待核实」的条目以第一信源为准。本报告仅供参考，不构成投资建议。
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
