@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+<div class="meta">时效窗口：2026-12-25 08:27 ~ 2026-12-26 08:27（北京时间）· 7 条精选</div>
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1. Microsoft 官方披露：Photos Gallery 前端主要由 AI Coding Agent 编写（Microsoft 工程博客 / BetaNews | 2026-12-25）</a><a class="toc-item" href="#entry-2">2. 2. Humanoid 轮式机器人在德国 Schaeffler 工厂启动 16 小时班次测试（TechSpot | 2026-12-25）</a><a class="toc-item" href="#entry-3">3. 3. 日本内阁批准 160 万亿日元芯片、AI 与机器人五年计划（The Next Web | 2026-12-25）</a><a class="toc-item" href="#entry-4">4. 4. 主播 xQc 用 Claude 20 分钟复刻未发布独立游戏，原作者与发行商公开表达失望（Tom's Hardware | 2026-12-25）</a><a class="toc-item" href="#entry-5">5. 5. Ampixa Labs 把 8,979 参数开源 TTS 模型压进 2,795 字节二维码（Tom's Hardware | 2026-12-25）</a><a class="toc-item" href="#entry-6">6. 6. Claude Opus 5.5 被 modder 用于破解技嘉 OLED 显示器固件解锁调光开关（Wccftech | 2026-12-25）</a><a class="toc-item" href="#entry-7">7. 7. Hugging Face CEO 向 OpenAI 喊话：联邦 AI 监管提案要付出代价（TheStreet | 2026-12-25）</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AICoding">AICoding</button>
+<button class="filter-chip" data-tag="Microsoft">Microsoft</button>
+<button class="filter-chip" data-tag="Agent工程">Agent工程</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="人形机器人">人形机器人</button>
+<button class="filter-chip" data-tag="工业部署">工业部署</button>
+<button class="filter-chip" data-tag="产业政策">产业政策</button>
+<button class="filter-chip" data-tag="芯片">芯片</button>
+<button class="filter-chip" data-tag="VibeCoding">VibeCoding</button>
+<button class="filter-chip" data-tag="争议">争议</button>
+<button class="filter-chip" data-tag="模型压缩">模型压缩</button>
+<button class="filter-chip" data-tag="端侧AI">端侧AI</button>
+<button class="filter-chip" data-tag="开源">开源</button>
+<button class="filter-chip" data-tag="逆向工程">逆向工程</button>
+<button class="filter-chip" data-tag="硬件">硬件</button>
+<button class="filter-chip" data-tag="AI治理">AI治理</button>
+<button class="filter-chip" data-tag="开源生态">开源生态</button>
+<button class="filter-chip" data-tag="政策">政策</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. Microsoft 官方披露：Photos Gallery 前端主要由 AI Coding Agent 编写</a><a class="toc-item" href="#entry-2">2. Humanoid 轮式机器人在德国 Schaeffler 工厂启动 16 小时班次测试</a><a class="toc-item" href="#entry-3">3. 日本内阁批准 160 万亿日元芯片、AI 与机器人五年计划</a><a class="toc-item" href="#entry-4">4. 主播 xQc 用 Claude 20 分钟复刻未发布独立游戏，原作者与发行商公开表达失望</a><a class="toc-item" href="#entry-5">5. Ampixa Labs 把 8,979 参数开源 TTS 模型压进 2,795 字节二维码</a><a class="toc-item" href="#entry-6">6. Claude Opus 5.5 被 modder 用于破解技嘉 OLED 显示器固件解锁调光开关</a><a class="toc-item" href="#entry-7">7. Hugging Face CEO 向 OpenAI 喊话：联邦 AI 监管提案要付出代价</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="AICoding Microsoft Agent工程" style="border-left:3px solid #8b949e"><h2><a href="https://betanews.com/article/ai-agents-windows-photos-gallery-ui/">1. Microsoft 官方披露：Photos Gallery 前端主要由 AI Coding Agent 编写（Microsoft 工程博客 / BetaNews | 2026-12-25）</a></h2><h3>事件概述</h3>
+<p>Microsoft 通过工程博客披露（产品经理 Gaia Carini 与工程经理 Andrew Koltz、Roger Lueder 署名，12-22 发布，BetaNews 12-25 报道）：Windows 11 重做版图片浏览器 Photos Gallery 的前端代码主要由 AI coding agent 生成。项目自 3 月黑客松启动，先在 Anthropic Claude Code 中开发，5 月起迁移到 GitHub Copilot（引入 OpenAI 与 Anthropic 双模型），11-16 完成全量上线成为默认视图。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：头部 OS 厂商首次系统披露「主力产品前端由 coding agent 主导产出」的完整流水线（工具迁移、多模型切换、审查门禁），把 Agent 编程从社区实验推进到微软第一方产品线的生产级证据。</li>
+<li><strong>实际影响</strong>：Agent 产出的 UI 代码已进入 Windows 默认体验；同项目内 Claude Code → Copilot 的迁移提供了罕见的厂商内部工具链对比案例。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>Photos Gallery 全量上线</td><td>2026-11-16</td><td><div class="bar"><span style="width:80%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>工具链</td><td>Claude Code → Copilot</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<ul>
+<li>评测/性能：无公开 benchmark；全量上线日期 2026-11-16（Microsoft 口径）</li>
+<li>代码/论文：Microsoft 工程博客 12-22 原文（经 BetaNews 12-25 报道转述，博客原文全文待核实）</li>
+</ul>
+<div class="source-link"><a href="https://betanews.com/article/ai-agents-windows-photos-gallery-ui/">来源：BetaNews（2026-12-25）</a></div></div>
+<div class="card priority-2" id="entry-2" data-tags="具身智能 人形机器人 工业部署" style="border-left:3px solid #3fb950"><h2><a href="https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html">2. Humanoid 轮式机器人在德国 Schaeffler 工厂启动 16 小时班次测试（TechSpot | 2026-12-25）</a></h2><h3>事件概述</h3>
+<p>英国机器人初创 Humanoid 宣布其轮式人形机器人将从 2027 年 1 月起在德国两家 Schaeffler（舍弗勒）工厂开始 16 小时/天的班次测试，对标传统工业机器人「换任务需重编程」的痛点。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：16 小时连续班次是轮式人形从「演示任务」走向「产线轮班」的关键门槛，测试重点在长时运行下的任务切换泛化与可靠性，而非单任务精度。</li>
+<li><strong>实际影响</strong>：继 12-23 披露的 22.2 万次任务累计之后，Humanoid 把商业化路径锁定在欧洲 Tier-1 供应商体系，为「先落地、后通用人形」的轮式路线再添一例。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>单班时长</td><td>16 小时/天</td><td><div class="bar"><span style="width:80%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>试点工厂</td><td>2 家 Schaeffler</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<ul>
+<li>评测/性能：试点 2 家 Schaeffler 工厂，单班 16 小时（厂商口径，具体排产细节待核实）</li>
+<li>代码/论文：无；TechSpot 12-25 报道（引 Humanoid 官方）</li>
+</ul>
+<div class="source-link"><a href="https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html">来源：TechSpot（2026-12-25）</a></div></div>
+<div class="card priority-3" id="entry-3" data-tags="产业政策 具身智能 芯片" style="border-left:3px solid #8b949e"><h2><a href="https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus">3. 日本内阁批准 160 万亿日元芯片、AI 与机器人五年计划（The Next Web | 2026-12-25）</a></h2><h3>事件概述</h3>
+<p>日本内阁 12-25 批准五年产业计划：约 160 万亿日元（约 9,900 亿美元）投向芯片、AI、机器人等 17 个行业，其中半导体约 39.4 万亿日元（2,430 亿美元）；政府自身出资约 27 万亿日元，其余依赖企业资金。计划维持 2027 年 2nm 芯片目标，最高规格 AI 芯片将更晚。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：日本以「私主体资金为主 + 国家信用背书」模式重押半导体与机器人，与 Rapidus 先进制程/封装布局叠加，直接关系 2nm 与 HBM 供给能力。</li>
+<li><strong>实际影响</strong>：机器人被单列为七大产业方向之一，日本供应链（Renesas、汽车 Tier-1 体系）与本地人形/工业机器人部署计划形成资金闭环，属国家级具身智能产业信号。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>五年总投资</td><td>160 万亿日元</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>芯片专项</td><td>39.4 万亿日元</td><td><div class="bar"><span style="width:25%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>政府出资占比</td><td>约 1/6</td><td><div class="bar"><span style="width:17%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<ul>
+<li>评测/性能：五年总投资 160 万亿日元，芯片占约 1/4，政府出资约 1/6（日本政府口径，TNW 12-25 报道）</li>
+<li>代码/论文：无；日本内阁计划原文（TNW 转述，全文待核实）</li>
+</ul>
+<div class="source-link"><a href="https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus">来源：The Next Web（2026-12-25）</a></div></div>
+<div class="card priority-4" id="entry-4" data-tags="AICoding VibeCoding 争议" style="border-left:3px solid #8b949e"><h2><a href="https://tech.yahoo.com/ai/claude/articles/streamer-clones-unreleased-indie-game-153339515.html">4. 主播 xQc 用 Claude 20 分钟复刻未发布独立游戏，原作者与发行商公开表达失望（Tom's Hardware | 2026-12-25）</a></h2><h3>事件概述</h3>
+<p>Kick 主播 Félix "xQc" Lengyel 在 12-21 直播中用 Claude 复刻未上线 Steam 游戏《Basement to the Sky》（约 20 分钟产出可玩 demo，题材改为火箭瓶）。Tom's Hardware 12-25 报道：xQc 承认「偷游戏」但表示不打算发布；原开发者与发行商 CEO 均公开表达失望，报道另提及一名独立开发者称其 5 年作品被 vibe coder 20 分钟复刻后退出（转述细节待核实）。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：vibe coding 能力首次以「未发布商业资产被分钟级复刻」的方式撞上版权现实——从口述描述到可玩 demo 约 20 分钟的门槛，意味着创意类小游戏的护城河正在收窄。</li>
+<li><strong>实际影响</strong>：直播观众怂恿 + 平台传播使其成为 AI Coding 标志性争议案例，预计加速「AI 生成内容权属 / 未发布资产保护」的社区与法律讨论。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>复刻耗时</td><td>约 20 分钟</td><td><div class="bar"><span style="width:30%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>直播事件</td><td>2026-12-21</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<ul>
+<li>评测/性能：复刻耗时约 20 分钟（Tom's Hardware 12-25 报道口径）；直播事件发生于 2026-12-21，按「近 48h 仍高热」纪律纳入</li>
+<li>代码/论文：无</li>
+</ul>
+<div class="source-link"><a href="https://tech.yahoo.com/ai/claude/articles/streamer-clones-unreleased-indie-game-153339515.html">来源：Tom's Hardware（2026-12-25）</a></div></div>
+<div class="card priority-5" id="entry-5" data-tags="模型压缩 端侧AI 开源" style="border-left:3px solid #8b949e"><h2><a href="https://tech.yahoo.com/ai/meta-ai/articles/ai-lab-crams-entire-text-130000428.html">5. Ampixa Labs 把 8,979 参数开源 TTS 模型压进 2,795 字节二维码（Tom's Hardware | 2026-12-25）</a></h2><h3>事件概述</h3>
+<p>Ampixa Labs 将其开源 sanoTTS 文本转语音模型（全部 8,979 个参数）以 2.5-bit 压缩编码进一个 2,795 字节的二维码，手机拍照即可还原运行、无需下载模型文件（Tom's Hardware 12-25 报道）。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：亚 3-bit 权重量化 + 极小参数规模（&lt;9K）展示了特定任务模型整体塞进「二维码分发」介质的压缩极限，属端侧/零部署方向的极端实验。</li>
+<li><strong>实际影响</strong>：与「小模型上手机、零下载分发」趋势同向，对无网络环境的端侧语音反馈有方法论参考价值；8,979 参数属玩具级规模，产业信号强度有限。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>模型参数量</td><td>8,979</td><td><div class="bar"><span style="width:5%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>二维码体积</td><td>2,795 字节</td><td><div class="bar"><span style="width:5%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>压缩位深</td><td>2.5 bit</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<ul>
+<li>评测/性能：参数 8,979；编码后 2,795 字节；2.5-bit 压缩（厂商口径，Tom's Hardware 12-25 转述）</li>
+<li>代码/论文：sanoTTS 开源项目（GitHub 链接待核实）</li>
+</ul>
+<div class="source-link"><a href="https://tech.yahoo.com/ai/meta-ai/articles/ai-lab-crams-entire-text-130000428.html">来源：Tom's Hardware（2026-12-25）</a></div></div>
+<div class="card priority-6" id="entry-6" data-tags="AICoding 逆向工程 硬件" style="border-left:3px solid #8b949e"><h2><a href="https://wccftech.com/claude-opus-5-5-gigabyte-oled-mod-path-of-exile-2/">6. Claude Opus 5.5 被 modder 用于破解技嘉 OLED 显示器固件解锁调光开关（Wccftech | 2026-12-25）</a></h2><h3>事件概述</h3>
+<p>Wccftech 12-25 报道：一名 modder 使用 Anthropic Claude Opus 5.5 修改技嘉 MO27Q28G OLED 游戏显示器固件，解锁厂商默认关闭的调光（dimming）开关。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：前沿 LLM 直接参与闭源硬件固件逆向与补丁生成，是 coding agent 能力向「硬件/固件域」外溢的早期样本（此前 agent 生态集中在文本代码库）。</li>
+<li><strong>实际影响</strong>：当 agent 能产出可刷写的固件 patch，厂商固件安全与责任链条出现新问题；事件为社区单案例，规模与复现性待核实。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>目标机型</td><td>MO27Q28G</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>解锁功能</td><td>调光开关</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<ul>
+<li>评测/性能：目标机型 MO27Q28G（技嘉 OLED 游戏显示器），Wccftech 12-25 报道</li>
+<li>代码/论文：mod 细节见 Wccftech 报道（补丁仓库待核实）</li>
+</ul>
+<div class="source-link"><a href="https://wccftech.com/claude-opus-5-5-gigabyte-oled-mod-path-of-exile-2/">来源：Wccftech（2026-12-25）</a></div></div>
+<div class="card priority-7" id="entry-7" data-tags="AI治理 开源生态 政策" style="border-left:3px solid #8b949e"><h2><a href="https://finance.yahoo.com/technology/ai/articles/hugging-face-ceo-sends-openai-194700959.html">7. Hugging Face CEO 向 OpenAI 喊话：联邦 AI 监管提案要付出代价（TheStreet | 2026-12-25）</a></h2><h3>事件概述</h3>
+<p>TheStreet 12-25 报道：针对 Sam Altman 提出设立可限制 AI 能力上限的联邦机构设想，Hugging Face CEO Clément Delangue 公开回应：开放模型平台视此类「能力上限」规则为高昂代价——一旦封顶，开源社区与依赖开放模型的下游研发将首先受损。</p>
+<h3>技术与工程价值</h3>
+<ul>
+<li><strong>核心机制</strong>：「能力上限监管」首次由最大开放模型平台 CEO 以利益相关方身份公开定性，为 AI 治理辩论（能力上限 vs 开放生态）提供了产业侧立场锚点。</li>
+<li><strong>实际影响</strong>：直接关系 AI Coding 与具身智能的开放模型供给——若联邦层面设限，开源权重分发（Hugging Face 生态、端侧部署）首当其冲，需跟踪后续立法走向。</li>
+</ul>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>立场</td><td>反对能力上限</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>表态方</td><td>HF CEO</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<ul>
+<li>评测/性能：无量化指标；立场声明类事件（TheStreet 12-25 报道）</li>
+<li>代码/论文：无；Clément Delangue 原话全文待核实</li>
+</ul>
+<div class="source-link"><a href="https://finance.yahoo.com/technology/ai/articles/hugging-face-ceo-sends-openai-194700959.html">来源：TheStreet（2026-12-25）</a></div></div>
+<details class="card priority-8" open id="entry-8">
+<summary>去重说明</summary>
+<ul>
+<li>已排除重复：Devin 登陆 iPhone / iPad（12-23 期已报道，dedup_check confidence 1.0）；OpenAI EIM-1 婚礼调查与恢复（12-25 20:28 期已报道，dedup_check confidence 0.891）。</li>
+<li>误报人工复核：「Photos Gallery 前端由 AI Agent 编写」经 dedup_check 与 12-24 期「Microsoft Boxbox 自改写 Harness」判重（共享词 microsoft/coding/agent），经人工复核判定为误报——两事件主体与机制不同，予以保留。</li>
+<li>观察项：Tavily 本班次 432（限额）全部检索降级 ddgs；ddgs news 对 GitHub Copilot / NVIDIA robot 等查询返回空结果，本期候选集中于 12-25 报道潮；xQc 复刻事件直播发生于 12-21，按「近 48h 仍高热」纪律纳入并已在条目内标注时间。</li>
+</ul>
+</details>
+</div>
+<footer>
+数据来源：BetaNews / TechSpot / The Next Web / Tom's Hardware / Wccftech / TheStreet（均 2026-12-25 报道潮）；数据窗口：2026-12-25 08:27 ~ 2026-12-26 08:27（北京时间）。口径说明：厂商自述数据均标注「厂商口径」，未独立复现；标注「待核实」的条目以第一信源为准。本报告仅供参考，不构成投资建议。
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
