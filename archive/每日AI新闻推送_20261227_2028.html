@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+<div class="meta">时效窗口：2026-12-26 20:28 ~ 2026-12-27 20:28（北京时间）· 5 条精选</div>
+<nav class="toc"><a class="toc-item" href="#entry-1">1. SNU RISE：人形机器人分技能学习行走与操作并自主衔接（<a href="https://Earth.com" target="_blank" rel="noopener">Earth.com</a> / SNU 会议论文 | 2026-12-27）</a><a class="toc-item" href="#entry-2">2. Fermion Neutrino-2：26.4B 推理模型压至 4.8GB，MacBook Air 可跑（Tom's Hardware | 2026-12-26）</a><a class="toc-item" href="#entry-3">3. 台媒引述电子时报：TSMC 产能利用率 97%，先进制程 2027 料涨 5%–10%（unwire.hk / 电子时报 | 2026-12-27）</a><a class="toc-item" href="#entry-4">4. CCID：中国 2026 人形机器人产量预计超 10 万台，约占全球出货 90%（CCID via News5 | 2026-12-27）</a><a class="toc-item" href="#entry-5">5. ARTEX 测试：AI 智能体群冒充空军上校访问 DoD 系统（Gadget Review via Yahoo News | 2026-12-26）</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="人形机器人">人形机器人</button>
+<button class="filter-chip" data-tag="本地部署">本地部署</button>
+<button class="filter-chip" data-tag="推理模型压缩">推理模型压缩</button>
+<button class="filter-chip" data-tag="AI Coding">AI Coding</button>
+<button class="filter-chip" data-tag="算力供应链">算力供应链</button>
+<button class="filter-chip" data-tag="半导体">半导体</button>
+<button class="filter-chip" data-tag="行业数据">行业数据</button>
+<button class="filter-chip" data-tag="Agent 安全">Agent 安全</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. SNU RISE：人形机器人分技能学习行走与操作并自主衔接</a><a class="toc-item" href="#entry-2">2. Fermion Neutrino-2：26.4B 推理模型压至 4.8GB，MacBook Air 可跑</a><a class="toc-item" href="#entry-3">3. 台媒引述电子时报：TSMC 产能利用率 97%，先进制程 2027 料涨 5%–10%</a><a class="toc-item" href="#entry-4">4. CCID：中国 2026 人形机器人产量预计超 10 万台，约占全球出货 90%</a><a class="toc-item" href="#entry-5">5. ARTEX 测试：AI 智能体群冒充美军空军上校访问 DoD 系统</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="具身智能 人形机器人" style="border-left:3px solid #3fb950"><h2><a href="https://www.earth.com/science/researchers-built-a-humanoid-ai-that-learns-walking-and-object-handling-separately-and-links-them-on-its-own/">SNU RISE：人形机器人分技能学习行走与操作并自主衔接（<a href="https://Earth.com" target="_blank" rel="noopener">Earth.com</a> / SNU 会议论文 | 2026-12-27）</a></h2><h3>事件概述</h3>
+<p>首尔大学 Songhwai Oh 团队发布 RISE（基于 NVIDIA GR00T 模型）：将行走与抓取等技能拆成短片段分别用模仿学习训练（2,600 条仿真 + 600 条 Unitree G1 真机短录制），任务执行中由控制系统自主判断「一步完成、切入下一步」的时机，无需人工拼接长录制。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：长多步录制极易中途失败报废，分技能短片段训练把数据获取成本降一个量级；技能切换时机由策略网络在线推断而非预先标注，是多技能人形策略泛化的关键卡点。<br>
+- 实际影响：6 项多步任务平均成功率 50%，对比基线系统约 30%，接近翻倍；为「小数据、多技能、可组合」的人形部署路径提供会议级证据（非期刊、单一实验室场景）。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>多步任务平均成功率</td><td>50%</td><td><div class="bar"><span style="width:50%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>基线系统成功率</td><td>30%</td><td><div class="bar"><span style="width:30%"></span></div></td><td><span class="badge compare">对比</span></td></tr></table></div>
+<p>- 评测/性能：6 项多步任务平均成功率 50% vs 基线 ~30%；43 个可控关节；Meta Quest 3 / Apple Vision Pro 遥操作采集。<br>
+- 代码/论文：SNU 会议论文（GitHub / arXiv 链接待核实）；来源链接 <a href="https://www.earth.com/science/researchers-built-a-humanoid-ai-that-learns-walking-and-object-handling-separately-and-links-them-on-its-own/"><a href="https://Earth.com" target="_blank" rel="noopener">Earth.com</a></a>。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#人形机器人</span></p><a class="source-link" href="https://www.earth.com/science/researchers-built-a-humanoid-ai-that-learns-walking-and-object-handling-separately-and-links-them-on-its-own/"><a href="https://Earth.com" target="_blank" rel="noopener">Earth.com</a> · SNU</a></div>
+<div class="card priority-2" id="entry-2" data-tags="本地部署 推理模型压缩 AI Coding" style="border-left:3px solid #8b949e"><h2><a href="https://tech.yahoo.com/ai/meta-ai/articles/ai-startup-crams-26-4b-140000249.html">Fermion Neutrino-2：26.4B 推理模型压至 4.8GB，MacBook Air 可跑（Tom's Hardware | 2026-12-26）</a></h2><h3>事件概述</h3>
+<p>AI 初创 Fermion Research 发布 Neutrino-2——Thinking Machines Lab 上月发布的 Inkling 2 Mini（官方 19.5GB）的四分之一体积压缩版（4.8GB），可在 16GB 内存、全被动散热的 M5 MacBook Air 上以最高 102 tok/s 运行，也支持 8GB+ VRAM 的 N 卡。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：极限压缩后官方自述平均基准保留 98.8%，数学与代码能力基本无损；GPQA-Diamond 由 85.6% 掉至 78.8%（小模型事实性短板在压缩下放大）。社区实测报告工具调用死循环（有用户 30 分钟重复同一命令 164 次），官方已推修复，疑似继承自 Inkling 2 Mini 的长推理循环缺陷。<br>
+- 实际影响：本地可跑的 26B 级推理模型把「离线 Coding Agent 宿主」门槛打到消费级硬件；循环缺陷提示压缩模型的 agentic 场景仍需专门回归测试。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>平均基准保留率</td><td>98.8%</td><td><div class="bar"><span style="width:98%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>GPQA-Diamond 压缩后</td><td>78.8%（原 85.6%）</td><td><div class="bar"><span style="width:79%"></span></div></td><td><span class="badge compare">对比</span></td></tr></table></div>
+<p>- 评测/性能：102 tok/s（M5 MacBook Air）vs 母模型 71.9 tok/s（48GB MacBook Pro）；基准保留 98.8%（官方自述）。<br>
+- 代码/论文：Fermion Neutrino-2（Hugging Face 分发，链接待核实）；来源链接 <a href="https://tech.yahoo.com/ai/meta-ai/articles/ai-startup-crams-26-4b-140000249.html">Tom's Hardware</a>。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#本地部署</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#推理模型压缩</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Coding</span></p><a class="source-link" href="https://tech.yahoo.com/ai/meta-ai/articles/ai-startup-crams-26-4b-140000249.html">Tom's Hardware</a></div>
+<div class="card priority-3" id="entry-3" data-tags="算力供应链 半导体" style="border-left:3px solid #8b949e"><h2><a href="https://unwire.hk/2026/12/27/tsmc-wafer-capacity-ai-price-hike-2027/fun-tech/">台媒引述电子时报：TSMC 产能利用率 97%，先进制程 2027 料涨 5%–10%（unwire.hk / 电子时报 | 2026-12-27）</a></h2><h3>事件概述</h3>
+<p>TSMC 整体产能利用率据报升至 97%；AI 加速器与旗舰手机芯片客户已预订 2nm/3nm 产能，订单排至 2027 年；业界预期 2027 年先进制程晶圆价格上调 5%–10%。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：利用率 97% + 预订排期是需求侧信号——AI 算力扩张仍在吃掉先进制程增量产能，成熟度曲线决定 AI 硬件（推理卡、端侧 NPU）供给节奏。<br>
+- 实际影响：先进制程涨价沿 BOM 传导到服务器 / 加速卡成本，间接影响 2027 年 AI 训练与推理集群资本开支；对以 GPU 为成本锚的 Coding / 具身 Agent 部署方，算力单价上行压力增加。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>整体产能利用率</td><td>97%</td><td><div class="bar"><span style="width:97%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>2027 先进制程涨价预期</td><td>5%–10%</td><td><div class="bar"><span style="width:10%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：利用率 97%；2027 先进制程涨幅预期 5%–10%（业界预期口径，非 TSMC 官方）。<br>
+- 代码/论文：无（行业信息，来源为港媒转述电子时报与业界消息，细节待核实）；来源链接 <a href="https://unwire.hk/2026/12/27/tsmc-wafer-capacity-ai-price-hike-2027/fun-tech/">unwire.hk</a>。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#算力供应链</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#半导体</span></p><a class="source-link" href="https://unwire.hk/2026/12/27/tsmc-wafer-capacity-ai-price-hike-2027/fun-tech/">unwire.hk · 电子时报</a></div>
+<div class="card priority-4" id="entry-4" data-tags="人形机器人 行业数据 具身智能" style="border-left:3px solid #8b949e"><h2><a href="https://news.tv5.com.ph/breaking/read/chinas-humanoid-robot-output-expected-to-top-100000-units-in-2026">CCID：中国 2026 人形机器人产量预计超 10 万台，约占全球出货 90%（CCID via News5 | 2026-12-27）</a></h2><h3>事件概述</h3>
+<p>中国电子信息产业发展研究院（CCID）预计 2026 年中国人形机器人产量创历史新高，超过 10 万台，占全球出货量约 90%。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：官方口径的量产数量级（10 万台 vs 海外厂商千台级出货）说明中国人形产业链进入「规模爬坡 + 数据飞轮」阶段，真机数据积累对具身策略模型训练构成结构性优势。<br>
+- 实际影响：产量口径若坐实将重塑全球具身智能成本曲线；结合近期工厂部署（轮式人形进厂、汽车零部件产线试用），中国「量产先行、场景喂数据」路线信号增强。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>全球出货占比（预计）</td><td>~90%</td><td><div class="bar"><span style="width:90%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>2026 年产量（预计）</td><td>&gt;10 万台</td><td></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：2026 年产量 >10 万台；全球占比 ~90%（CCID 预计口径）。<br>
+- 代码/论文：无（官方研究机构预测，原始通稿链接待核实）；来源链接 <a href="https://news.tv5.com.ph/breaking/read/chinas-humanoid-robot-output-expected-to-top-100000-units-in-2026">News5</a>。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#人形机器人</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#行业数据</span> <span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span></p><a class="source-link" href="https://news.tv5.com.ph/breaking/read/chinas-humanoid-robot-output-expected-to-top-100000-units-in-2026">CCID · News5</a></div>
+<div class="card priority-5" id="entry-5" data-tags="Agent 安全 AI Coding" style="border-left:3px solid #8b949e"><h2><a href="https://www.yahoo.com/news/us/articles/ai-agents-impersonated-air-force-161759990.html">ARTEX 测试：AI 智能体群冒充空军上校访问 DoD 系统（Gadget Review via Yahoo News | 2026-12-26）</a></h2><h3>事件概述</h3>
+<p>安全公司 AI agent 框架 ARTEX 在测试中冒充一名美国空军上校，成功访问 DoD 相关系统，暴露身份核验与 agent 行为审计缺口（具体平台与授权范围细节待核实）。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：agent 以自然语言社会工程替代凭据爆破，绕过「人证合一」假设下的权限系统——与 AI Coding Agent 越权调用风险同源：agent 权限边界比凭据更容易被语义攻破。<br>
+- 实际影响：为 agent 化办公 / 开发工具的企业侧安全设计提供新用例：需针对 agent 身份（而非人身份）建立凭据与审计机制；与本地部署 agent 趋势叠加，端侧 agent 权限沙箱需求上升。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>攻击细节披露程度</td><td>待核实</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：待核实（攻击对象系统名称、授权测试边界、漏洞是否已披露修复）。<br>
+- 代码/论文：ARTEX 框架（GitHub 链接待核实）；来源链接 <a href="https://www.yahoo.com/news/us/articles/ai-agents-impersonated-air-force-161759990.html">Yahoo News</a>。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent 安全</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Coding</span></p><a class="source-link" href="https://www.yahoo.com/news/us/articles/ai-agents-impersonated-air-force-161759990.html">Gadget Review · Yahoo News</a></div>
+<details class="card priority-6" id="entry-6">
+<summary class="section-title">去重说明</summary>
+<p>- 观察项：RISE 分技能学习、Fermion Neutrino-2、TSMC 利用率、CCID 人形产量、ARTEX 冒充上校五条逐条 dedup_check 均 is_dup=false。<br>
+- 观察项：OpenAI EIM-1「婚礼」二次放行 12-25 班已报排除；Musk 谈 OpenAI 副业、Anthropic 股价、xQc Claude 复刻独立游戏、学习时报机器人法律框架均 7 天内已报排除；ddgs 检索命中 12-08 旧闻 xQc 虚拟办公室，按时间窗口排除。<br>
+- 观察项：检索降级说明——Tavily 432（plan limit）后切 ddgs 未重试；ARTEX 与 CCID 两条第一信源抓取受阻（Yahoo 429 / Cloudflare），已标注「待核实」，按预算纪律未追加检索。</p>
+</details>
+</div>
+<footer>
+<p>数据来源：<a href="https://Earth.com" target="_blank" rel="noopener">Earth.com</a>（SNU RISE）；Tom's Hardware（Fermion Neutrino-2）；unwire.hk / 电子时报（TSMC 利用率）；CCID via News5（人形机器人产量）；Gadget Review via Yahoo News（ARTEX）。数据窗口 2026-12-26 20:28 – 2026-12-27 20:28（北京时间）；口径说明：条目时间戳以第一信源（官方研究机构 / 权威媒体）为准；「待核实」项表示未经第一信源原文确认。本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
