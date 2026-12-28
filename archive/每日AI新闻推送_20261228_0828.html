@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+<div class="meta">时效窗口：2026-12-27 08:28 ~ 2026-12-28 08:28（北京时间）· 5 条精选</div>
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 普林斯顿研究（据报）：顶级 AI Coding Agent 任务通过率 60.7%，但仅 34.6% 达代码质量标准（Crypto Briefing | 2026-12-27）</a><a class="toc-item" href="#entry-2">2. SemiAnalysis 复现：AI Coding Agent 在 Intel 与 AMD 芯片上「机器时间」差异显著（Yahoo Finance / TIKR | 2026-12-27）</a><a class="toc-item" href="#entry-3">3. Google 限制 Gemini 密码学研究方向，加入 Anthropic 与 OpenAI 同行（Business Insider via Yahoo Tech | 2026-12-27）</a><a class="toc-item" href="#entry-4">4. 分析师：中国人形机器人「泡沫」显现——两年近 30 家厂商出局，工厂部署远滞后出货（TNW | 2026-12-27）</a><a class="toc-item" href="#entry-5">5. 厂商视频：人形机器人在试点产线上装配其他人形机器人（The Cool Down via Yahoo Tech | 2026-12-27）</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AI Coding">AI Coding</button>
+<button class="filter-chip" data-tag="Agent 评测">Agent 评测</button>
+<button class="filter-chip" data-tag="算力基础设施">算力基础设施</button>
+<button class="filter-chip" data-tag="半导体">半导体</button>
+<button class="filter-chip" data-tag="AI 安全">AI 安全</button>
+<button class="filter-chip" data-tag="前沿模型治理">前沿模型治理</button>
+<button class="filter-chip" data-tag="人形机器人">人形机器人</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="行业数据">行业数据</button>
+<button class="filter-chip" data-tag="灵巧操作">灵巧操作</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. 普林斯顿研究（据报）：顶级 AI Coding Agent 任务通过率 60.7%，但仅 34.6% 达代码质量标准</a><a class="toc-item" href="#entry-2">2. SemiAnalysis 复现：AI Coding Agent 在 Intel 与 AMD 芯片上「机器时间」差异显著</a><a class="toc-item" href="#entry-3">3. Google 限制 Gemini 密码学研究方向，加入 Anthropic 与 OpenAI 同行</a><a class="toc-item" href="#entry-4">4. 分析师：中国人形机器人「泡沫」显现——两年近 30 家厂商出局，工厂部署远滞后出货</a><a class="toc-item" href="#entry-5">5. 厂商视频：人形机器人在试点产线上装配其他人形机器人</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="AI Coding Agent 评测" style="border-left:3px solid #8b949e"><h2><a href="https://cryptobriefing.com/princeton-study-ai-coding-agents-quality/">普林斯顿研究（据报）：顶级 AI Coding Agent 任务通过率 60.7%，但仅 34.6% 达代码质量标准（Crypto Briefing | 2026-12-27）</a></h2><h3>事件概述</h3>
+<p>据 Crypto Briefing 报道，普林斯顿一项研究对「最主流 AI coding agent」在真实任务上的表现做了拆解：能跑通的任务占比 60.7%，但其中达到代码质量标准（可读、可维护、无重大缺陷）的仅 34.6%，二者之间存在显著落差。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：把「任务完成（pass）」与「代码质量（quality）」拆成两个独立指标，暴露了当前 coding agent 的普遍短板——能跑通≠写得对 / 写得好，静默逻辑错误与坏味道代码是 agent 自动化编程的核心风险源。<br>
+- 实际影响：对以 agent 大规模自动出码的团队，需引入独立的质量门禁（静态检查 + LLM 评审 + 测试通过率）而非只看任务通过率；该 60.7 / 34.6 双指标可作为评测 agent 的更细粒度标尺。研究具体基准与 agent 型号待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>任务通过率</td><td>60.7%</td><td><div class="bar"><span style="width:61%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>代码质量达标率</td><td>34.6%</td><td><div class="bar"><span style="width:35%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：任务通过率 60.7%；代码质量达标率 34.6%（据报口径，研究原文待核实）。<br>
+- 代码/论文：普林斯顿研究报告（arXiv / GitHub 链接待核实）；来源链接 <a href="https://cryptobriefing.com/princeton-study-ai-coding-agents-quality/">Crypto Briefing</a>。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Coding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent 评测</span></p><a class="source-link" href="https://cryptobriefing.com/princeton-study-ai-coding-agents-quality/">Crypto Briefing</a></div>
+<div class="card priority-2" id="entry-2" data-tags="AI Coding 算力基础设施 半导体" style="border-left:3px solid #8b949e"><h2><a href="https://finance.yahoo.com/markets/stocks/articles/ai-coding-agents-spend-very-150637157.html">SemiAnalysis 复现：AI Coding Agent 在 Intel 与 AMD 芯片上「机器时间」差异显著（Yahoo Finance / TIKR | 2026-12-27）</a></h2><h3>事件概述</h3>
+<p>SemiAnalysis 在 AWS 云端回放（replay）录制的 coding-agent 会话，测得同一段 agent 工作流中 Intel Xeon 占每会话约 30% 的机器时间，AMD EPYC 仅约 19%——在 agent 把大量工作压上服务器 CPU 的趋势下，Intel 处于劣势。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：coding agent 的长循环（工具调用、沙箱执行、文件 IO）高度依赖单核 CPU 效率，而非纯 GPU 算力；「机器时间占比」成为评估 agent 服务端 CPU 选型的新维度，直接关系推理型工作流的单位成本。<br>
+- 实际影响：对自建 agent 算力池的厂商，AMD EPYC 在该负载下更省时间 / 成本，是服务器 CPU 选型的具体信号；也说明 agent 化工作流正在成为 CPU 厂商竞争的新战场。会话样本量与完整方法论待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>Intel Xeon 机器时间占比</td><td>~30%</td><td><div class="bar"><span style="width:30%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>AMD EPYC 机器时间占比</td><td>~19%</td><td><div class="bar"><span style="width:19%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：Intel Xeon 占会话机器时间约 30% vs AMD EPYC 约 19%（SemiAnalysis 复现口径）。<br>
+- 代码/论文：SemiAnalysis 报告（链接待核实）；来源链接 <a href="https://finance.yahoo.com/markets/stocks/articles/ai-coding-agents-spend-very-150637157.html">Yahoo Finance / TIKR</a>。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Coding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#算力基础设施</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#半导体</span></p><a class="source-link" href="https://finance.yahoo.com/markets/stocks/articles/ai-coding-agents-spend-very-150637157.html">Yahoo Finance · TIKR · SemiAnalysis</a></div>
+<div class="card priority-3" id="entry-3" data-tags="AI 安全 前沿模型治理" style="border-left:3px solid #8b949e"><h2><a href="https://tech.yahoo.com/ai/gemini/articles/google-restricts-cryptography-research-gemini-193425858.html">Google 限制 Gemini 密码学研究方向，加入 Anthropic 与 OpenAI 同行（Business Insider via Yahoo Tech | 2026-12-27）</a></h2><h3>事件概述</h3>
+<p>据 Business Insider 报道，Google 在 Gemini 上对其密码学（cryptanalysis / 加密破解）相关研究方向施加了使用限制，成为继 Anthropic、OpenAI 之后第三家对同方向设限的前沿模型厂商。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：三大前沿厂商在同一敏感研究方向上同步设限，显示行业对「模型能力外溢到攻击 / 解密场景」的风险边界已形成共识性合规动作；这是对齐与双用途（dual-use）治理向具体能力域下沉的信号。<br>
+- 实际影响：对安全研究社区的密码学相关 LLM 调用，可用面进一步收窄，可能推动相关研究转向更小模型或自建；也是观察前沿实验室安全治理协同度的一个落点。具体限制粒度与生效范围待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>同向设限厂商数</td><td>3（Google/Anthropic/OpenAI）</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>限制粒度</td><td>待核实</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：限制范围 / 生效细节待核实。<br>
+- 代码/论文：Business Insider 报道（原始公告链接待核实）；来源链接 <a href="https://tech.yahoo.com/ai/gemini/articles/google-restricts-cryptography-research-gemini-193425858.html">Business Insider</a>。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI 安全</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#前沿模型治理</span></p><a class="source-link" href="https://tech.yahoo.com/ai/gemini/articles/google-restricts-cryptography-research-gemini-193425858.html">Business Insider · Yahoo Tech</a></div>
+<div class="card priority-4" id="entry-4" data-tags="人形机器人 具身智能 行业数据" style="border-left:3px solid #8b949e"><h2><a href="https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed">分析师：中国人形机器人「泡沫」显现——两年近 30 家厂商出局，工厂部署远滞后出货（TNW | 2026-12-27）</a></h2><h3>事件概述</h3>
+<p>据 TNW 引述的行业分析，过去两年近 30 家人形机器人厂商破产或停摆（资本退潮）；且 2026 年出货的绝大多数人形机器人仍停留在科研、教学与训练用途，真正进厂干活的占比不到 20%，工厂实际部署明显滞后于出货数字。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：出货数量≠商业落地，「量产先热、部署后冷」的剪刀差说明具身智能正从资本叙事进入「能不能进厂、能不能回本」的检验期；数据飞轮需要真实工厂场景喂给策略模型，而非实验室演示。<br>
+- 实际影响：结合本期第 5 条与 12-26 班 CCID「10 万台产量 / 全球 90%」口径，中国具身赛道「规模大、变现难」的信号被进一步放大——对布局具身的投资与研发方，商业化闭环而非出货量是更硬的指标。具体公司名单与 &lt;20% 口径来源待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>两年出局厂商</td><td>≈30 家</td><td></td><td><span class="badge third">第三方</span></td></tr><tr><td>进厂部署占比</td><td>&lt;20%</td><td><div class="bar"><span style="width:20%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：两年出局厂商 ≈30 家；进厂占比 &lt;20%（分析师口径，来源待核实）。<br>
+- 代码/论文：TNW 报道（原始分析师数据待核实）；来源链接 <a href="https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed">TNW</a>。</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#人形机器人</span> <span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#行业数据</span></p><a class="source-link" href="https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed">TNW</a></div>
+<div class="card priority-5" id="entry-5" data-tags="具身智能 人形机器人 灵巧操作" style="border-left:3px solid #3fb950"><h2><a href="https://tech.yahoo.com/science/articles/company-video-shows-humanoid-robots-081000523.html">厂商视频：人形机器人在试点产线上装配其他人形机器人（The Cool Down via Yahoo Tech | 2026-12-27）</a></h2><h3>事件概述</h3>
+<p>一家机器人厂商发布的产线视频显示，人形机器人正在试点（pilot）生产线上装配其他人形机器人，任务包括芯片插入、把手安装等精细操作——「机器人造机器人」的具身自我生产首次进入可展示的产线证据层面（具体厂商与产能细节待核实）。</p>
+<h3>技术与工程价值</h3>
+<p>- 核心机制：让机器人执行本属于人的精密装配动作（芯片插入、零件把持），验证的是端到端灵巧手 + 力控 + 视觉闭环在真实产线的可用性，而非重复搬运；这是具身策略「从 demo 到 BOM 级操作」的关键一步。<br>
+- 实际影响：若试点可复制到更大产线，将直接改变人形机器人的边际制造成本，也回应第 4 条「部署滞后」——自我装配是把部署从实验室推向自我扩张的路径。厂商名称、产线规模与成功率待核实。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>产线规模/成功率</td><td>待核实</td><td></td><td><span class="badge self">自述</span></td></tr><tr><td>厂商名称</td><td>待核实</td><td></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：任务含芯片插入 / 把手安装；产线规模与成功率待核实。<br>
+- 代码/论文：厂商产线视频（链接待核实）；来源链接 <a href="https://tech.yahoo.com/science/articles/company-video-shows-humanoid-robots-081000523.html">The Cool Down</a>。</p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#人形机器人</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#灵巧操作</span></p><a class="source-link" href="https://tech.yahoo.com/science/articles/company-video-shows-humanoid-robots-081000523.html">The Cool Down · Yahoo Tech</a></div>
+<details class="card priority-6" id="entry-6">
+<summary class="section-title">去重说明</summary>
+<p>- 观察项：普林斯顿 coding agent 基准（60.7/34.6）、SemiAnalysis Intel/AMD 机器时间、Google Gemini 密码学限制、中国具身泡沫 30 家出局、人形机器人装配人形五条逐条 dedup_check 均 is_dup=false。<br>
+- 观察项：OpenAI EIM-1「婚礼」二次放行（Digital Trends 12-27）12-24 / 12-26 / 12-27 班已报，本期不重复收录；Microsoft Photos Gallery 前端由 AI Coding Agent 编写 12-26 早班已报（dedup conf=1.0 硬重）；NVIDIA 自研前沿模型竞争 OpenAI / Anthropic（Jensen 12-27）12-27 早班已报（KB 命中）；xQc 用 Claude 复刻独立游戏 12-26 早班已报。<br>
+- 观察项：检索降级说明——Tavily 432（plan limit）后切 ddgs 未重试；第 1（Princeton 基准型号 / 原文）、第 3（限制粒度）、第 4（&lt;20% 口径来源与厂商名单）、第 5（厂商 / 产线规模）第一信源细节待核实，按预算纪律未追加检索。</p>
+</details>
+</div>
+<footer>
+<p>数据来源：Crypto Briefing（普林斯顿 coding agent 基准）；Yahoo Finance / TIKR · SemiAnalysis（agent 机器时间 Intel vs AMD）；Business Insider via Yahoo Tech（Google Gemini 密码学限制）；TNW（中国具身泡沫）；The Cool Down via Yahoo Tech（人形装配人形）。数据窗口 2026-12-27 08:28 – 2026-12-28 08:28（北京时间）；口径说明：条目时间戳以第一信源（权威媒体 / 研究机构）为准；「待核实」项表示未经第一信源原文确认。本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
