@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">每日 AI 新闻推送 · 2026-12-28</div>
+  <h1>每日AI新闻推送</h1>
+  <p class="window">时效窗口：2026-12-28 08:28 ~ 2026-12-28 20:28（北京时间）· 5 条精选</p>
+</header>
+
+<nav class="toc" id="toc">
+  <div class="section-label">目录</div>
+  <ol>
+    <li><a href="#entry-1">Vercel AI Gateway 新增 Auto Routing：按请求质量/成本自动选模</a></li>
+    <li><a href="#entry-2">Business Insider 2027 展望：AI Coding 主流化之后，软件工厂与初级工程师市场收缩</a></li>
+    <li><a href="#entry-3">Optimus 的 5 万机器人难题：中国人形机器人今年出货数万台，Tesla 量产仍晚数年</a></li>
+    <li><a href="#entry-4">Freebuff 累计融资 1500 万美元：广告支持的免费 AI 助手与 Coding Agent</a></li>
+    <li><a href="#entry-5">Forbes 观点：Coding Agent 的场景上下文比速度更关键</a></li>
+  </ol>
+</nav>
+
+<div class="filterbar" id="filterbar">
+  <span class="tag">AI Coding</span><span class="tag">具身智能</span><span class="tag">基础设施</span><span class="tag">行业趋势</span><span class="tag">融资</span><span class="tag">评测方法论</span>
+</div>
+
+<section class="card" id="entry-1">
+  <h2><a href="https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway">1. Vercel AI Gateway 新增 Auto Routing：按请求质量/成本自动选模（Vercel Changelog | 2026-12-26）</a></h2>
+  <h3>事件概述</h3>
+  <div class="section-content">Vercel AI Gateway 的 Auto Routing 功能（以 vercel/auto 端点调用）进入公测，路由决策模型对每个请求实时评分，自动在跨厂商的精选模型 lineup 中挑选质量/成本平衡点，并保留热 prompt cache 避免降级带来的缓存未命中开销。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content">
+    <p>- <strong>核心机制</strong>：把「多模型选型」从静态配置变成逐请求决策，配合 prompt cache 保留策略直击多模型混接中最贵的隐性成本——切换模型导致的 cache miss。</p>
+    <p>- <strong>实际影响</strong>：以 vercel/auto 一行代码替代自建路由层，对使用 AI Gateway 上 400+ 模型的 coding agent 与自动化管线意味着零改造即可获得自动选型 + 每个路由决策可观测（计费与质量追踪）。</p>
+  </div>
+  <h3>关键指标/资源</h3>
+  <div class="section-content">
+    <p>- 评测/性能：独立技术拆解报告称 naive 逐请求切换的约 1.85x 成本对比、延迟超时计费窗口约 1.5s（第三方口径，非 Vercel 官方基准，待核实）。</p>
+    <p>- 代码/论文：Vercel Changelog 与 docs——<a href="https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway、vercel.com/ai-gateway。</p>" target="_blank" rel="noopener">v<a href="https://ercel.com/changelog/auto-routing-now-available-on-ai-gateway、vercel.com/ai-gateway。</p></a>" target="_blank" rel="noopener">ercel.com/changelog/auto-routing-now-available-on-ai-gateway、vercel.com/ai-gateway。</p></a></a>
+  </div>
+  <span class="tag">AI Coding</span><span class="tag">基础设施</span>
+  <a class="source-link" href="https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway">来源：Vercel Changelog</a>
+  <pre class="metrics">[{"label":"状态","value":"公测","kind":"self"},{"label":"路由模型数","value":"400+","kind":"self","bar":70}]</pre>
+</section>
+
+<section class="card" id="entry-2">
+  <h2><a href="https://www.businessinsider.com/where-ai-coding-is-headed-2027-2026-12">2. Business Insider 2027 展望：AI Coding 主流化之后，软件工厂与初级工程师市场收缩（Business Insider | 2026-12-28）</a></h2>
+  <h3>事件概述</h3>
+  <div class="section-content">Business Insider 发文称 AI coding 工具于 2026 年走向主流，2027 年颠覆将进一步加剧——软件工厂（AI 主导的自动化开发流）、初级工程师岗位市场收缩、新型网络安全威胁将成为年度主线。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content">
+    <p>- <strong>核心机制</strong>：把「coding agent 产出代码」推向「AI 主导的持续交付流水线」，软件组织形态从人写代码转向人管 agent。</p>
+    <p>- <strong>实际影响</strong>：对工程团队意味着代码评审与安全闸口必须前置到 agent 工作流内部；对个人开发者则是岗位结构信号——初级编码岗位的稀缺性正在被 agent 规模化出码侵蚀。</p>
+  </div>
+  <h3>关键指标/资源</h3>
+  <div class="section-content">
+    <p>- 评测/性能：定性行业观点，无量化数据（观点型文章，不编造指标）。</p>
+    <p>- 代码/论文：Business Insider 报道页面原文。</p>
+  </div>
+  <span class="tag">AI Coding</span><span class="tag">行业趋势</span>
+  <a class="source-link" href="https://www.businessinsider.com/where-ai-coding-is-headed-2027-2026-12">来源：Business Insider</a>
+  <pre class="metrics">[{"label":"性质","value":"观点/趋势","kind":"self"},{"label":"时间范围","value":"2027 展望","kind":"self","bar":60}]</pre>
+</section>
+
+<section class="card" id="entry-3">
+  <h2><a href="https://finance.yahoo.com/technology/ai/articles/elon-musk-optimus-50-000-120300762.html">3. Optimus 的 5 万机器人难题：中国人形机器人今年出货数万台，Tesla 量产仍晚数年（TheStreet / Yahoo Finance | 2026-12-26 报道）</a></h2>
+  <h3>事件概述</h3>
+  <div class="section-content">TheStreet 指出中国正按计划今年出货数万台人形机器人，而 Tesla 的 Optimus 距对外公开发售仍有数年距离—— Optimus 背后是产能与供应链的现实差距。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content">
+    <p>- <strong>核心机制</strong>：具身智能竞争进入「量产交付」维度，出货量与产线爬坡速度取代演示能力成为硬指标。</p>
+    <p>- <strong>实际影响</strong>：量产节奏分化意味着整机厂与供应链（减速器、丝杠、灵巧手、关节模组）的订单确定性出现代差，对投融资判断与产线选型都是直接信号。</p>
+  </div>
+  <h3>关键指标/资源</h3>
+  <div class="section-content">
+    <p>- 评测/性能：「中国今年出货数万台」为报道引用口径，Tesla 公开发售「数年」为定性表述，精确数字待核实。</p>
+    <p>- 代码/论文：TheStreet 报道页面（Yahoo Finance 转载）。</p>
+  </div>
+  <span class="tag">具身智能</span><span class="tag">人形机器人</span>
+  <a class="source-link" href="https://finance.yahoo.com/technology/ai/articles/elon-musk-optimus-50-000-120300762.html">来源：TheStreet / Yahoo Finance</a>
+  <pre class="metrics">[{"label":"中国出货量级","value":"数万台/年","kind":"third","bar":55},{"label":"Optimus 对外交付","value":"数年","kind":"third"}]</pre>
+</section>
+
+<section class="card" id="entry-4">
+  <h2><a href="https://theaiinsider.tech/2026/12/28/freebuff-brings-total-funding-to-15m-for-ad-supported-ai-assistant-and-coding-agent/">4. Freebuff 累计融资 1500 万美元：YC 背景广告支持的 AI 助手与 Coding Agent（The AI Insider | 2026-12-28）</a></h2>
+  <h3>事件概述</h3>
+  <div class="section-content">YC 背书的初创公司 Freebuff 宣布累计融资 1500 万美元（含 1330 万美元 A 轮），其产品为带广告支持的免费 AI 助手与 coding agent。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content">
+    <p>- <strong>核心机制</strong>：以广告模式支撑免费 coding agent，验证「免费 + 变现」的 agent 产品经济模型可行性。</p>
+    <p>- <strong>实际影响</strong>：对 coding agent 市场是价格压力信号——若免费广告 supported agent 达到可用质量门槛，付费订阅模式将面临定价挑战；同时是 YC 持续加码 agent 基础设施的体现。</p>
+  </div>
+  <h3>关键指标/资源</h3>
+  <div class="section-content">
+    <p>- 评测/性能：融资额 1500 万美元（A 轮 1330 万），无产品性能数据；单一媒体信源，官方公告待核实。</p>
+    <p>- 代码/论文：The AI Insider 报道页面。</p>
+  </div>
+  <span class="tag">AI Coding</span><span class="tag">融资</span>
+  <a class="source-link" href="https://theaiinsider.tech/2026/12/28/freebuff-brings-total-funding-to-15m-for-ad-supported-ai-assistant-and-coding-agent/">来源：The AI Insider</a>
+  <pre class="metrics">[{"label":"累计融资","value":"$15M","kind":"third","bar":35},{"label":"A 轮","value":"$13.3M","kind":"third","bar":30}]</pre>
+</section>
+
+<section class="card" id="entry-5">
+  <h2><a href="https://www.forbes.com/councils/forbestechcouncil/2026/12/28/why-context-matters-more-than-speed-for-coding-agents/">5. Forbes 观点：Coding Agent 的场景上下文比速度更关键（Forbes Tech Council | 2026-12-28）</a></h2>
+  <h3>事件概述</h3>
+  <div class="section-content">Forbes Tech Council 文章指出，资深工程师对既有企业软件的上下文理解是长期积累得来，而 coding agent 每次任务都从零开始——因此上下文获取能力（repo 历史、内部约定、依赖关系）比单纯的推理速度更决定 agent 的实际产出质量。</div>
+  <h3>技术与工程价值</h3>
+  <div class="section-content">
+    <p>- <strong>核心机制</strong>：把 agent 价值锚定在「上下文工程」而非「更快推理」，直指长上下文窗口、repo 级索引、跨会话记忆等 harness 设计要点。</p>
+    <p>- <strong>实际影响</strong>：对 coding agent 产品与评测意味着：衡量 agent 不应只看 token/s 或基准跑分，应叠加「代码库上下文利用率」维度；对使用方的 ops 团队则提示——给 agent 喂好上下文（monorepo 结构、内部文档、提交历史）比升级更快模型性价比更高。</p>
+  </div>
+  <h3>关键指标/资源</h3>
+  <div class="section-content">
+    <p>- 评测/性能：定性观点，无量化数据。</p>
+    <p>- 代码/论文：Forbes Tech Council 文章原文。</p>
+  </div>
+  <span class="tag">AI Coding</span><span class="tag">评测方法论</span>
+  <a class="source-link" href="https://www.forbes.com/councils/forbestechcouncil/2026/12/28/why-context-matters-more-than-speed-for-coding-agents/">来源：Forbes Tech Council</a>
+  <pre class="metrics">[{"label":"核心论点","value":"上下文 &gt; 速度","kind":"self","bar":60},{"label":"性质","value":"观点","kind":"self"}]</pre>
+</section>
+
+<section class="dedup-note" id="dedup">
+  <h3>去重说明</h3>
+  <div class="section-content">
+    <p>- <strong>观察项</strong>：本窗口候选中「SemiAnalysis 复现：AI Coding Agent 在 Intel 与 AMD 芯片上机器时间差异显著」与 2026-12-28_0828 期已报道条目题材/数据完全重合（jaccard 0.882），判重排除；其余候选均未命中近 7 天已报道基线。</p>
+    <p>- <strong>观察项</strong>：本窗口候选不足 —— Tavily MCP 当日 432 超额后切换 DuckDuckGo 兜底，具身智能与模型发布方向 ddgs 检索结果稀疏，最终保留 5 条候选；其中 Freebuff 融资条目仅有 The AI Insider 单一媒体信源、未见官方公告交叉验证，已按「待核实」纪律标注。</p>
+    <p>- <strong>观察项</strong>：本窗口无「近 24h 内已报道事件重复投递」项；归档目录未发现同日期重复期号冲突。</p>
+  </div>
+</section>
+
+<footer>
+  <p>数据来源：Vercel Changelog、Business Insider、TheStreet/Yahoo Finance、The AI Insider、Forbes Tech Council（均为第一信源或权威媒体转载，条目内已标注待核实项）。</p>
+  <p>数据窗口：2026-12-28 08:28 ~ 20:28（北京时间），按 skill/prompt 既定检索纪律自行裁决窗口，未扩窗。</p>
+  <p>口径说明：指标为厂商自述或第三方口径，标注 kind=third 条目未经官方基准复测；待核实项不作为事实依据。</p>
+  <p>合规声明：本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
