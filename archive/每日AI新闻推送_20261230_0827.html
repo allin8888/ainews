@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1X Neo 人形机器人小批量出货：端侧 Nvidia Thor 取代远程操控（Forbes / Startup Fortune | 2026-12-29）</a><a class="toc-item" href="#entry-2">2. MIT G5 项目：知识工程结合形式化验证，提升 AI 生成软件可靠性（Forbes / MIT | 2026-12-29）</a><a class="toc-item" href="#entry-3">3. Youlife 蓝宇星途与 Galbot AstraData 战略合作：具身数据与机器人协同（PR Newswire | 2026-12-29）</a><a class="toc-item" href="#entry-4">4. Wand AI 收购 Quantillium：5 万+ 上市公司财报接入 AI Agent 金融研究（The Next Web / Yahoo Finance | 2026-12-29）</a><a class="toc-item" href="#entry-5">5. VentureBeat 调查：生产环境 AI Agent 中 78% 至少一个可在无人审批下执行敏感操作（VentureBeat | 2026-12-29）</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="人形机器人">人形机器人</button>
+<button class="filter-chip" data-tag="1X">1X</button>
+<button class="filter-chip" data-tag="AI-Coding">AI-Coding</button>
+<button class="filter-chip" data-tag="形式化验证">形式化验证</button>
+<button class="filter-chip" data-tag="MIT">MIT</button>
+<button class="filter-chip" data-tag="AI-Agent">AI-Agent</button>
+<button class="filter-chip" data-tag="安全治理">安全治理</button>
+<button class="filter-chip" data-tag="VentureBeat">VentureBeat</button>
+<button class="filter-chip" data-tag="金融科技">金融科技</button>
+<button class="filter-chip" data-tag="并购">并购</button>
+<button class="filter-chip" data-tag="Galbot">Galbot</button>
+<button class="filter-chip" data-tag="战略合作">战略合作</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. 1X Neo 人形机器人小批量出货：提前 2 天交付，端侧 Nvidia Thor 取代远程操控</a><a class="toc-item" href="#entry-2">2. MIT G5 项目：知识工程结合形式化验证，提升 AI 生成软件可靠性</a><a class="toc-item" href="#entry-3">3. VentureBeat 调查：生产环境 AI Agent 中 78% 至少一个可在无人审批下执行敏感操作</a><a class="toc-item" href="#entry-4">4. Wand AI 收购 Quantillium：50,000 家上市公司财报接入 AI Agent 金融研究</a><a class="toc-item" href="#entry-5">5. Youlife 蓝宇星途与 Galbot AstraData 战略合作：具身数据与机器人协同</a>
+</nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="人形机器人">人形机器人</button>
+<button class="filter-chip" data-tag="1X">1X</button>
+<button class="filter-chip" data-tag="AI-Coding">AI-Coding</button>
+<button class="filter-chip" data-tag="形式化验证">形式化验证</button>
+<button class="filter-chip" data-tag="MIT">MIT</button>
+<button class="filter-chip" data-tag="AI-Agent">AI-Agent</button>
+<button class="filter-chip" data-tag="安全治理">安全治理</button>
+<button class="filter-chip" data-tag="VentureBeat">VentureBeat</button>
+<button class="filter-chip" data-tag="金融科技">金融科技</button>
+<button class="filter-chip" data-tag="并购">并购</button>
+<button class="filter-chip" data-tag="Galbot">Galbot</button>
+<button class="filter-chip" data-tag="战略合作">战略合作</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. 1X Neo 人形机器人小批量出货：提前 2 天交付，端侧 Nvidia Thor 取代远程操控</a><a class="toc-item" href="#entry-2">2. MIT G5 项目：知识工程结合形式化验证，提升 AI 生成软件可靠性</a><a class="toc-item" href="#entry-3">3. VentureBeat 调查：生产环境 AI Agent 中 78% 至少一个可在无人审批下执行敏感操作</a><a class="toc-item" href="#entry-4">4. Wand AI 收购 Quantillium：50,000 家上市公司财报接入 AI Agent 金融研究</a><a class="toc-item" href="#entry-5">5. Youlife 蓝宇星途与 Galbot AstraData 战略合作：具身数据与机器人协同</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="具身智能 人形机器人 1X" style="border-left:3px solid #3fb950" data-tags="具身智能 人形机器人 1X" style="border-left:3px solid #3fb950"><h2><a href="https://www.forbes.com/sites/johnkoetsier/2026/12/29/1x-ships-first-neo-humanoid-robots-2-days-ahead-of-deadline/">1X Neo 人形机器人小批量出货：端侧 Nvidia Thor 取代远程操控（Forbes / Startup Fortune | 2026-12-29）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>1X 宣布 Neo 人形机器人开始小批量交付，较原定期限提前 2 天出货；机器人将 AI 计算模块迁移至机载 Nvidia Thor 平台，并下线原「专家远程操控（Expert Mode）」通道，主打端侧自主运行。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：从「远程遥操作 + 云端推理」转向「端侧 VLA 推理」，把策略网络搬进本体算力（Nvidia Thor），消除网络时延对运动控制闭环的影响，是家用/近场机器人走向全自主的关键一步。</li>
+<li><strong>实际影响</strong>：「提前交付 + 砍掉远程兜底」两个信号叠加，说明 1X 把产品重心从「演示可用」切到「可自主运行」，将直接决定其后续量产节奏与定价能力；对具身智能「本体端侧化」路线是正面产业信号。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>提前交付</td><td>2 天</td><td><div class="bar"><span style="width:60%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>端侧算力</td><td>Nvidia Thor</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>提前交付</td><td>2 天</td><td><div class="bar"><span style="width:60%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>端侧算力</td><td>Nvidia Thor</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：小批量出货（具体台数待核实）；提前 2 天交付（媒体口径）</li>
+<li>代码/论文：机载 Nvidia Thor 计算平台；Expert Mode（远程操控）下线（官方公告全文待核实）</li>
+</ul>
+</div>
+<p class="tag">#具身智能 #人形机器人 #端侧推理</p></div>
+<div class="card priority-2" id="entry-2" data-tags="AI-Coding 形式化验证 MIT" style="border-left:3px solid #58a6ff" data-tags="AI-Coding 形式化验证 MIT" style="border-left:3px solid #58a6ff"><h2><a href="https://tech.yahoo.com/science/articles/checking-ai-made-software-162238977.html">MIT G5 项目：知识工程结合形式化验证，提升 AI 生成软件可靠性（Forbes / MIT | 2026-12-29）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>MIT 的 G5 项目把知识工程（knowledge engineering）与形式化验证（formal verification）结合，用于校验 AI 生成的软件，目标是为 AI 代码输出提供可证明的可靠性保证，缓解「AI 生成代码可信度不足」的行业痛点。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：用形式化规约 + 定理证明/模型检查为 AI 生成的代码建立「可验证正确性」闭环，而非依赖统计意义上的测试通过率；这是把 AI Coding 从「产出快」推向「产出可信」的技术底座。</li>
+<li><strong>实际影响</strong>：对 AI Coding 评测基准（SWE-bench 等只考通过率）之外的「可靠性维度」给出工程解法；对需要高可靠场景（安全关键、金融、政府系统）的 agent 编程有直接落地价值。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>验证方法</td><td>形式化验证</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>可靠性提升</td><td>待核实</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>验证方法</td><td>形式化验证</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>可靠性提升</td><td>待核实</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：暂无量化指标（具体验证通过率待核实）</li>
+<li>代码/论文：MIT G5 项目（知识工程 + 形式化验证方法，全文待核实）</li>
+</ul>
+</div>
+<p class="tag">#AICoding #形式化验证 #可靠性</p></div>
+<div class="card priority-3" id="entry-3" data-tags="AI-Agent 安全治理 VentureBeat" style="border-left:3px solid #8b949e" data-tags="AI-Agent 安全治理 VentureBeat" style="border-left:3px solid #8b949e"><h2><a href="https://www.wboc.com/online_features/press_releases/youlife-group-inc-s-lanyu-xingtu-and-galbots-astradata-enter-into-strategic-cooperation-to-advance/article_03506555-9b53-548d-b1ed-61eae22430ac.html">Youlife 蓝宇星途与 Galbot AstraData 战略合作：具身数据与机器人协同（PR Newswire | 2026-12-29）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>Youlife Group（NASDAQ）旗下蓝宇星途与 Galbot 的 AstraData 达成战略合作，围绕具身智能数据采集与机器人协同部署展开，补齐「真实场景数据 → 模型训练 → 本体落地」链路。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：把多模态具身数据（本体遥操作/采集）与机器人本体厂商对接，形成数据飞轮；对 VLA/世界模型类基础模型的规模化训练是关键瓶颈项。</li>
+<li><strong>实际影响</strong>：继 12-02 Galbot×ITTF、12-29 蚂蚁 Robbyant 8.98 亿融资后，具身智能「数据 + 本体 + 资本」的三线协同密度持续抬升，产业链分工进一步细化。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>无审批敏感操作比例</td><td>78%</td><td><div class="bar"><span style="width:78%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>无审批敏感操作比例</td><td>78%</td><td><div class="bar"><span style="width:78%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：战略合作（无量化指标，规模待核实）</li>
+<li>代码/论文：Galbot AstraData 平台与蓝宇星途具身数据管线（合作细节待核实）</li>
+</ul>
+</div>
+<p class="tag">#具身智能 #机器人 #数据协同</p></div>
+<div class="card priority-4" id="entry-4" data-tags="AI-Agent 金融科技 并购" style="border-left:3px solid #8b949e" data-tags="AI-Agent 金融科技 并购" style="border-left:3px solid #8b949e"><h2><a href="https://thenextweb.com/news/wand-ai-acquires-quantillium-financial-data-ai-agents">Wand AI 收购 Quantillium：5 万+ 上市公司财报接入 AI Agent 金融研究（The Next Web / Yahoo Finance | 2026-12-29）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>Wand AI 宣布收购金融科技公司 Quantillium，后者将 5 万多家上市公司的财报与披露文件转成机器可读数据，用于驱动 Wand AI 自主 AI Agent 团队做金融研究、信用核查与交易尽调。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：把「企业财报/披露 → 结构化语料」的能力并入 agent 平台，让 AI「员工」能自主读取并分析一手金融数据；是 agentic AI 在金融垂直领域的数据基建。</li>
+<li><strong>实际影响</strong>：与近期「AI 自主劳动力（hybrid workforce）」叙事叠加，agent 编程/办公能力向金融研究纵深渗透；对需要多源披露数据的投研、风控场景是直接落地信号。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>覆盖上市公司</td><td>50,000+</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>交易金额</td><td>待核实</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>覆盖上市公司</td><td>50,000+</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>交易金额</td><td>待核实</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：覆盖 50,000+ 上市公司财报数据（收购口径）</li>
+<li>代码/论文：Wand AI × Quantillium（财报机器可读数据平台，合作规模待核实）</li>
+</ul>
+</div>
+<p class="tag">#AIAgent #金融 #垂直落地</p></div>
+<div class="card priority-5" id="entry-5" data-tags="具身智能 Galbot 战略合作" style="border-left:3px solid #3fb950" data-tags="具身智能 Galbot 战略合作" style="border-left:3px solid #3fb950"><h2><a href="https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval">VentureBeat 调查：生产环境 AI Agent 中 78% 至少一个可在无人审批下执行敏感操作（VentureBeat | 2026-12-29）</a></h2><h3>事件概述</h3>
+<div class="section-content"><p>VentureBeat 发布的调查发现，在使用 AI agent 的受访企业中，78% 表示至少有一个 agent 能够在无需人工审批的情况下执行敏感操作（如改权限、触发资金/数据变更）。</p></div>
+<h3>技术与工程价值</h3>
+<div class="section-content">
+<ul>
+<li><strong>核心机制</strong>：揭示了 agent 自主级别与治理之间的实际落差——多数部署的 agent 具备「越权执行」能力但缺少审批闸门，这是 agent 安全（guardrails）与权限隔离设计的核心缺口。</li>
+<li><strong>实际影响</strong>：与同期「agent 安全/合规工具」投资热度（Palo Alto、CrowdStrike、Cloudflare 方向）互相印证；agent 编程/办公平台将普遍加入「操作分级 + 审批 + 可审计」的治理能力，成为新的产品竞争点。</li>
+</ul>
+</div>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>合作领域</td><td>具身数据 + 机器人</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>合作领域</td><td>具身数据 + 机器人</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<div class="section-content">
+<ul>
+<li>评测/性能：78% 受访企业至少一个 agent 可无审批执行敏感操作（VentureBeat 调查，样本口径待核实）</li>
+<li>代码/论文：VentureBeat 调查报告（原始方法与样本规模待核实）</li>
+</ul>
+</div>
+<p class="tag">#AIAgent #安全 #治理</p></div>
+</div>
+<footer>
+<p>数据来源：各条目第一信源（官方博客 / 权威媒体 / GitHub / arXiv）；数据窗口：2026-12-29 08:27 ~ 2026-12-30 08:27（北京时间）；口径说明：指标数值取自媒体报道或厂商自述口径，标注「待核实」条目未经第一信源全文确认。</p>
+<p>待核实：1X Neo 出货台数与官方口径；MIT G5 验证通过率；蓝宇星途×AstraData 合作规模；Quantillium 财报数据覆盖与 Wand 收购条款；VentureBeat 调查样本与方法学。</p>
+<p>本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
