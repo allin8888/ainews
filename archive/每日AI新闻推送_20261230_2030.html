@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+<p class="meta"><strong>时效窗口</strong>：2026-12-29 20:27 ~ 2026-12-30 20:27（北京时间）· 7 条精选<br><strong>精选条数</strong>：7 条</p>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1. Anthropic 完成 IPO：首日估值 935 亿美元</a><a class="toc-item" href="#entry-2">2. 2. Claude Opus 5.6 零数据保留不再是默认选项（待核实）</a><a class="toc-item" href="#entry-3">3. 3. KAERI 面向全员上线本地化 AI Agent 门户</a><a class="toc-item" href="#entry-4">4. 4. InfoWorld 观察：AI 编码提速为何反而让工程更难</a><a class="toc-item" href="#entry-5">5. 5. 小鹏 XENITH 与 SENIOR AUTO / JOYNEXT 签署具身智能合作框架</a><a class="toc-item" href="#entry-6">6. 6. 2026 物理 AI 融资年度盘点：Atoms 单轮 17 亿美元居首</a><a class="toc-item" href="#entry-7">7. 7. 微软 AI CEO 预测 2027 年将因灾难事件强制暂停 AI（待核实）</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AI行业">AI行业</button>
+<button class="filter-chip" data-tag="Anthropic">Anthropic</button>
+<button class="filter-chip" data-tag="资本市场">资本市场</button>
+<button class="filter-chip" data-tag="数据安全">数据安全</button>
+<button class="filter-chip" data-tag="AI Agent">AI Agent</button>
+<button class="filter-chip" data-tag="企业落地">企业落地</button>
+<button class="filter-chip" data-tag="本地部署">本地部署</button>
+<button class="filter-chip" data-tag="AI Coding">AI Coding</button>
+<button class="filter-chip" data-tag="工程组织">工程组织</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="车规芯片">车规芯片</button>
+<button class="filter-chip" data-tag="中国AI">中国AI</button>
+<button class="filter-chip" data-tag="融资">融资</button>
+<button class="filter-chip" data-tag="Physical AI">Physical AI</button>
+<button class="filter-chip" data-tag="AI安全">AI安全</button>
+<button class="filter-chip" data-tag="治理">治理</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. Anthropic 完成 IPO：首日估值 935 亿美元</a><a class="toc-item" href="#entry-2">2. Claude Opus 5.6 零数据保留不再是默认选项</a><a class="toc-item" href="#entry-3">3. KAERI 面向全员上线本地化 AI Agent 门户</a><a class="toc-item" href="#entry-4">4. InfoWorld 观察：AI 编码提速为何反而让工程更难</a><a class="toc-item" href="#entry-5">5. 小鹏 XENITH 与 SENIOR AUTO / JOYNEXT 签署具身智能合作框架</a><a class="toc-item" href="#entry-6">6. 2026 物理 AI 融资年度盘点：Atoms 单轮 17 亿美元居首</a><a class="toc-item" href="#entry-7">7. 微软 AI CEO 预测 2027 年将因灾难事件强制暂停 AI</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="AI行业 Anthropic 资本市场" style="border-left:3px solid #8b949e"><h2><a href="https://finance.yahoo.com/technology/ai/articles/anthropic-ant-debuts-93-5-150907782.html">1. Anthropic 完成 IPO：首日估值 935 亿美元</a></h2><h3>事件概述</h3>
+<p>Anthropic PBC 以约 935 亿美元估值在纳斯达克挂牌（代码 ANT），完成 2026 年规模最大的 AI 行业 IPO 之一。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：前沿模型实验室进入公开资本市场，融资渠道从一级市场转向二级市场持续输血，直接约束其算力扩张与模型发布节奏。<br>
+<strong>实际影响</strong>：对 AI Coding 生态是重要产业信号——头部实验室资本化将改变竞争格局与 API 定价策略，开发者工具链的长期可持续性更多绑定资本市场。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>IPO 首日估值</td><td>$93.5B</td><td><div class="bar"><span style="width:70%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>融资规模（上市募资额）</td><td>待核实</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>评测/性能：待核实。代码/论文：IPO 公告及首日交易数据（待核实）。来源：<a href="https://finance.yahoo.com/technology/ai/articles/anthropic-ant-debuts-93-5-150907782.html">Yahoo Finance / Simply Wall St</a></p>
+<div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI行业</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Anthropic</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#资本市场</span></div></div>
+<div class="card priority-2" id="entry-2" data-tags="AI行业 Anthropic 数据安全" style="border-left:3px solid #8b949e"><h2><a href="https://casrai.org/news/claude-opus-5-6-zero-data-retention-30-days-health-records-2026">2. Claude Opus 5.6 零数据保留不再是默认选项（待核实）</a></h2><h3>事件概述</h3>
+<p>据 <a href="https://casrai.org" target="_blank" rel="noopener">casrai.org</a> 报道，Anthropic 对 Claude Opus 5.6 改变零数据保留策略：非白名单客户的提示词默认保留 30 天，替代条款将医疗记录排除在零保留之外；OpenAI 保留类似权利。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：数据保留策略是 AI Coding 工具合规选型的关键参数——企业把代码库喂给编码 Agent 时，30 天保留意味着代码片段可能进入训练/日志管线。<br>
+<strong>实际影响</strong>：对 AI Coding 工具的采购与部署（尤其含敏感代码的客户）构成实质约束，或推动自托管/私有部署需求上升。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>默认保留时长</td><td>30天</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>官方条款核实</td><td>待核实</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>评测/性能：待核实（第三方二手来源，需 Anthropic 官方条款核实）。代码/论文：<a href="https://casrai.org" target="_blank" rel="noopener">casrai.org</a> 报道链接。来源：<a href="https://casrai.org/news/claude-opus-5-6-zero-data-retention-30-days-health-records-2026"><a href="https://casrai.org" target="_blank" rel="noopener">casrai.org</a></a></p>
+<div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI行业</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Anthropic</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#数据安全</span></div></div>
+<div class="card priority-3" id="entry-3" data-tags="AI Agent 企业落地 本地部署" style="border-left:3px solid #8b949e"><h2><a href="https://www.unite.ai/kaeri-launches-on-premises-ai-agent-portal-for-all-employees/">3. KAERI 面向全员上线本地化 AI Agent 门户</a></h2><h3>事件概述</h3>
+<p>韩国原子能研究院（KAERI）面向全体员工开放内部 AI Agent 门户，采用本地部署（on-premises）架构，覆盖科研与行政流程。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：核工业级数据敏感度驱动的 AI Agent 本地化部署范本——无云依赖、内网闭环，是政府/军工/能源类高保密组织落地 Agent 工具链的参考架构。<br>
+<strong>实际影响</strong>：AI Coding 与 Agent 工具链在合规敏感行业从试点走向全员铺开，本地部署（私有云/裸金属 + 模型自托管）将形成独立市场细分。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>部署范围</td><td>全员</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>部署形态</td><td>本地化(on-prem)</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>评测/性能：待核实（门户功能清单与接入模型未披露）。代码/论文：<a href="https://Unite.ai" target="_blank" rel="noopener">Unite.ai</a> 报道链接。来源：<a href="https://www.unite.ai/kaeri-launches-on-premises-ai-agent-portal-for-all-employees/"><a href="https://Unite.ai" target="_blank" rel="noopener">Unite.ai</a> / KAERI</a></p>
+<div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Agent</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#企业落地</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#本地部署</span></div></div>
+<div class="card priority-4" id="entry-4" data-tags="AI Coding 工程组织" style="border-left:3px solid #8b949e"><h2><a href="https://www.infoworld.com/article/4227238/why-faster-ai-coding-can-mean-harder-engineering.html">4. InfoWorld 观察：AI 编码提速为何反而让工程更难</a></h2><h3>事件概述</h3>
+<p>InfoWorld 刊文指出，企业若按「AI 已提供更大路线图、可削减工程专家」的口径做预算会出错——AI 编码加速放大代码产出量后，审查、验证与系统级工程负担同步上升。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：生成速率超过验证速率时，测试、代码审查与可维护性成为瓶颈——与近期多项「AI 编码 Agent 任务通过率与代码质量剪刀差」研究结论方向一致。<br>
+<strong>实际影响</strong>：AI Coding 团队的组织设计需重新配置 QA/验证资源，而非简单裁减资深工程师；工程价值评估从「写码速度」转向「系统可靠性」。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>核心论点</td><td>生成速率&gt;验证速率→工程负担上升</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>评测/性能：待核实（观点文章，无量化指标）。代码/论文：InfoWorld 原文。来源：<a href="https://www.infoworld.com/article/4227238/why-faster-ai-coding-can-mean-harder-engineering.html">InfoWorld</a></p>
+<div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Coding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#工程组织</span></div></div>
+<div class="card priority-5" id="entry-5" data-tags="具身智能 车规芯片 中国AI" style="border-left:3px solid #3fb950"><h2><a href="https://finance.yahoo.com/markets/stocks/articles/heavy-duty-ai-partnership-might-061053781.html">5. 小鹏 XENITH 与 SENIOR AUTO / JOYNEXT 签署具身智能合作框架</a></h2><h3>事件概述</h3>
+<p>小鹏汽车芯片业务 XENITH 与 SENIOR AUTO、JOYNEXT 达成合作框架，围绕车载/具身智能芯片与方案展开（具体边界待核实）。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：车厂自研芯片向具身智能外溢的典型路径——端侧算力平台同时服务自动驾驶与机器人本体，硬件复用降低具身智能量产成本。<br>
+<strong>实际影响</strong>：具身智能产业链进入「芯片-方案-整机」垂直整合阶段，中国车厂在机器人算力侧的分量上升。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>合作性质</td><td>框架协议</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>涉及产品线</td><td>待核实</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>评测/性能：待核实（合作边界与产品线未披露）。代码/论文：Yahoo Finance 报道链接。来源：<a href="https://finance.yahoo.com/markets/stocks/articles/heavy-duty-ai-partnership-might-061053781.html">Yahoo Finance / Simply Wall St</a></p>
+<div class="tags"><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#车规芯片</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#中国AI</span></div></div>
+<div class="card priority-6" id="entry-6" data-tags="具身智能 融资 Physical AI" style="border-left:3px solid #3fb950"><h2><a href="https://theaiinsider.tech/2026/12/30/physical-ai-funding-year-in-review-2026/">6. 2026 物理 AI 融资年度盘点：Atoms 单轮 17 亿美元居首</a></h2><h3>事件概述</h3>
+<p>The AI Insider 年度盘点列出 2026 年 15 笔最大物理 AI 融资轮，Atoms 以 17 亿美元居首，Zipline、Skild AI、Neura Robotics、AMI Labs 等位列其后。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：物理 AI（具身智能基础模型 + 机器人整机）单轮规模已达 17 亿美元量级，资本配置从「演示视频」转向「量产部署」叙事。<br>
+<strong>实际影响</strong>：与 12 月下旬「中国人形机器人泡沫论」并读：全球物理 AI 资本总量在扩张，但出货-部署转化仍是检验标准，2026 年榜单可作为产业景气度基线。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>最大单轮融资（Atoms）</td><td>$1.7B</td><td><div class="bar"><span style="width:95%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>榜单轮次数</td><td>15</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>评测/性能：Atoms 单轮 $1.7B（榜单第一）。代码/论文：The AI Insider 年度盘点链接。来源：<a href="https://theaiinsider.tech/2026/12/30/physical-ai-funding-year-in-review-2026/">The AI Insider</a></p>
+<div class="tags"><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#融资</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Physical AI</span></div></div>
+<div class="card priority-7" id="entry-7" data-tags="AI安全 AI Agent 治理" style="border-left:3px solid #8b949e"><h2><a href="https://www.benzinga.com/markets/tech/26/12/64497203/microsoft-ai-ceo-predicts-disaster-will-force-world-leaders-to-pause-ai">7. 微软 AI CEO 预测 2027 年将因灾难事件强制暂停 AI（待核实）</a></h2><h3>事件概述</h3>
+<p>据 Benzinga 报道，微软 AI 负责人 Mustafa Suleyman 预测 AI 驱动的网络攻击与失控 Agent 将造成「灾难级」事件，迫使全球领导人在 2027 年暂停 AI 发展。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：「Agent 失控」从学术风险描述进入头部厂商高管的公开时间表预测——AI Coding / Agent 的自主性边界将成为 2027 年政策与治理核心议题。<br>
+<strong>实际影响</strong>：若成立，Agent 编程工具的权限模型（沙箱、审批闸、可审计性）将从「可选项」变为「合规项」，直接重塑开发工具链。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>预测时点</td><td>2027</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>依据（实证）</td><td>待核实</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>评测/性能：待核实（预测性言论，无实证）。代码/论文：Benzinga 报道链接。来源：<a href="https://www.benzinga.com/markets/tech/26/12/64497203/microsoft-ai-ceo-predicts-disaster-will-force-world-leaders-to-pause-ai">Benzinga</a></p>
+<div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI安全</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Agent</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#治理</span></div></div>
+</div>
+<footer>
+  <p>数据来源：Yahoo Finance、<a href="https://casrai.org" target="_blank" rel="noopener">casrai.org</a>、<a href="https://Unite.ai" target="_blank" rel="noopener">Unite.ai</a>、InfoWorld、The AI Insider、Benzinga；时效窗口 2026-12-29 20:27 ~ 2026-12-30 20:27（北京时间）；候选不足 5 条时不扩窗，时间戳以第一信源为准。</p>
+  <p>待核实：Anthropic IPO 首日募资额与交易口径；Claude Opus 5.6 数据保留条款（需官方原文）；KAERI 门户功能与模型清单；小鹏 XENITH 合作边界；Suleyman 言论原文与出处。</p>
+  <p>本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
