@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1. 腾讯云 Cube Sandbox 1.0 预览：Agent 持久化工作区 + 快照分支，编码环境跨步骤复用（<a href="https://Unite.ai" target="_blank" rel="noopener">Unite.ai</a> | 2026-12-31）</a><a class="toc-item" href="#entry-2">2. 2. AI² Robotics 发布 AlphaBrain 2.0：固定尺寸 SynapMem 记忆，RoboTwin 2.0 仿真 93.2%（The AI Insider | 2026-12-31）</a><a class="toc-item" href="#entry-3">3. 3. Tiger Robot 完成约 1.5 亿美元（10 亿元人民币）A 轮：人形机器人关节模组是量产瓶颈（Ventureburn / Dealroom | 2026-12-31）</a><a class="toc-item" href="#entry-4">4. 4. 重庆肿瘤医院：人形机器人板载 LLM 值守化疗患者，医护可离室（Martin Cid Magazine / 科技日报 | 2026-12-31）</a><a class="toc-item" href="#entry-5">5. 5. 小鹏何小鹏：人形机器人业务 3–4 年内盈利超越汽车（近48h补充）（TechCrunch / Benzinga | 2026-12-29）</a><a class="toc-item" href="#entry-6">6. 6. 一财：中国人形机器人租赁价格战——G1 日租从 2 万元跌至千元级（Yicai Global | 2026-12-31）</a><a class="toc-item" href="#entry-7">7. 7. TCS / EY 调研：扩大自主 AI Agent 权限前的 7 项治理动作（Forbes via Yahoo Tech | 2026-12-31）</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AI Coding">AI Coding</button>
+<button class="filter-chip" data-tag="Agent基础设施">Agent基础设施</button>
+<button class="filter-chip" data-tag="开源">开源</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="世界模型">世界模型</button>
+<button class="filter-chip" data-tag="中国AI">中国AI</button>
+<button class="filter-chip" data-tag="融资">融资</button>
+<button class="filter-chip" data-tag="供应链">供应链</button>
+<button class="filter-chip" data-tag="医疗">医疗</button>
+<button class="filter-chip" data-tag="现场部署">现场部署</button>
+<button class="filter-chip" data-tag="小鹏">小鹏</button>
+<button class="filter-chip" data-tag="产业信号">产业信号</button>
+<button class="filter-chip" data-tag="中国">中国</button>
+<button class="filter-chip" data-tag="Agent治理">Agent治理</button>
+<button class="filter-chip" data-tag="调研">调研</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. 腾讯云 Cube Sandbox 1.0 预览：Agent 持久化工作区 + 快照分支，编码环境跨步骤复用</a><a class="toc-item" href="#entry-2">2. AI² Robotics 发布 AlphaBrain 2.0：固定尺寸 SynapMem 记忆，RoboTwin 2.0 仿真 93.2%</a><a class="toc-item" href="#entry-3">3. Tiger Robot 完成约 1.5 亿美元（10 亿元人民币）A 轮：人形机器人关节模组是量产瓶颈</a><a class="toc-item" href="#entry-4">4. 重庆肿瘤医院：人形机器人板载 LLM 值守化疗患者，医护可离室</a><a class="toc-item" href="#entry-5">5. 小鹏何小鹏：人形机器人业务 3–4 年内盈利超越汽车（近48h补充）</a><a class="toc-item" href="#entry-6">6. 一财：中国人形机器人租赁价格战——G1 日租从 2 万元跌至千元级</a><a class="toc-item" href="#entry-7">7. TCS / EY 调研：扩大自主 AI Agent 权限前的 7 项治理动作</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="AI Coding Agent基础设施 开源" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="腾讯云 Cube Sandbox 1.0 预览：Agent 持久化工作区 + 快照分支，编码环境跨步骤复用" data-link="https://www.unite.ai/cube-sandbox-1-0-plans-to-preserve-ai-agent-workspaces-between-steps/">复制</button><h2><a href="https://www.unite.ai/cube-sandbox-1-0-plans-to-preserve-ai-agent-workspaces-between-steps/">1. 腾讯云 Cube Sandbox 1.0 预览：Agent 持久化工作区 + 快照分支，编码环境跨步骤复用（<a href="https://Unite.ai" target="_blank" rel="noopener">Unite.ai</a> | 2026-12-31）</a></h2><h3>事件概述</h3>
+<p>腾讯云预览 Cube Sandbox 1.0（未 GA）：为 AI Agent 提供跨步骤持久化沙箱——空闲 Agent 沙箱可暂停并在兼容节点恢复工作区状态；快照分支允许编码 Agent 从一个检查点并行测试多个修复方案而无需重装依赖。项目 2026 年 4 月以 Apache 2.0 开源，当前公开版本 v0.9。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：基于 RustVMM + KVM 的 microVM 沙箱（每个沙箱独立 OS 内核）+ 工作区级持久化（恢复的是 workspace 而非活进程内存，客户端暂停/恢复后需重连）+ 快照分支并行——直接命中 Agent 工作负载「突发请求、步骤间等待模型/人工、单任务持续数小时」的调度与成本痛点。<br>
+<strong>实际影响</strong>：为 Coding Agent 提供「环境状态即资产」的基础设施层：多分支并行试错（speculative fixes）不再以重装依赖为代价；Apache 2.0 开源可自托管，国内厂商直接卡位 Agent Infra 赛道。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>开源协议</td><td>Apache 2.0</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>开源时间</td><td>2026-04</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>1.0 状态</td><td>预览（未 GA）</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>评测/性能：microVM 隔离（RustVMM+KVM）；暂停/恢复保留 workspace 状态；快照分支支持并行修复测试（具体性能数字未披露）。代码/论文：<a href="https://www.unite.ai/cube-sandbox-1-0-plans-to-preserve-ai-agent-workspaces-between-steps/"><a href="https://Unite.ai" target="_blank" rel="noopener">Unite.ai</a> 报道</a>；GitHub 开源仓库（v0.9 公开，1.0 预览）</p>
+<div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Coding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent基础设施</span> <span class="tag" style="color:#3fb950;border-color:#3fb950">#开源</span></div></div>
+<div class="card priority-2" id="entry-2" data-tags="具身智能 世界模型 中国AI" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="AI² Robotics 发布 AlphaBrain 2.0：固定尺寸 SynapMem 记忆，RoboTwin 2.0 仿真 93.2%" data-link="https://theaiinsider.tech/2026/12/31/china-physical-ai-roundup-ai%C2%B2-robotics-unveils-alphabrain-2-0-plus-xiaomi-alibaba-and-bytedance/">复制</button><h2><a href="https://theaiinsider.tech/2026/12/31/china-physical-ai-roundup-ai%C2%B2-robotics-unveils-alphabrain-2-0-plus-xiaomi-alibaba-and-bytedance/">2. AI² Robotics 发布 AlphaBrain 2.0：固定尺寸 SynapMem 记忆，RoboTwin 2.0 仿真 93.2%（The AI Insider | 2026-12-31）</a></h2><h3>事件概述</h3>
+<p>The AI Insider 发布中国 Physical AI 综述：AI² Robotics 上线 AlphaBrain 2.0——控制多类型机器人的模型，用固定尺寸记忆 SynapMem 压缩历史交互；内部评测 RoboTwin 2.0 仿真基准成功率 93.2%，真实任务平均 77.5%。同批还包括 Xiaomi-Robotics-2、腾讯 Hypa、高德/字节模拟数据工具与 RoboSense 深度传感相机。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：固定尺寸记忆（bounded memory）是具身基础模型可扩展性的关键设计——把「压缩过去交互」作为一等机制，避免上下文随任务时长线性膨胀，直接决定单机器人可连续执行的任务长度。<br>
+<strong>实际影响</strong>：中国 Physical AI 生态在 12 月末形成「模型 + 数据生成 + 感知硬件」的组合拳式密集发布；93.2% 仿真 vs 77.5% 真实的 15.7 分差是 sim-to-real gap 的量化参照。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>RoboTwin 2.0（仿真）</td><td>93.2%</td><td><div class="bar"><span style="width:93%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>真实任务平均</td><td>77.5%</td><td><div class="bar"><span style="width:78%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>sim-to-real 差距</td><td>15.7 pts</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>评测/性能：RoboTwin 2.0 仿真成功率 93.2%；真实任务平均 77.5%（厂商自述内部评测）。代码/论文：<a href="https://theaiinsider.tech/2026/12/31/china-physical-ai-roundup-ai%C2%B2-robotics-unveils-alphabrain-2-0-plus-xiaomi-alibaba-and-bytedance/">The AI Insider 综述</a>；AI² Robotics GitHub（SynapMem 细节）</p>
+<div class="tags"><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#bc8cff;border-color:#bc8cff">#世界模型</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#中国AI</span></div></div>
+<div class="card priority-3" id="entry-3" data-tags="具身智能 融资 供应链" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="Tiger Robot 完成约 1.5 亿美元（10 亿元人民币）A 轮：人形机器人关节模组是量产瓶颈" data-link="https://ventureburn.com/tiger-robot-raises-150-million-scale-humanoid-joint-module-output/">复制</button><h2><a href="https://ventureburn.com/tiger-robot-raises-150-million-scale-humanoid-joint-module-output/">3. Tiger Robot 完成约 1.5 亿美元（10 亿元人民币）A 轮：人形机器人关节模组是量产瓶颈（Ventureburn / Dealroom | 2026-12-31）</a></h2><h3>事件概述</h3>
+<p>关节模组厂商 Tiger Robot（2020 年成立）完成约 10 亿元人民币（约 1.5 亿美元）A 轮融资，资金投向核心技术研发、产线与交付能力；上海产线每 90 秒下线一个关节模组。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：人形机器人单台约 30 个关节，关节占总硬件成本 40–60%——Tiger 把关节做成「电机+减速器+编码器+轴承+驱动」一体化自研模组（Core-1 谐波 / Lite-1 轻量化 / PG 行星三大系列），本质是在做具身智能时代的「关节 SoC」。<br>
+<strong>实际影响</strong>：资本开始投向上游核心部件而非整机——关节模组单点突破（90 秒/个）直接决定人形机器人 BOM 成本曲线与量产节奏，供应链层级融资是中国具身智能降本的主线。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>融资额</td><td>~$150M（≈10亿元）</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>关节成本占比</td><td>40–60%</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>产线节拍</td><td>90 秒/个</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>评测/性能：关节占硬件成本 40–60%；产线节拍 90 秒/个（年产能未披露，待核实）。代码/论文：<a href="https://ventureburn.com/tiger-robot-raises-150-million-scale-humanoid-joint-module-output/">Ventureburn 报道</a>；<a href="https://dealroom.co/news/185896-tiger-robot-raises-150m-to-scale-humanoid-joint-module-output/">Dealroom 融资记录</a></p>
+<div class="tags"><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#融资</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#供应链</span></div></div>
+<div class="card priority-4" id="entry-4" data-tags="具身智能 医疗 现场部署" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="重庆肿瘤医院：人形机器人板载 LLM 值守化疗患者，医护可离室" data-link="https://www.martincid.com/technology-sv/humanoid-robot-toxic-chemotherapy-operating-room-chongqing-hospital/">复制</button><h2><a href="https://www.martincid.com/technology-sv/humanoid-robot-toxic-chemotherapy-operating-room-chongqing-hospital/">4. 重庆肿瘤医院：人形机器人板载 LLM 值守化疗患者，医护可离室（Martin Cid Magazine / 科技日报 | 2026-12-31）</a></h2><h3>事件概述</h3>
+<p>重庆大学肿瘤医院在化疗手术室让穿着蓝色防护服的人形机器人值守癌症患者：医护在密封与器械就位后离室约半小时，机器人跟踪麻醉与生命体征、监控泄漏并控制药物喷洒设备；先在遥操作下让机器人学会操作，再将 LLM 部署到机器人本体使其能读屏听诊（据科技日报）。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：「先遥操作示教 + 后板载 LLM 自主感知决策」的两阶段范式，把 LLM 从规划端下沉到机器人本体读屏/听房——是人形机器人在高风险医疗场景的早期真实部署案例（同类早期德国研究显示医护同样可以离室，本案例为中方规模化试点信号）。<br>
+<strong>实际影响</strong>：具身智能的价值证明点从工厂搬进医院：化疗室「密封 + 泄漏监测 + 生命体征」任务边界清晰、容错设计明确，是医疗具身落地最快的切口之一；机器人本体型号与 LLM 具体规格信源未披露（待核实）。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>机器人本体/LLM 型号</td><td>待核实</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>值守时长</td><td>~30 分钟/疗程</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>评测/性能：离室值守约 30 分钟（单次疗程）；医生全程远程监督、保留全部医疗决策权。代码/论文：<a href="https://www.martincid.com/technology-sv/humanoid-robot-toxic-chemotherapy-operating-room-chongqing-hospital/">Martin Cid Magazine 报道</a>（转引科技日报）</p>
+<div class="tags"><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#医疗</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#现场部署</span></div></div>
+<div class="card priority-5" id="entry-5" data-tags="具身智能 小鹏 产业信号" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="小鹏何小鹏：人形机器人业务 3–4 年内盈利超越汽车（近48h补充）" data-link="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">复制</button><h2><a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">5. 小鹏何小鹏：人形机器人业务 3–4 年内盈利超越汽车（近48h补充）（TechCrunch / Benzinga | 2026-12-29）</a></h2><h3>事件概述</h3>
+<p>小鹏汽车创始人何小鹏公开预计公司人形机器人业务将在 3–4 年内盈利能力超过汽车业务，并将具身智能定位为公司的「利润引擎」（与特斯拉 Optimus 路线形成对照叙事）。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：车厂自研芯片 + 智驾算法向机器人复用（端侧算力平台 + 感知决策栈），「3–4 年盈利反超」是可被市场持续检验的量化承诺，把具身智能从叙事拉回到 P&amp;L 检验。<br>
+<strong>实际影响</strong>：头部中国车企高管把机器人放在汽车之上的盈利预期是强产业信号；与「物理 AI 融资盘点」「Optimus 5 万机器人难题」并读，中美人形机器人进入「量产-盈利」竞速的验证期。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>盈利反超预测</td><td>3–4 年</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>预测性质</td><td>高管公开表态（待核实原文）</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>评测/性能：盈利反超窗口 3–4 年（高管预测，非实测数据）。代码/论文：<a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">TechCrunch 报道</a>；Benzinga / Yicai 同题报道</p>
+<div class="tags"><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#小鹏</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#产业信号</span></div></div>
+<div class="card priority-6" id="entry-6" data-tags="具身智能 产业信号 中国" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="一财：中国人形机器人租赁价格战——G1 日租从 2 万元跌至千元级" data-link="https://www.yicaiglobal.com/news/chinas-humanoid-robot-rental-boom-turns-into-price-war-squeezing-new-entrants">复制</button><h2><a href="https://www.yicaiglobal.com/news/chinas-humanoid-robot-rental-boom-turns-into-price-war-squeezing-new-entrants">6. 一财：中国人形机器人租赁价格战——G1 日租从 2 万元跌至千元级（Yicai Global | 2026-12-31）</a></h2><h3>事件概述</h3>
+<p>财新报道：中国人形机器人租赁行业进入剧烈价格战，宇树 G1 日租金从峰值 2 万元人民币跌至 1,000 余元（无工程师技术支持时低至 300 元），机器狗日租低至 99 元；春季入行的新手运营商「每月亏损」。背景是连续两届春晚人形机器人表演引爆的需求，以及 H2 / 众擎 T800 等整机采购价同步下探。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：租赁价约 95% 的跌幅是「演示需求 → 价格出清」的经典曲线：春晚曝光驱动的 B 端体验需求在整机产能爬坡 + 同质化后迅速内卷，「日租仅覆盖成本」意味着租赁模式当前不具备商业可持续性。<br>
+<strong>实际影响</strong>：与「中国人形机器人泡沫论」互证——出货端（CCID 预计 10 万台）与价格端（租赁腰斩再腰斩）同时出现，市场正在用价格信号出清新玩家；对具身智能是良性的产能-价格出清，但短期压缩整机厂商毛利。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>G1 日租（峰值）</td><td>20,000 元</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>G1 日租（现价）</td><td>~1,000 元（下限 300）</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>跌幅</td><td>~95%</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>评测/性能：G1 日租 20,000 元（峰值）→ ~1,000 元（现价，下限 300 元）；机器狗日租 99 元。代码/论文：<a href="https://www.yicaiglobal.com/news/chinas-humanoid-robot-rental-boom-turns-into-price-war-squeezing-new-entrants">Yicai Global 报道</a></p>
+<div class="tags"><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#产业信号</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#中国</span></div></div>
+<div class="card priority-7" id="entry-7" data-tags="AI Coding Agent治理 调研" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="TCS / EY 调研：扩大自主 AI Agent 权限前的 7 项治理动作" data-link="https://tech.yahoo.com/ai/deals/articles/7-actions-handing-over-more-221216777.html">复制</button><h2><a href="https://tech.yahoo.com/ai/deals/articles/7-actions-handing-over-more-221216777.html">7. TCS / EY 调研：扩大自主 AI Agent 权限前的 7 项治理动作（Forbes via Yahoo Tech | 2026-12-31）</a></h2><h3>事件概述</h3>
+<p>TCS 思想领导力研究院与 EY 的联合调研在 Forbes 刊文，提出将更多控制权交给自主 AI Agent 前应执行的 7 项动作（治理框架：授权边界、可观测性、回滚机制等，完整清单以原文为准）。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：头部服务商（TCS/EY）把「Agent 权限扩大」写成可操作检查清单，是 VentureBeat「78% 生产 Agent 可在无人审批下执行敏感操作」调查的治理侧回应——从审计发现走向落地清单。<br>
+<strong>实际影响</strong>：企业 AI Coding / 运营 Agent 的权限模型（审批闸、沙箱、审计）进入「采购前检查项」阶段；与「Big Tech CEO 二月众议院作证」共同构成 2027 年 Agent 治理政策年的企业侧预演。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>治理动作数</td><td>7 项</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>调研样本</td><td>待核实</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>评测/性能：7 项治理动作（清单全文待核实）；TCS + EY 联合调研（样本规模待核实）。代码/论文：<a href="https://tech.yahoo.com/ai/deals/articles/7-actions-handing-over-more-221216777.html">Forbes via Yahoo Tech 报道</a></p>
+<div class="tags"><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Coding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent治理</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#调研</span></div></div>
+</div>
+<footer>
+  <p>数据来源：<a href="https://Unite.ai" target="_blank" rel="noopener">Unite.ai</a>、The AI Insider、Ventureburn、Dealroom、Martin Cid Magazine（科技日报）、TechCrunch、Yicai Global、Forbes；时效窗口 2026-12-30 20:29 ~ 2026-12-31 20:29（北京时间）；候选不足 5 条时不扩窗，时间戳以第一信源为准。</p>
+  <p>待核实：Tiger Robot 年产能与投资方名单；重庆医院机器人本体型号与 LLM 规格；小鹏盈利预测原文口径；TCS/EY 调研 7 项清单全文与样本规模；Cube Sandbox 1.0 GA 时间与性能指标。</p>
+  <p>本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
