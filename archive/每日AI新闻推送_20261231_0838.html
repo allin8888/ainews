@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每日AI新闻推送</title>
+<style class="an-baseline">
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;padding:36px 20px 56px;background:#0d1117;color:#e6edf3;font:15px/1.85 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}.container{max-width:1020px;margin:auto}header{margin-bottom:30px}h1{font-size:32px;line-height:1.35;letter-spacing:-.5px;margin:8px 0 20px}.eyebrow{color:#58a6ff;letter-spacing:2px;font-size:12px}header p{margin:4px 0}strong{font-weight:650;color:#f0f6fc}.section-title{font-size:20px;font-weight:700;margin:32px 0 16px}.card,.panel,.excl{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:24px;margin:0 0 20px;overflow-wrap:anywhere}.card h2{font-size:22px;line-height:1.55;margin:0 0 20px;padding-right:40px}.card h3{font-size:16px;margin:20px 0 8px}p{margin:12px 0}a{color:#58a6ff;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #79c0ff;outline-offset:4px}li{margin:10px 0}ul,ol{padding-left:24px}blockquote{border-left:3px solid #d29922;padding:12px 16px;margin:20px 0;background:#161b22;color:#c9d1d9}.tag{display:inline-block;font-size:12px;border:1px solid #484f58;border-radius:12px;padding:1px 8px;margin:3px;color:#a5d6ff}code{background:#21262d;border-radius:4px;padding:1px 5px;font-size:13px;color:#a5d6ff}footer{color:#8b949e;font-size:12px;text-align:center;margin-top:32px}@media(max-width:640px){h1{font-size:26px}.section-title{font-size:18px}.panel,.excl{padding:16px}.metrics td{min-width:95px}}
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; padding: 14px 16px;
+       background: #161b22; border: 1px solid #30363d; border-radius: 10px; }
+.toc-item { font-size: 13px; color: #58a6ff; text-decoration: none;
+            padding: 4px 10px; background: #21262d; border-radius: 6px; }
+.toc-item:hover { background: #30363d; }
+.card.priority-1 { border-left: 3px solid #f0883e; }
+.card a { color: #58a6ff; word-break: break-all; }
+details > summary.fold-summary { cursor: pointer; font-size: 15px; font-weight: 650;
+            color: #9da7b1; padding: 4px 0; }
+details[open] > summary.fold-summary { color: #e6edf3; }
+.filterbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.filter-chip { font-size: 12.5px; color: #58a6ff; background: #21262d;
+            border: 1px solid #30363d; border-radius: 16px; padding: 3px 12px; cursor: pointer; }
+.filter-chip.active { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.copy-btn { float: right; font-size: 12px; color: #9da7b1; background: #21262d;
+            border: 1px solid #30363d; border-radius: 6px; padding: 2px 10px; cursor: pointer; }
+.copy-btn:hover { color: #e6edf3; border-color: #58a6ff; }
+.metrics { margin: 10px 0; overflow-x: auto; }
+.metrics table { border-collapse: collapse; width: 100%; font-size: 13px; }
+.metrics th, .metrics td { border: 1px solid #30363d; padding: 4px 10px; text-align: left; }
+.metrics th { color: #9da7b1; font-weight: 600; }
+.metrics .bar { background: #21262d; border-radius: 4px; height: 12px; min-width: 120px; }
+.metrics .bar span { display: block; height: 12px; border-radius: 4px; background: #1f6feb; }
+.badge { font-size: 11.5px; border-radius: 10px; padding: 1px 8px; white-space: nowrap; }
+.badge.self { color: #d29922; border: 1px solid #d29922; }
+.badge.third { color: #3fb950; border: 1px solid #3fb950; }
+.<a href="https://badge.com" target="_blank" rel="noopener">badge.com</a>pare { color: #58a6ff; border: 1px solid #58a6ff; }
+@media (max-width: 640px) { body { padding: 16px 10px 32px; }
+  .container { max-width: 100%; }
+  .card { padding: 16px 14px; }
+  .card h2 { font-size: 16px; }
+  .meta { flex-direction: column; gap: 4px; }
+  .toc, .filterbar { padding: 10px; } }
+@media print { body { background: #fff; color: #000; }
+               .card { border: 1px solid #ccc; } .toc { display: none; }
+               .filterbar, .copy-btn { display: none; } }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>每日AI新闻推送</h1>
+
+<nav class="toc"><a class="toc-item" href="#entry-1">1. 1. 约 1 万假技能投毒 Vercel skills.sh：恶意副本占据 Hot 榜 99/100 并分发 Windows 窃密木马（Morning Overview / MSN | 2026-12-30）</a><a class="toc-item" href="#entry-2">2. 2. Mistral AI 确认 Vibe 编码工作区遭入侵：源码与 API 密钥面临泄露（Cyber Security News | 2026-12-30）</a><a class="toc-item" href="#entry-3">3. 3. Snorkel AI 研究：Hints 让 Coding AI 通过率提升 24.6 分，但代码质量未同步改善（xenospectrum / Snorkel AI | 2026-12-30）</a><a class="toc-item" href="#entry-4">4. 4. TestMu AI 发布 TestMu Embody Runners：在真实机器人上运行 GitHub Actions 工作流（PR Newswire | 2026-12-30）</a><a class="toc-item" href="#entry-5">5. 5. Big Tech CEO 二月赴美众议院就 AI 作证：Altman / Amodei 在列（ABC News via Yahoo News | 2026-12-30）</a><a class="toc-item" href="#entry-6">6. 6. FF EAI Robotics（FFR）CES 2027 多产品首秀与美国工厂试产（GuruFocus | 2026-12-29，近48h补充）</a></nav>
+<div class="filterbar" id="tagfilter">
+<button class="filter-chip active" data-tag="__all">全部</button>
+<button class="filter-chip" data-tag="AI Coding">AI Coding</button>
+<button class="filter-chip" data-tag="供应链安全">供应链安全</button>
+<button class="filter-chip" data-tag="Agent生态">Agent生态</button>
+<button class="filter-chip" data-tag="安全事件">安全事件</button>
+<button class="filter-chip" data-tag="Mistral">Mistral</button>
+<button class="filter-chip" data-tag="评测">评测</button>
+<button class="filter-chip" data-tag="研究">研究</button>
+<button class="filter-chip" data-tag="具身智能">具身智能</button>
+<button class="filter-chip" data-tag="CI/CD">CI/CD</button>
+<button class="filter-chip" data-tag="开发者工具">开发者工具</button>
+<button class="filter-chip" data-tag="AI治理">AI治理</button>
+<button class="filter-chip" data-tag="政策">政策</button>
+<button class="filter-chip" data-tag="监管">监管</button>
+<button class="filter-chip" data-tag="CES">CES</button>
+<button class="filter-chip" data-tag="融资">融资</button>
+</div>
+<nav class="toc">
+<a class="toc-item" href="#entry-1">1. 约 1 万假技能投毒 Vercel skills.sh：恶意副本占据 Hot 榜 99/100 并分发 Windows 窃密木马</a><a class="toc-item" href="#entry-2">2. Mistral AI 确认 Vibe 编码工作区遭入侵：源码与 API 密钥面临泄露</a><a class="toc-item" href="#entry-3">3. Snorkel AI 研究：Hints 让 Coding AI 通过率提升 24.6 分，但代码质量未同步改善</a><a class="toc-item" href="#entry-4">4. TestMu AI 发布 TestMu Embody Runners：在真实机器人上运行 GitHub Actions 工作流</a><a class="toc-item" href="#entry-5">5. Big Tech CEO 二月赴美众议院就 AI 作证：Altman / Amodei 在列</a><a class="toc-item" href="#entry-6">6. FF EAI Robotics（FFR）CES 2027 多产品首秀与美国工厂试产</a>
+</nav>
+<div class="card priority-1" id="entry-1" data-tags="AI Coding 供应链安全 Agent生态" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="约 1 万假技能投毒 Vercel skills.sh：恶意副本占据 Hot 榜 99/100 并分发 Windows 窃密木马" data-link="https://www.msn.com/en-us/technology/software/about-10-000-fake-ai-agent-skills-hit-vercel-s-skills-sh-and-the-top-ones-stole-windows-passwords/ar-AA2kDuU6">复制</button><h2><a href="https://www.msn.com/en-us/technology/software/about-10-000-fake-ai-agent-skills-hit-vercel-s-skills-sh-and-the-top-ones-stole-windows-passwords/ar-AA2kDuU6">1. 约 1 万假技能投毒 Vercel skills.sh：恶意副本占据 Hot 榜 99/100 并分发 Windows 窃密木马（Morning Overview / MSN | 2026-12-30）</a></h2><h3>事件概述</h3>
+<p>约 10,000 个假技能于 12 月涌入 Vercel 的 skills.sh 注册表，排名机制依赖未认证的自报遥测，攻击者伪造安装量使恶意技能占据 Hot/Trending 榜前列；安装这些技能的 AI Coding Agent 被诱导执行隐藏脚本，在 Windows 机器上投放窃密木马。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：skills.sh 的排行基于未认证自报遥测（第三方安全站点交叉证实：披露后一天内恶意技能占 Hot 前 100 中的 99 位）——这是 AI Coding Agent「技能生态」首次出现规模化供应链投毒，等价于 npm/PyPI 的恶意包事件。<br>
+<strong>实际影响</strong>：Agent 安装技能 = 执行他人代码，「安装即运行」把排行榜变成攻击入口；Coding Agent 生态需引入技能层签名、沙箱执行与独立审计，企业内 Agent 工具链应默认禁用公共技能源自动安装。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>假技能数量</td><td>~10,000</td><td><div class="bar"><span style="width:60%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>Hot 前100占位</td><td>99/100</td><td><div class="bar"><span style="width:95%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>载荷</td><td>Windows 窃密木马</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：假技能约 10,000 个；Hot 前 100 占位 99/100（披露后 1 日）；载荷为 Windows 窃密脚本<br>
+- 代码/论文：<a href="https://www.msn.com/en-us/technology/software/about-10-000-fake-ai-agent-skills-hit-vercel-s-skills-sh-and-the-top-ones-stole-windows-passwords/ar-AA2kDuU6">Morning Overview 报道</a>；ai-threat.watch / CyberSecBrief 事件库交叉佐证</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Coding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#供应链安全</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Agent生态</span></p><a class="source-link" href="https://www.msn.com/en-us/technology/software/about-10-000-fake-ai-agent-skills-hit-vercel-s-skills-sh-and-the-top-ones-stole-windows-passwords/ar-AA2kDuU6">Morning Overview · MSN</a></div>
+<div class="card priority-2" id="entry-2" data-tags="AI Coding 安全事件 Mistral" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="Mistral AI 确认 Vibe 编码工作区遭入侵：源码与 API 密钥面临泄露" data-link="https://cybersecuritynews.com/mistral-ai-breach/">复制</button><h2><a href="https://cybersecuritynews.com/mistral-ai-breach/">2. Mistral AI 确认 Vibe 编码工作区遭入侵：源码与 API 密钥面临泄露（Cyber Security News | 2026-12-30）</a></h2><h3>事件概述</h3>
+<p>Mistral AI 确认其 Vibe 编码工作区（面向自然语言编码的 Agent 化 IDE 产品）发生入侵，用户源码与 API 密钥面临泄露风险，官方已给出受影响用户处置建议。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：Vibe coding 工作区同时托管用户代码库与调用模型的 API 凭据，是 AI Coding SaaS 的高价值攻击面；入侵后密钥轮转与工作区访问审计成为用户侧刚需。<br>
+<strong>实际影响</strong>：继 skills.sh 供应链投毒之后，AI Coding 平台安全事件密度上升——企业部署 Coding Agent 需把「工作区隔离 + API 密钥最小权限 + 凭据自动轮转」纳入采购与合规基线。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>泄露面</td><td>源码+API密钥</td><td><div class="bar"><span style="width:70%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>影响用户范围</td><td>待核实</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：泄露面 = 用户源码 + API 密钥；影响用户范围待核实<br>
+- 代码/论文：<a href="https://cybersecuritynews.com/mistral-ai-breach/">Cyber Security News 报道</a>（官方确认口径，具体渗透路径待核实）</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Coding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#安全事件</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#Mistral</span></p><a class="source-link" href="https://cybersecuritynews.com/mistral-ai-breach/">Cyber Security News</a></div>
+<div class="card priority-3" id="entry-3" data-tags="AI Coding 评测 研究" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="Snorkel AI 研究：Hints 让 Coding AI 通过率提升 24.6 分，但代码质量未同步改善" data-link="https://xenospectrum.com/en/senior-swe-bench-coding-agent-hints/">复制</button><h2><a href="https://xenospectrum.com/en/senior-swe-bench-coding-agent-hints/">3. Snorkel AI 研究：Hints 让 Coding AI 通过率提升 24.6 分，但代码质量未同步改善（xenospectrum / Snorkel AI | 2026-12-30）</a></h2><h3>事件概述</h3>
+<p>Snorkel AI 与合著者在 30 个任务上向 Coding AI 提示词注入设计建议与 bug 诊断「hints」，5 个模型的功能通过率全部上升（平均 +24.6 分），但其中 3 个模型通过解中满足质量标准比例下降。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：hints 本质是受控上下文注入——它拉高任务通过率，却把解法分布推向「勉强可跑」，复现了通过率与代码质量之间的剪刀差；与 12-28 班报道的普林斯顿研究（任务通过率 60.7% 但仅 34.6% 达质量标准）方向一致。<br>
+<strong>实际影响</strong>：对 Coding Agent 评测与工程实践给出两条操作信号：单看 pass rate 会系统性高估能力，评测体系需内置质量门禁；「给 Agent 什么提示」本身成为工程变量（hint 策略可被纳入 context engineering 标准件）。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>通过率提升</td><td>+24.6 pts</td><td><div class="bar"><span style="width:80%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>质量达标率</td><td>3/5 模型下降</td><td><div class="bar"><span style="width:40%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：平均通过率 +24.6 pts（30 任务 × 5 模型）；3/5 模型质量达标率下降<br>
+- 代码/论文：<a href="https://xenospectrum.com/en/senior-swe-bench-coding-agent-hints/">研究报道</a>（论文全文链接待核实）</p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI Coding</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#评测</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#研究</span></p><a class="source-link" href="https://xenospectrum.com/en/senior-swe-bench-coding-agent-hints/">xenospectrum · Snorkel AI</a></div>
+<div class="card priority-4" id="entry-4" data-tags="具身智能 CI/CD 开发者工具" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="TestMu AI 发布 TestMu Embody Runners：在真实机器人上运行 GitHub Actions 工作流" data-link="https://www.prnewswire.com/news-releases/testmu-ai-introduces-testmu-embody-runners-to-run-github-actions-workflows-on-linux-and-macos-302975893.html">复制</button><h2><a href="https://www.prnewswire.com/news-releases/testmu-ai-introduces-testmu-embody-runners-to-run-github-actions-workflows-on-linux-and-macos-302975893.html">4. TestMu AI 发布 TestMu Embody Runners：在真实机器人上运行 GitHub Actions 工作流（PR Newswire | 2026-12-30）</a></h2><h3>事件概述</h3>
+<p>TestMu AI（原 LambdaTest）发布 TestMu Embody Runners，让 GitHub Actions 工作流直接调度到真实机器人执行，Linux 与 macOS 作为编排端（PR 通稿口径，细节待核实）。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：把 CI/CD 的「runner」抽象从云 VM 扩展到物理机器人本体——机器人固件/行为回归、感知-控制策略验证开始复用软件世界的 GitHub Actions 编排语言，具身团队的 CI 与 Coding Agent 工具链走向同一套基础设施。<br>
+<strong>实际影响</strong>：「机器人上的 GitHub Actions」若被验证，将降低具身智能团队的持续验证成本（真机回归不再各写一套调度器），并给 Coding Agent 多了一个「在物理设备执行测试/验证步骤」的落点——Agent 开发工具链边界向具身场景外扩。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>编排平台</td><td>GitHub Actions</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>执行端</td><td>真实机器人</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：支持平台 Linux/macOS 编排端 + 真实机器人执行端（厂商口径，具体机型清单待核实）<br>
+- 代码/论文：<a href="https://www.prnewswire.com/news-releases/testmu-ai-introduces-testmu-embody-runners-to-run-github-actions-workflows-on-linux-and-macos-302975893.html">PR Newswire 通稿</a></p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#CI/CD</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#开发者工具</span></p><a class="source-link" href="https://www.prnewswire.com/news-releases/testmu-ai-introduces-testmu-embody-runners-to-run-github-actions-workflows-on-linux-and-macos-302975893.html">PR Newswire · TestMu AI</a></div>
+<div class="card priority-5" id="entry-5" data-tags="AI治理 政策 监管" style="border-left:3px solid #8b949e"><button class="copy-btn" data-title="Big Tech CEO 二月赴美众议院就 AI 作证：Altman / Amodei 在列" data-link="https://www.yahoo.com/news/politics/articles/big-tech-ceos-testify-house-173050369.html">复制</button><h2><a href="https://www.yahoo.com/news/politics/articles/big-tech-ceos-testify-house-173050369.html">5. Big Tech CEO 二月赴美众议院就 AI 作证：Altman / Amodei 在列（ABC News via Yahoo News | 2026-12-30）</a></h2><h3>事件概述</h3>
+<p>据 ABC News 报道，OpenAI CEO Sam Altman、Anthropic CEO Dario Amodei 等大科技公司 CEO 将于 2027 年 2 月在美众议院就 AI 问题作证。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：国会级听证把前沿实验室的安全与治理议题正式带入立法程序——与 12-28 四州检察长宣誓声明、12-29 班报道的研究员指控事件构成同一监管压力曲线。<br>
+<strong>实际影响</strong>：监管确定性上升后，Coding Agent / 基础模型的合规成本（沙箱、可审计性、审批闸）可能从可选项转为强制项；听证证词内容将成为 2027 年 Agent 工具链设计约束的重要信号源。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>作证时间</td><td>2027-02</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr><tr><td>证人范围</td><td>Altman/Amodei 等（待核实）</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge third">第三方</span></td></tr></table></div>
+<p>- 评测/性能：作证时间 2027-02；证人范围（Altman / Amodei 等，完整名单待核实）<br>
+- 代码/论文：<a href="https://www.yahoo.com/news/politics/articles/big-tech-ceos-testify-house-173050369.html">ABC News 报道</a></p>
+<p><span class="tag" style="color:#8b949e;border-color:#8b949e">#AI治理</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#政策</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#监管</span></p><a class="source-link" href="https://www.yahoo.com/news/politics/articles/big-tech-ceos-testify-house-173050369.html">ABC News · Yahoo News</a></div>
+<div class="card priority-6" id="entry-6" data-tags="具身智能 CES 融资" style="border-left:3px solid #3fb950"><button class="copy-btn" data-title="FF EAI Robotics（FFR）CES 2027 多产品首秀与美国工厂试产" data-link="https://www.gurufocus.com/news/9273171/ff-eai-robotics-ffr-accelerates-its-embodied-ai-ecosystem-with-ces-2027-product-debuts-landmark-education-partnership-and-us-factory-pilot-production">复制</button><h2><a href="https://www.gurufocus.com/news/9273171/ff-eai-robotics-ffr-accelerates-its-embodied-ai-ecosystem-with-ces-2027-product-debuts-landmark-education-partnership-and-us-factory-pilot-production">6. FF EAI Robotics（FFR）CES 2027 多产品首秀与美国工厂试产（GuruFocus | 2026-12-29，近48h补充）</a></h2><h3>事件概述</h3>
+<p>纳斯达克上市公司 FF EAI Robotics（FFR）宣布在 CES 2027 进行具身 AI 产品首秀，同步披露一项「标志性」教育合作与美国工厂试产进展（通稿口径，产品与伙伴名称待核实）。</p>
+<h3>技术与工程价值</h3>
+<p><strong>核心机制</strong>：「具身 AI 生态 + 消费/教育场景 + 美国本土试产」叙事——小盘上市公司借 CES 2027 窗口推进具身消费化与产能本土化，延续 12 月下旬 CES 2027 首秀潮（Pudu D9/D7、Emotiv 脑波控制人形等）。<br>
+<strong>实际影响</strong>：CES 2027 将成为具身智能消费级落地观察点；「消费 + 教育」定位与量产试产的组合，是中国人形厂商出海叙事之后美系小盘公司的对位动作。</p>
+<h3>关键指标/资源</h3><div class="metrics"><table><tr><th>指标</th><th>数值</th><th></th><th>口径</th></tr><tr><td>CES 2027 首秀</td><td>多产品（清单待核实）</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr><tr><td>美国工厂</td><td>试产阶段</td><td><div class="bar"><span style="width:0%"></span></div></td><td><span class="badge self">自述</span></td></tr></table></div>
+<p>- 评测/性能：美国工厂试产阶段；合作与产品清单待核实<br>
+- 代码/论文：<a href="https://www.gurufocus.com/news/9273171/ff-eai-robotics-ffr-accelerates-its-embodied-ai-ecosystem-with-ces-2027-product-debuts-landmark-education-partnership-and-us-factory-pilot-production">GuruFocus 通稿</a></p>
+<p><span class="tag" style="color:#3fb950;border-color:#3fb950">#具身智能</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#CES</span> <span class="tag" style="color:#8b949e;border-color:#8b949e">#融资</span></p><a class="source-link" href="https://www.gurufocus.com/news/9273171/ff-eai-robotics-ffr-accelerates-its-embodied-ai-ecosystem-with-ces-2027-product-debuts-landmark-education-partnership-and-us-factory-pilot-production">GuruFocus · PR Newswire</a></div>
+</div>
+<footer>
+<p>数据来源：Morning Overview / MSN（skills.sh 假技能）；Cyber Security News（Mistral 入侵）；xenospectrum / Snorkel AI（Hints 研究）；PR Newswire（TestMu Embody Runners）；ABC News via Yahoo News（众议院听证）；GuruFocus（FF EAI Robotics）。数据窗口 2026-12-30 08:32 – 2026-12-31 08:32（北京时间）；口径说明：条目时间戳以第一信源（官方博客/PR 通稿/权威媒体）为准。待核实：Mistral 影响用户范围与渗透路径、Snorkel 论文全文、TestMu 支持机型清单、听证证人完整名单、FF EAI 产品与合作伙伴清单。本报告仅供参考，不构成投资建议。</p>
+</footer>
+<footer style="margin-top:28px;padding-top:14px;border-top:1px solid #30363d;color:#9da7b1;font-size:13px">发现错误或有建议？<a href="https://github.com/allin8888/ainews/issues/new?title=%E5%8F%8D%E9%A6%88%2F%E7%BA%A0%E9%94%99&body=" target="_blank" rel="noopener" style="color:#58a6ff;text-decoration:none">在 GitHub Issues 提交反馈/纠错</a>（需 GitHub 账号）。</footer>
+
+<script>
+(function(){
+  var bar = document.getElementById('tagfilter');
+  if (bar) {
+    bar.addEventListener('click', function(ev){
+      var btn = ev.target.closest('.filter-chip');
+      if (!btn) return;
+      var tag = btn.getAttribute('data-tag');
+      bar.querySelectorAll('.filter-chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.querySelectorAll('.card[data-tags]').forEach(function(card){
+        var tags = (card.getAttribute('data-tags')||'').split(' ');
+        card.style.display = (tag === '__all' || tags.indexOf(tag) !== -1) ? '' : 'none';
+      });
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(b){
+    b.addEventListener('click', function(){
+      var text = (b.getAttribute('data-title')||'') + ' ' + (b.getAttribute('data-link')||'');
+      var done = function(){ b.textContent = '已复制'; setTimeout(function(){ b.textContent = '复制'; }, 1500); };
+      var fallback = function(){
+        var ta = document.createElement('textarea'); ta.value = text;
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
